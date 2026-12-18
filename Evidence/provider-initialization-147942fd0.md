@@ -1,6 +1,6 @@
 # Provider initialization navigation
 
-Windows Client 26.70.i64; AMD64; session ab1c78d6; 2026-12-18. Decompiled navigation only; complete assembly not audited.
+Windows Client 26.70.i64; AMD64; session ab1c78d6; 2026-12-18. INCOMPLETE: pseudocode is truncated at 1,024 characters from a reported 106,234. No setup body or assignment is recoverable from this excerpt. Use the bounded assembly in provider-sender-installation-assembly.md for the independently verified member assignment.
 
 ```json
 {

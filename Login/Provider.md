@@ -6,7 +6,7 @@ Database: `C:\Users\knife\Downloads\Windows Client 26.70\Windows Client 26.70.i6
 
 CONFIRMED for the construction path through `sub_1411C0E80`: the provider supplied in the first word of `sub_141285B90`'s third argument is the same primary object constructed by `sub_14793EDC0` with table `0x1505B31B0`. Its slot `+0x840` resolves to `sub_1479720D0`, returning provider member `+0x200`. That pointer supplies context-constructor input `+0x20`, which is copied to Login context `+0x80` by the previously traced initializer.
 
-The remaining indirect call is therefore the pointee stored at **provider `+0x200`**, through its slot `+0x10`. UNKNOWN: the concrete pointee's construction/vptr, replacement/lifetime policy, send implementation and transport delivery. This trace resolves the provider/getter association; it does not resolve that final virtual target. The independent callback `sub_143FDAA70` remains unconnected.
+CONFIRMED sender follow-up: creator `sub_1411C0E80` supplies table `0x1503BBC40` in setup input `+0x18`; setup `sub_147942FD0` receives provider `+0xA0` and moves it to secondary `+0x160`, hence primary **`+0x200`**. Its slot `+0x10` is `sub_142B4E750`, selecting branches by sender byte `+0x28`. [Construction, exact assignment, routing branches and connection handoff](Sender.md). Complete replacement/lifetime policy and transport delivery remain UNKNOWN. The independent callback `sub_143FDAA70` remains unconnected.
 
 ## Callable installation and object identity
 
@@ -54,7 +54,9 @@ flowchart TD
     G --> S[Load pointer at provider +0x200]
     S --> X[Constructor input +0x20 to context +0x80]
     X --> L[Login handoff invokes interface slot +0x10]
-    L -. pointee table unresolved .-> U[Concrete sender and transport UNKNOWN]
+    L --> U[Table 0x1503BBC40: sub_142B4E750]
+    U --> V[Conditional serialization and connection handoff]
+    V -. implementation unresolved .-> T[Connection entry +0x118, slot +8]
 ```
 
 This establishes a static construction/invocation path, conditional on the callable and member values at invocation. It does not establish exclusive ownership, absence of later replacement or runtime execution in an authenticated exchange.
@@ -82,4 +84,4 @@ AMD64 exact entry bytes for `sub_147952F40`, captured in [identity assembly evid
 
 Mask: `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx` (32 fixed bytes). This is a code-search pattern, not packet data; no uniqueness or cross-build stability claim. The central 21-pattern inventory remains unchanged.
 
-Next concrete target: locate the construction/assignment of the pointee in primary provider `+0x200` and inspect its slot `+0x10`, checking all object-base adjustments. Constructor `sub_14793EDC0` initializes the region at `0x14793F1A0` to zero; neighboring member setters and identical displacements on secondary interfaces are insufficient to identify the pointee. Reuse the newly proven provider identity when following actual assignments. [Verification report](../Evidence/provider-documentation-checks.md).
+The [sender follow-up](Sender.md) resolves the former construction/slot target through secondary-interface arithmetic. Next trace the matched connection entry's `+0x118` interface and slot `+8`, concrete stream arguments, selector transitions and later replacements. Constructor `sub_14793EDC0`'s initial zeroing at `0x14793F1A0` remains valid. [Earlier provider-only verification](../Evidence/provider-documentation-checks.md) records the scope before this sender extension.

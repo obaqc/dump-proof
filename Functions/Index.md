@@ -107,7 +107,7 @@ CONFIRMED observed operations; role boundaries and cross-references are in [Pack
 | `sub_143EE01A0`, `0x143EE01A0` / `0x3EE01A0` | Context destination and input bundle; base initialization then vtable installation | [Pseudocode](../Evidence/delivery-function-143ee01a0.md), [assembly](../Evidence/delivery-assembly-143ee01a0.md) |
 | `sub_1479C1AF0`, `0x1479C1AF0` / `0x79C1AF0` | Context destination and input bundle; copies input `+0x20` to context `+0x80` | [Pseudocode](../Evidence/delivery-function-1479c1af0.md), [assembly](../Evidence/delivery-assembly-1479c1af0.md) |
 | `sub_141285B90`, `0x141285B90` / `0x1285B90` | Recovered three arguments; third supplies provider pointer at `+0`; slot `+0x840` supplies constructor input `+0x20` | [Truncated pseudocode](../Evidence/delivery-function-141285b90.md), [complete assembly](../Evidence/delivery-assembly-141285b90.md) |
-| `sub_1479720D0`, `0x1479720D0` / `0x79720D0` | Identified provider object; returns member `+0x200`; Login-provider association CONFIRMED for traced creator/callable path; concrete returned pointee UNKNOWN | [Pseudocode](../Evidence/delivery-function-1479720d0-checked.md), [assembly](../Evidence/delivery-assembly-1479720d0.md), [new identity proof](../Login/Provider.md) |
+| `sub_1479720D0`, `0x1479720D0` / `0x79720D0` | Identified provider object; returns member `+0x200`; traced setup installs sender table `0x1503BBC40`; later replacements UNKNOWN | [Pseudocode](../Evidence/delivery-function-1479720d0-checked.md), [assembly](../Evidence/delivery-assembly-1479720d0.md), [provider identity](../Login/Provider.md), [sender construction](../Login/Sender.md) |
 
 ```cpp
 _QWORD *__fastcall sub_142B65520(_QWORD *a1, int a2);
@@ -171,3 +171,17 @@ __int64 __fastcall sub_147979D30(__int64 a1, __int128 *a2);
 ```
 
 The large allocation function's pseudocode remains truncated. Its third-argument flow and getter invocation are established against complete assembly, not invented source types. One additional exact 32-byte AMD64 entry/mask is kept on [Provider.md](../Login/Provider.md), separate from the central 21 patterns. No new wire encoding is inferred from this provider trace.
+
+## Concrete outgoing sender follow-up
+
+CONFIRMED for the traced creator/setup path. [Sender.md](../Login/Sender.md) records installation, base adjustments, recovered prototypes, one exact AMD64 pattern, branch conditions and evidence limits. Returns below are recovered residues, not established send-success values.
+
+| Function VA / provisional RVA | Inputs and observed operation | Evidence |
+| --- | --- | --- |
+| `sub_147942FD0`, `0x147942FD0` / `0x7942FD0` | Secondary provider `+0xA0`, setup bundle; moves input `+0x18` to secondary `+0x160` = primary `+0x200`; clears source and conditionally releases old pointee | [Bounded assembly](../Evidence/provider-sender-installation-assembly.md); pseudocode truncated |
+| `sub_142B4E750`, `0x142B4E750` / `0x2B4E750` | Sender and live `rdx` packet; selects table offset `+0x20` or `+0x48` by byte `+0x28`; recovered one-argument prototype incomplete | [Complete 14-instruction assembly and pseudocode](../Evidence/provider-sender-slot-142b4e750.md) |
+| `sub_142B4EF20`, `0x142B4EF20` / `0x2B4EF20` | Sender, packet; copies sender byte `+0x18` to packet `+0x10`, selects/defaults record and calls routing helper with fourth argument zero | [Complete 136-instruction assembly and pseudocode](../Evidence/provider-sender-dispatch-branches.md) |
+| `sub_142B4F1C0`, `0x142B4F1C0` / `0x2B4F1C0` | Sender, packet; conditionally gathers records and invokes sender slot `+0x38` | [Complete 119-instruction assembly and pseudocode](../Evidence/provider-sender-dispatch-branches.md) |
+| `sub_142B4EC90`, `0x142B4EC90` / `0x2B4EC90` | Sender, record range, packet; conditional interceptors, header/packet writer and per-record handoff | [Complete 161-instruction assembly and pseudocode](../Evidence/provider-sender-packet-routing.md) |
+| `sub_142B4E820`, `0x142B4E820` / `0x2B4E820` | Routing base, record, packet, byte; interceptors, header bit composition, stream `+0x60`, packet `+0x28`, downstream handoff | [Complete 276-instruction assembly and pseudocode](../Evidence/provider-sender-packet-routing.md) |
+| `sub_142B713F0`, `0x142B713F0` / `0x2B713F0` | Routing base, record, packet, serialized string-like storage; entry match and conditional entry `+0x118` interface slot `+8` | [Complete 180-instruction assembly](../Evidence/provider-sender-connection-handoff-assembly.md), [pseudocode](../Evidence/provider-sender-state-and-handoff.md) |

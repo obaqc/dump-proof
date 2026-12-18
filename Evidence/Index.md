@@ -131,6 +131,24 @@ The initial [member-140 byte search](provider-member-140-navigation.md) did not 
 
 [Provider artifact checks](provider-documentation-checks.md) verify five complete functions / 422 instructions, 88 bounded installation/transfer instructions, exact pointer-flow instructions, table arithmetic, entry bytes, backup/inventory preservation and current local links. No live delivery, runtime server registration or authentication test was performed.
 
+## Concrete sender follow-up, 2026-12-18
+
+CONFIRMED [sender proof](../Login/Sender.md): setup `sub_147942FD0` receives primary provider `+0xA0`, so its `+0x160` assignment writes primary `+0x200`. The creator supplies table `0x1503BBC40`; slot `+0x10` resolves to selector `sub_142B4E750`. Six complete functions / 886 checked instructions trace selector branches, header composition, packet writer calls and the conditional entry `+0x118` / slot `+8` boundary. Earlier provider-only UNKNOWN pointee wording is superseded for this setup path. Ten documents were preserved in [sender-pass backups](Backups/2026-12-18-sender-pass/).
+
+| Capture | Scope / limitations |
+| --- | --- |
+| [Sender installation and tables](provider-sender-installation-assembly.md) | 178 creator instructions, 27 setup-prefix instructions and 11 move/replacement instructions; sender and secondary-provider table bytes |
+| [Register provenance](provider-sender-register-provenance.md), [output register](provider-sender-creator-output-search.md), [output spill](provider-sender-output-spill-search.md) | 22/26 bounded creator instructions and checked setup/output searches. The 300-match general `mov` query is paginated navigation, not an exhaustive query |
+| [Slot +0x10](provider-sender-slot-142b4e750.md) | Complete 14-instruction selector; recovered one-argument prototype omits forwarded live packet `rdx`; table xrefs |
+| [Selector branches](provider-sender-dispatch-branches.md) | Complete 136/119-instruction assembly and pseudocode for `sub_142B4EF20` / `sub_142B4F1C0` |
+| [Packet routing](provider-sender-packet-routing.md) | Complete 161/276-instruction assembly and pseudocode for `sub_142B4EC90` / `sub_142B4E820`; distinct bases, header bits and packet-writer registers |
+| [Connection handoff assembly](provider-sender-connection-handoff-assembly.md), [state/handoff pseudocode](provider-sender-state-and-handoff.md) | Complete 180-instruction helper; matched-entry `+0x118`, slot `+8`; other state methods are pseudocode navigation |
+| [Exact sender entry bytes](provider-sender-entry-bytes.md) | 32 fixed AMD64 bytes; includes call displacement and partial final instruction; no uniqueness/stability claim |
+| [Owner navigation](provider-sender-owner-143ed81a0.md), [creator navigation](provider-sender-creator-14128ae90.md) | Additional independent-callback leads; not joined to sender installation proof |
+| [Setup decompilation attempt](provider-initialization-147942fd0.md), [assembly attempt](provider-setup-truncated-assembly.md) | Explicitly INCOMPLETE: 1,024-character decompiler excerpt; assembly has only 10 actual lines despite reported 4,768 and done cursor. Neither is a complete setup-body audit |
+
+[Sender artifact checks](sender-documentation-checks.md) and [reproducible verifier](verify-sender-proof.py) validate counts, exact instructions, table pointers, member/bundle arithmetic, byte pattern, backups and local Markdown targets. The full setup body, all later replacements, stream vptr/mode provenance and actual transport remain unresolved. No IDB mutation or analyzed-binary execution was performed.
+
 ## Capture limitations retained from earlier passes
 
 - [function-14a0b8e40.md](function-14a0b8e40.md) contains a tool-truncated decompiler body (`... [55536 chars total]`). Its prototype and partial locals are retained; do not cite it as a complete body.

@@ -1,6 +1,6 @@
-# Provider setup complete assembly
+# Provider setup assembly attempt: INCOMPLETE
 
-Windows Client 26.70.i64; AMD64; session ab1c78d6; 2026-12-18. Validate actual instruction count and cursor before calling this complete.
+Windows Client 26.70.i64; AMD64; session ab1c78d6; 2026-12-18. INCOMPLETE: tool reports 4,768 instructions and a done cursor but retains only 10 actual lines. Do not cite this as complete assembly. Bounded prefix/store captures in provider-sender-installation-assembly.md support the documented assignment; the missing body is not supplied by this artifact.
 
 ```json
 {

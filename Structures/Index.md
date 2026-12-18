@@ -129,9 +129,28 @@ CONFIRMED provider/callable offsets for the traced `sub_1411C0E80` → `sub_1479
 | Primary provider | `+0` | Table `0x1505B31B0`, installed by `sub_14793EDC0` |
 | Primary provider | `+0x140/+0x148` | Moved callable table / captured allocation pointer; its invocation entry `+0x10` → `sub_141285B90` |
 | Invocation bundle in `sub_147952F40` | `+0/+8/+0x10` | Same primary provider pointer / 32-bit integer input / pointer-sized input; source meanings UNKNOWN |
-| Primary provider | `+0x200` | Pointee returned by resolved slot `+0x840` → `sub_1479720D0`; propagated to Login context `+0x80`; pointee vptr/construction UNKNOWN |
+| Primary provider | `+0x200` | Pointee returned by slot `+0x840` → `sub_1479720D0`; propagated to Login context `+0x80`; traced setup installs sender table `0x1503BBC40` |
 
 Wrapper move `sub_1408AC860` copies the captured allocation at `+8`; constructor separately transfers the table pointer and clears the source table slot. No C++ callable class layout beyond these observed words is asserted.
+
+CONFIRMED [sender installation and routing layouts](../Login/Sender.md), retaining distinct primary/secondary and routing bases:
+
+| Base | Offset | Observation / evidence |
+| --- | --- | --- |
+| Primary provider | `+0xA0` | Secondary table `0x1505B3E50`; slot `+8` → setup `sub_147942FD0` |
+| Setup input | `+0x18` | Sender pointer; loaded/cleared at `0x147943616` / `0x14794361A` |
+| Secondary provider | `+0x160` | Sender replacement at `0x147943629`; same address as primary `+0x200`; previous pointee conditionally released through slot zero with flag 1 |
+| Sender, allocation request `0x68` | `+0` | Table `0x1503BBC40`; slot `+0x10` → dispatcher `sub_142B4E750` |
+| Sender | `+0x18` | Creator input byte; copied into packet `+0x10` by zero-selector branch |
+| Sender | `+0x20` | Pointer `N`, supplied by creator context secondary `+0x30`, slot `+0x48`; concrete source class remains UNKNOWN |
+| Sender | `+0x28` | Selector initialized zero; dispatcher zero/one chooses table `+0x20/+0x48`; later transitions UNKNOWN |
+| Sender | `+0x48`, `+0x50/+0x58/+0x60` | Selector-one source pointer and vector-like output storage; initialization zeros these regions; later assignment/lifetime UNKNOWN |
+| Zero-selector routing base `N+0x20` | `+0x190` | Stream supplied to header/payload calls, absolute `N+0x1B0` |
+| Selector-one routing base `N+0x18` | `+0x190` | Stream supplied to header/payload calls, absolute `N+0x1A8`; keep separate from zero-selector base |
+| Routing input to `sub_142B713F0` | `+0xC0/+0xC8` | Begin/end of entry-pointer range |
+| Matched entry in that helper | `+0xA8/+0x199/+0x118` | Integer match / zero-state guard / interface pointer whose slot `+8` receives serialized string-like storage |
+
+Sources: [installation ranges and table bytes](../Evidence/provider-sender-installation-assembly.md), [selector branches](../Evidence/provider-sender-dispatch-branches.md), [routing assembly](../Evidence/provider-sender-packet-routing.md), [connection handoff assembly](../Evidence/provider-sender-connection-handoff-assembly.md). None establishes a complete class layout or absence of later replacement.
 
 ## RequestNetworkSettings and distinct output interfaces
 
