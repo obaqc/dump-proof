@@ -1,0 +1,2977 @@
+[
+    {
+        "fn": "0x141edfa20",
+        "size": "0x10c",
+        "id": 349,
+        "hash": "DC841F61",
+        "name": "SendPartyDestinationCookiePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "SendPartyDestinationCookiePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141ee1240",
+                "name": "sub_141EE1240"
+            },
+            {
+                "addr": "0x141f38770",
+                "name": "sub_141F38770"
+            },
+            {
+                "addr": "0x141f38b60",
+                "name": "sub_141F38B60"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141ee38d0",
+                "name": "sub_141EE38D0"
+            },
+            {
+                "addr": "0x141f3b1b0",
+                "name": "sub_141F3B1B0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141ee4340",
+        "size": "0x1c1",
+        "id": 16,
+        "hash": "0B1EC9EB",
+        "name": "ServerPlayerPostMovePositionPacket",
+        "payload": "ServerPlayerPostMovePositionPacketPayload",
+        "desc": "Is currently only used for debug draw. Packets will not be sent if debug draw is not available.",
+        "strings": [
+            "ServerPlayerPostMovePositionPacketPayload",
+            "ServerPlayerPostMovePositionPacketPaylo",
+            "ServerPlayerPostMovePositionPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Is currently only used for debug draw. Packets will not be sent if debug draw is not available.",
+            "Is currently only used for debug draw. "
+        ],
+        "calls": [
+            {
+                "addr": "0x149c4a120",
+                "name": "sub_149C4A120"
+            },
+            {
+                "addr": "0x141f43450",
+                "name": "sub_141F43450"
+            },
+            {
+                "addr": "0x141f46ce0",
+                "name": "sub_141F46CE0"
+            },
+            {
+                "addr": "0x141f479b0",
+                "name": "sub_141F479B0"
+            },
+            {
+                "addr": "0x141f44450",
+                "name": "sub_141F44450"
+            },
+            {
+                "addr": "0x141f44840",
+                "name": "sub_141F44840"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee5b90",
+                "name": "sub_141EE5B90"
+            },
+            {
+                "addr": "0x141ee61d0",
+                "name": "sub_141EE61D0"
+            },
+            {
+                "addr": "0x141f456f0",
+                "name": "sub_141F456F0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141ee71f0",
+        "size": "0x1bf",
+        "id": 347,
+        "hash": "55C5330F",
+        "name": "ServerPresenceInfoPacket",
+        "payload": "ServerPresenceInfoPacketPayload",
+        "desc": null,
+        "strings": [
+            "ServerPresenceInfoPacketPayload",
+            "presence_configuration",
+            "ServerPresenceInfoPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x149cffe30",
+                "name": "sub_149CFFE30"
+            },
+            {
+                "addr": "0x141f49590",
+                "name": "sub_141F49590"
+            },
+            {
+                "addr": "0x141f4bd10",
+                "name": "sub_141F4BD10"
+            },
+            {
+                "addr": "0x141f4ca30",
+                "name": "sub_141F4CA30"
+            },
+            {
+                "addr": "0x141f49e70",
+                "name": "sub_141F49E70"
+            },
+            {
+                "addr": "0x141f4a250",
+                "name": "sub_141F4A250"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141ee8ab0",
+                "name": "sub_141EE8AB0"
+            },
+            {
+                "addr": "0x141f4b050",
+                "name": "sub_141F4B050"
+            }
+        ]
+    },
+    {
+        "fn": "0x141ee9820",
+        "size": "0x181",
+        "id": 102,
+        "hash": "CD4DDE50",
+        "name": "ServerSettingsRequestPacket",
+        "payload": "ServerSettingsRequestPacketPayload",
+        "desc": "It is also an empty packet. There is no handler for this packet, should be removed.",
+        "strings": [
+            "ServerSettingsRequestPacketPayload",
+            "ServerSettingsRequestPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "It is also an empty packet. There is no handler for this packet, should be removed.",
+            "It is also an empty packet. There is no"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f4f4d0",
+                "name": "sub_141F4F4D0"
+            },
+            {
+                "addr": "0x141f523c0",
+                "name": "sub_141F523C0"
+            },
+            {
+                "addr": "0x141f50490",
+                "name": "sub_141F50490"
+            },
+            {
+                "addr": "0x141f50870",
+                "name": "sub_141F50870"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141eea5a0",
+                "name": "sub_141EEA5A0"
+            },
+            {
+                "addr": "0x141eeabe0",
+                "name": "sub_141EEABE0"
+            },
+            {
+                "addr": "0x141f51710",
+                "name": "sub_141F51710"
+            }
+        ]
+    },
+    {
+        "fn": "0x141eeb6a0",
+        "size": "0x205",
+        "id": 103,
+        "hash": "A3A57F1C",
+        "name": "ServerSettingsResponsePacket",
+        "payload": "ServerSettingsResponsePacketPayload",
+        "desc": null,
+        "strings": [
+            "ServerSettingsResponsePacketPayload",
+            "Form ID",
+            "Form UI JSON",
+            "ServerSettingsResponsePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f53ab0",
+                "name": "sub_141F53AB0"
+            },
+            {
+                "addr": "0x141f56d10",
+                "name": "sub_141F56D10"
+            },
+            {
+                "addr": "0x141f57a30",
+                "name": "sub_141F57A30"
+            },
+            {
+                "addr": "0x141f584c0",
+                "name": "sub_141F584C0"
+            },
+            {
+                "addr": "0x141f58620",
+                "name": "sub_141F58620"
+            },
+            {
+                "addr": "0x141f54d90",
+                "name": "sub_141F54D90"
+            },
+            {
+                "addr": "0x141f55190",
+                "name": "sub_141F55190"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141eed070",
+                "name": "sub_141EED070"
+            },
+            {
+                "addr": "0x141f55fb0",
+                "name": "sub_141F55FB0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141eedcc0",
+        "size": "0x1e3",
+        "id": 192,
+        "hash": "B8B72D5D",
+        "name": "ServerStatsPacket",
+        "payload": "ServerStatsPacketPayload",
+        "desc": "Sent from server.",
+        "strings": [
+            "ServerStatsPacketPayload",
+            "ServerTime",
+            "NetworkTime",
+            "ServerStatsPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent from server."
+        ],
+        "calls": [
+            {
+                "addr": "0x141f59320",
+                "name": "sub_141F59320"
+            },
+            {
+                "addr": "0x141f5c240",
+                "name": "sub_141F5C240"
+            },
+            {
+                "addr": "0x141f5cf10",
+                "name": "sub_141F5CF10"
+            },
+            {
+                "addr": "0x141f5d9b0",
+                "name": "sub_141F5D9B0"
+            },
+            {
+                "addr": "0x141f5a2f0",
+                "name": "sub_141F5A2F0"
+            },
+            {
+                "addr": "0x141f5a6d0",
+                "name": "sub_141F5A6D0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141eef690",
+                "name": "sub_141EEF690"
+            },
+            {
+                "addr": "0x141eefcd0",
+                "name": "sub_141EEFCD0"
+            },
+            {
+                "addr": "0x141f5b580",
+                "name": "sub_141F5B580"
+            }
+        ]
+    },
+    {
+        "fn": "0x141ef0b20",
+        "size": "0x1bf",
+        "id": 346,
+        "hash": "701A3513",
+        "name": "ServerStoreInfoPacket",
+        "payload": "ServerStoreInfoPacketPayload",
+        "desc": null,
+        "strings": [
+            "ServerStoreInfoPacketPayload",
+            "client_store_entry_point_configuration",
+            "ServerStoreInfoPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x149cffd40",
+                "name": "sub_149CFFD40"
+            },
+            {
+                "addr": "0x141f5e4a0",
+                "name": "sub_141F5E4A0"
+            },
+            {
+                "addr": "0x141f60d00",
+                "name": "sub_141F60D00"
+            },
+            {
+                "addr": "0x141f61a30",
+                "name": "sub_141F61A30"
+            },
+            {
+                "addr": "0x141f5eda0",
+                "name": "sub_141F5EDA0"
+            },
+            {
+                "addr": "0x141f5f1b0",
+                "name": "sub_141F5F1B0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141ef23b0",
+                "name": "sub_141EF23B0"
+            },
+            {
+                "addr": "0x141f5ffd0",
+                "name": "sub_141F5FFD0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141ef3110",
+        "size": "0x1c1",
+        "id": 3,
+        "hash": "326B6615",
+        "name": "ServerToClientHandshakePacket",
+        "payload": "ServerToClientHandshakePacketPayload",
+        "desc": "Sent from the server at the end of the login packet",
+        "strings": [
+            "ServerToClientHandshakePacketPayload",
+            "Handshake WebToken",
+            "ServerToClientHandshakePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent from the server at the end of the login packet",
+            "Sent from the server at the end of the "
+        ],
+        "calls": [
+            {
+                "addr": "0x149c542f0",
+                "name": "sub_149C542F0"
+            },
+            {
+                "addr": "0x141f64c70",
+                "name": "sub_141F64C70"
+            },
+            {
+                "addr": "0x141f67d00",
+                "name": "sub_141F67D00"
+            },
+            {
+                "addr": "0x141f689a0",
+                "name": "sub_141F689A0"
+            },
+            {
+                "addr": "0x141f65d90",
+                "name": "sub_141F65D90"
+            },
+            {
+                "addr": "0x141f66190",
+                "name": "sub_141F66190"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ef4bd0",
+                "name": "sub_141EF4BD0"
+            },
+            {
+                "addr": "0x141ef5210",
+                "name": "sub_141EF5210"
+            },
+            {
+                "addr": "0x141f67040",
+                "name": "sub_141F67040"
+            }
+        ]
+    },
+    {
+        "fn": "0x141ef63f0",
+        "size": "0x10c",
+        "id": 358,
+        "hash": "A6978819",
+        "name": "ServerboundCursorItemDragPacket",
+        "payload": null,
+        "desc": "Sent from the client when a cursor item split drag starts or stops.",
+        "strings": [
+            "ServerboundCursorItemDragPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent from the client when a cursor item split drag starts or stops.",
+            "Sent from the client when a cursor item"
+        ],
+        "calls": [
+            {
+                "addr": "0x141ef7c00",
+                "name": "sub_141EF7C00"
+            },
+            {
+                "addr": "0x141f6aac0",
+                "name": "sub_141F6AAC0"
+            },
+            {
+                "addr": "0x141f6aea0",
+                "name": "sub_141F6AEA0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ef8a20",
+                "name": "sub_141EF8A20"
+            },
+            {
+                "addr": "0x141ef9060",
+                "name": "sub_141EF9060"
+            },
+            {
+                "addr": "0x141f6bd40",
+                "name": "sub_141F6BD40"
+            }
+        ]
+    },
+    {
+        "fn": "0x141ef9e30",
+        "size": "0x1f3",
+        "id": 343,
+        "hash": "AEC74DD4",
+        "name": "ServerboundDataDrivenScreenClosedPacket",
+        "payload": "ServerboundDataDrivenScreenClosedPacketPayload",
+        "desc": null,
+        "strings": [
+            "ServerboundDataDrivenScreenClosedPacketPayload",
+            "ServerboundDataDrivenScreenClosedPacket",
+            "FormId",
+            "CloseReason",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x149e7c240",
+                "name": "sub_149E7C240"
+            },
+            {
+                "addr": "0x141f71410",
+                "name": "sub_141F71410"
+            },
+            {
+                "addr": "0x141f73a30",
+                "name": "sub_141F73A30"
+            },
+            {
+                "addr": "0x141f748c0",
+                "name": "sub_141F748C0"
+            },
+            {
+                "addr": "0x141f74700",
+                "name": "sub_141F74700"
+            },
+            {
+                "addr": "0x141f75290",
+                "name": "sub_141F75290"
+            },
+            {
+                "addr": "0x141f71b80",
+                "name": "sub_141F71B80"
+            },
+            {
+                "addr": "0x141f71f60",
+                "name": "sub_141F71F60"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141efb700",
+                "name": "sub_141EFB700"
+            },
+            {
+                "addr": "0x141f72d70",
+                "name": "sub_141F72D70"
+            }
+        ]
+    },
+    {
+        "fn": "0x141efc460",
+        "size": "0x1c1",
+        "id": 332,
+        "hash": "160CC97F",
+        "name": "ServerboundDataStorePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "Serverbound Data Store Update",
+            "Update",
+            "ServerboundDataStorePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x149ed4330",
+                "name": "sub_149ED4330"
+            },
+            {
+                "addr": "0x141f79ca0",
+                "name": "sub_141F79CA0"
+            },
+            {
+                "addr": "0x141f7c610",
+                "name": "sub_141F7C610"
+            },
+            {
+                "addr": "0x141f7d340",
+                "name": "sub_141F7D340"
+            },
+            {
+                "addr": "0x141f7a660",
+                "name": "sub_141F7A660"
+            },
+            {
+                "addr": "0x141f7aa70",
+                "name": "sub_141F7AA70"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141efdd30",
+                "name": "sub_141EFDD30"
+            },
+            {
+                "addr": "0x141f7b8a0",
+                "name": "sub_141F7B8A0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141eff170",
+        "size": "0x10c",
+        "id": 315,
+        "hash": "23B8DA32",
+        "name": "ServerboundDiagnosticsPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "ServerboundDiagnosticsPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f00280",
+                "name": "sub_141F00280"
+            },
+            {
+                "addr": "0x141f81620",
+                "name": "sub_141F81620"
+            },
+            {
+                "addr": "0x141f81a30",
+                "name": "sub_141F81A30"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f02c90",
+                "name": "sub_141F02C90"
+            },
+            {
+                "addr": "0x141f82830",
+                "name": "sub_141F82830"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f0b900",
+        "size": "0x10c",
+        "id": 312,
+        "hash": "562635F2",
+        "name": "ServerboundLoadingScreenPacket",
+        "payload": null,
+        "desc": "In order for the client to send a packet with StartLoadingScreen, the server needs to anticipate that this packet is coming.\nIf the server doesn't expect that we are about to start a loading screen, the server will disconnect the client.\nEndLoadingScreen is sent by the client when the loading screen closes.\nThe Loading Screen Id field will be empty if the loading screen is triggered by the initial loading into of a world.\nThe Loading Screen Id field will have a value if sent by the server. This currently happens as part of ChangeDimensionPacket if the player is alive.",
+        "strings": [
+            "ServerboundLoadingScreenPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "In order for the client to send a packet with StartLoadingScreen, the server needs to anticipate that this packet is coming.\nIf the server doesn't expect that we are about to start a loading screen, the server will disconnect the client.\nEndLoadingScreen is sent by the client when the loading screen closes.\nThe Loading Screen Id field will be empty if the loading screen is triggered by the initial loading into of a world.\nThe Loading Screen Id field will have a value if sent by the server. This currently happens as part of ChangeDimensionPacket if the player is alive.",
+            "In order for the client to send a packe"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f0d590",
+                "name": "sub_141F0D590"
+            },
+            {
+                "addr": "0x141fa6a50",
+                "name": "sub_141FA6A50"
+            },
+            {
+                "addr": "0x141fa6e40",
+                "name": "sub_141FA6E40"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141f0ebd0",
+                "name": "sub_141F0EBD0"
+            },
+            {
+                "addr": "0x141f0f210",
+                "name": "sub_141F0F210"
+            },
+            {
+                "addr": "0x141fa7cf0",
+                "name": "sub_141FA7CF0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f10150",
+        "size": "0x181",
+        "id": 356,
+        "hash": "0F425A8",
+        "name": "ServerboundMatchmakingCancelPacket",
+        "payload": "ServerboundMatchmakingCancelPacketPayload",
+        "desc": null,
+        "strings": [
+            "ServerboundMatchmakingCancelPacketPayload",
+            "ServerboundMatchmakingCancelPacketPaylo",
+            "ServerboundMatchmakingCancelPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141fb0170",
+                "name": "sub_141FB0170"
+            },
+            {
+                "addr": "0x141fb2760",
+                "name": "sub_141FB2760"
+            },
+            {
+                "addr": "0x141fb08d0",
+                "name": "sub_141FB08D0"
+            },
+            {
+                "addr": "0x141fb0cb0",
+                "name": "sub_141FB0CB0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f119b0",
+                "name": "sub_141F119B0"
+            },
+            {
+                "addr": "0x141fb1ab0",
+                "name": "sub_141FB1AB0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f12710",
+        "size": "0x10c",
+        "id": 329,
+        "hash": "D8CD159D",
+        "name": "ServerboundPackSettingChangePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "ServerboundPackSettingChangePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f13f20",
+                "name": "sub_141F13F20"
+            },
+            {
+                "addr": "0x141fb4560",
+                "name": "sub_141FB4560"
+            },
+            {
+                "addr": "0x141fb49b0",
+                "name": "sub_141FB49B0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f14f60",
+                "name": "sub_141F14F60"
+            },
+            {
+                "addr": "0x141fb5800",
+                "name": "sub_141FB5800"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f15cb0",
+        "size": "0x10c",
+        "id": 360,
+        "hash": "DE7EFDD8",
+        "name": "ServerboundRegisterAudioContentPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "ServerboundRegisterAudioContentPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f174c0",
+                "name": "sub_141F174C0"
+            },
+            {
+                "addr": "0x141fba740",
+                "name": "sub_141FBA740"
+            },
+            {
+                "addr": "0x141fbab30",
+                "name": "sub_141FBAB30"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f192e0",
+                "name": "sub_141F192E0"
+            },
+            {
+                "addr": "0x141fbb940",
+                "name": "sub_141FBB940"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f1a030",
+        "size": "0x10c",
+        "id": 362,
+        "hash": "D812DE16",
+        "name": "ServerboundRequestOnlineMusicPlaybackPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "ServerboundRequestOnlineMusicPlaybackPacket",
+            "ServerboundRequestOnlineMusicPlaybackPa",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f1b840",
+                "name": "sub_141F1B840"
+            },
+            {
+                "addr": "0x141fc69d0",
+                "name": "sub_141FC69D0"
+            },
+            {
+                "addr": "0x141fc6dd0",
+                "name": "sub_141FC6DD0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f1c640",
+                "name": "sub_141F1C640"
+            },
+            {
+                "addr": "0x141fc7bf0",
+                "name": "sub_141FC7BF0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f1d390",
+        "size": "0x10c",
+        "id": 354,
+        "hash": "97151AB6",
+        "name": "ServerboundStonecutterSetRecipePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "ServerboundStonecutterSetRecipePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f1eba0",
+                "name": "sub_141F1EBA0"
+            },
+            {
+                "addr": "0x141fcad20",
+                "name": "sub_141FCAD20"
+            },
+            {
+                "addr": "0x141fcb100",
+                "name": "sub_141FCB100"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f1f0c0",
+                "name": "sub_141F1F0C0"
+            },
+            {
+                "addr": "0x141fcbf10",
+                "name": "sub_141FCBF10"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f1ffa0",
+        "size": "0x10c",
+        "id": 39,
+        "hash": "886222B8",
+        "name": "SetActorDataPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "SetActorDataPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f217b0",
+                "name": "sub_141F217B0"
+            },
+            {
+                "addr": "0x141fcf7d0",
+                "name": "sub_141FCF7D0"
+            },
+            {
+                "addr": "0x141fcfc40",
+                "name": "sub_141FCFC40"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f21fa0",
+                "name": "sub_141F21FA0"
+            },
+            {
+                "addr": "0x141fd0ab0",
+                "name": "sub_141FD0AB0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f22d70",
+        "size": "0x10c",
+        "id": 41,
+        "hash": "A08D51D0",
+        "name": "SetActorLinkPacket",
+        "payload": null,
+        "desc": "Sent when the player starts riding something. Two are sent at a time for some reason.",
+        "strings": [
+            "SetActorLinkPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent when the player starts riding something. Two are sent at a time for some reason.",
+            "Sent when the player starts riding some"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f24980",
+                "name": "sub_141F24980"
+            },
+            {
+                "addr": "0x141fd8120",
+                "name": "sub_141FD8120"
+            },
+            {
+                "addr": "0x141fd8530",
+                "name": "sub_141FD8530"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141f24ab0",
+                "name": "sub_141F24AB0"
+            },
+            {
+                "addr": "0x141f250f0",
+                "name": "sub_141F250F0"
+            },
+            {
+                "addr": "0x141fd9400",
+                "name": "sub_141FD9400"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f25ba0",
+        "size": "0x10c",
+        "id": 40,
+        "hash": "85BDAD12",
+        "name": "SetActorMotionPacket",
+        "payload": null,
+        "desc": "\n\tIt is primarily relevant for client predicted entities like the player or a boat or horse they are in control of.\n\tFor most other actor types it does nothing.<br>\n\tThis is one of the packets that can directly affect player motion, for others, see:<br>\n\t- MovePlayerPacket<br>\n\t- CorrectPlayerMovePredictionPacket\n\t",
+        "strings": [
+            "SetActorMotionPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "\n\tIt is primarily relevant for client predicted entities like the player or a boat or horse they are in control of.\n\tFor most other actor types it does nothing.<br>\n\tThis is one of the packets that can directly affect player motion, for others, see:<br>\n\t- MovePlayerPacket<br>\n\t- CorrectPlayerMovePredictionPacket\n\t",
+            "\n\tIt is primarily relevant for client"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f27630",
+                "name": "sub_141F27630"
+            },
+            {
+                "addr": "0x141fdde00",
+                "name": "sub_141FDDE00"
+            },
+            {
+                "addr": "0x141fde1f0",
+                "name": "sub_141FDE1F0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141f27760",
+                "name": "sub_141F27760"
+            },
+            {
+                "addr": "0x141f27da0",
+                "name": "sub_141F27DA0"
+            },
+            {
+                "addr": "0x141fdf0a0",
+                "name": "sub_141FDF0A0"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f29120",
+        "size": "0x1bc",
+        "id": 59,
+        "hash": "814DA10A",
+        "name": "SetCommandsEnabledPacket",
+        "payload": "SetCommandsEnabledPacketPayload",
+        "desc": "see SimpleEventPacket",
+        "strings": [
+            "SetCommandsEnabledPacketPayload",
+            "Commands Enabled",
+            "SetCommandsEnabledPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "see SimpleEventPacket"
+        ],
+        "calls": [
+            {
+                "addr": "0x141fe2ab0",
+                "name": "sub_141FE2AB0"
+            },
+            {
+                "addr": "0x141fe59c0",
+                "name": "sub_141FE59C0"
+            },
+            {
+                "addr": "0x141fe6680",
+                "name": "sub_141FE6680"
+            },
+            {
+                "addr": "0x141fe3a80",
+                "name": "sub_141FE3A80"
+            },
+            {
+                "addr": "0x141fe3e60",
+                "name": "sub_141FE3E60"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141f2a920",
+                "name": "sub_141F2A920"
+            },
+            {
+                "addr": "0x141f2af60",
+                "name": "sub_141F2AF60"
+            },
+            {
+                "addr": "0x141fe4d00",
+                "name": "sub_141FE4D00"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f2b990",
+        "size": "0x10c",
+        "id": 105,
+        "hash": "434C1FD6",
+        "name": "SetDefaultGameTypePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "SetDefaultGameTypePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f2d160",
+                "name": "sub_141F2D160"
+            },
+            {
+                "addr": "0x141fe8780",
+                "name": "sub_141FE8780"
+            },
+            {
+                "addr": "0x141fe8b60",
+                "name": "sub_141FE8B60"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f2e020",
+                "name": "sub_141F2E020"
+            },
+            {
+                "addr": "0x141fe9970",
+                "name": "sub_141FE9970"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f2ea50",
+        "size": "0x10c",
+        "id": 60,
+        "hash": "DF1353DA",
+        "name": "SetDifficultyPacket",
+        "payload": null,
+        "desc": "Used for when a client changes difficulty through the menu or when the server changes the difficulty.",
+        "strings": [
+            "SetDifficultyPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Used for when a client changes difficulty through the menu or when the server changes the difficulty.",
+            "Used for when a client changes difficul"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f30330",
+                "name": "sub_141F30330"
+            },
+            {
+                "addr": "0x141ff03a0",
+                "name": "sub_141FF03A0"
+            },
+            {
+                "addr": "0x141ff0780",
+                "name": "sub_141FF0780"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141f30d50",
+                "name": "sub_141F30D50"
+            },
+            {
+                "addr": "0x141f31390",
+                "name": "sub_141F31390"
+            },
+            {
+                "addr": "0x141ff1630",
+                "name": "sub_141FF1630"
+            }
+        ]
+    },
+    {
+        "fn": "0x141f32030",
+        "size": "0x10c",
+        "id": 107,
+        "hash": "15DC3E46",
+        "name": "SetDisplayObjectivePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "SetDisplayObjectivePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x141f343f0",
+                "name": "sub_141F343F0"
+            },
+            {
+                "addr": "0x141ff4c50",
+                "name": "sub_141FF4C50"
+            },
+            {
+                "addr": "0x141ff5130",
+                "name": "sub_141FF5130"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x141f34f20",
+                "name": "sub_141F34F20"
+            },
+            {
+                "addr": "0x141ff5ff0",
+                "name": "sub_141FF5FF0"
+            }
+        ]
+    },
+    {
+        "fn": "0x1422ee2f0",
+        "size": "0x10c",
+        "id": 133,
+        "hash": "A43CC91B",
+        "name": "StructureTemplateDataResponsePacket",
+        "payload": null,
+        "desc": "The client sends a packet to the server, from there the structure is built and then put into a Tag where it is sent back to the client, from there you can view the structure in the Structure Block Screen. Currently this functionality is completely disabled and does nothing. Used to reply to a request for structure information.",
+        "strings": [
+            "StructureTemplateDataResponsePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "The client sends a packet to the server, from there the structure is built and then put into a Tag where it is sent back to the client, from there you can view the structure in the Structure Block Screen. Currently this functionality is completely disabled and does nothing. Used to reply to a request for structure information.",
+            "The client sends a packet to the server"
+        ],
+        "calls": [
+            {
+                "addr": "0x1422f0240",
+                "name": "sub_1422F0240"
+            },
+            {
+                "addr": "0x1423512c0",
+                "name": "sub_1423512C0"
+            },
+            {
+                "addr": "0x1423516c0",
+                "name": "sub_1423516C0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x1422f1630",
+                "name": "sub_1422F1630"
+            },
+            {
+                "addr": "0x1422f1c70",
+                "name": "sub_1422F1C70"
+            },
+            {
+                "addr": "0x142352580",
+                "name": "sub_142352580"
+            }
+        ]
+    },
+    {
+        "fn": "0x143a812f0",
+        "size": "0x10c",
+        "id": 139,
+        "hash": "714B3FDE",
+        "name": "MultiplayerSettingsPacket",
+        "payload": null,
+        "desc": "\n\tThis is used by EDU for joining players and removing players from your session,\n\tthe settings (there is only one) is an enum for enabling/disabling/refreshing multiplayer join codes.\n\tStarts on the client, and a response to the client is issued from the server.\n\t",
+        "strings": [
+            "MultiplayerSettingsPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "\n\tThis is used by EDU for joining players and removing players from your session,\n\tthe settings (there is only one) is an enum for enabling/disabling/refreshing multiplayer join codes.\n\tStarts on the client, and a response to the client is issued from the server.\n\t",
+            "\n\tThis is used by EDU for joining pla"
+        ],
+        "calls": [
+            {
+                "addr": "0x143a82bd0",
+                "name": "sub_143A82BD0"
+            },
+            {
+                "addr": "0x143affbd0",
+                "name": "sub_143AFFBD0"
+            },
+            {
+                "addr": "0x143afffb0",
+                "name": "sub_143AFFFB0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143a84030",
+                "name": "sub_143A84030"
+            },
+            {
+                "addr": "0x143a84670",
+                "name": "sub_143A84670"
+            },
+            {
+                "addr": "0x143b00e60",
+                "name": "sub_143B00E60"
+            }
+        ]
+    },
+    {
+        "fn": "0x143a85360",
+        "size": "0x10c",
+        "id": 121,
+        "hash": "432BC8A7",
+        "name": "NetworkChunkPublisherUpdatePacket",
+        "payload": null,
+        "desc": "Used (from the server) when a user's Chunk View moves, I.e. the area that determines what chunks exist. For ClientSideGeneration we also send the client a list of ChunkPos that the Server will fully build.",
+        "strings": [
+            "NetworkChunkPublisherUpdatePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Used (from the server) when a user's Chunk View moves, I.e. the area that determines what chunks exist. For ClientSideGeneration we also send the client a list of ChunkPos that the Server will fully build.",
+            "Used (from the server) when a user's Ch"
+        ],
+        "calls": [
+            {
+                "addr": "0x143a873c0",
+                "name": "sub_143A873C0"
+            },
+            {
+                "addr": "0x143b091b0",
+                "name": "sub_143B091B0"
+            },
+            {
+                "addr": "0x143b095a0",
+                "name": "sub_143B095A0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143a87cf0",
+                "name": "sub_143A87CF0"
+            },
+            {
+                "addr": "0x143a88330",
+                "name": "sub_143A88330"
+            },
+            {
+                "addr": "0x143b0a460",
+                "name": "sub_143B0A460"
+            }
+        ]
+    },
+    {
+        "fn": "0x143a893b0",
+        "size": "0x10c",
+        "id": 143,
+        "hash": "DBBC3CB0",
+        "name": "NetworkSettingsPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "NetworkSettingsPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x143a8b830",
+                "name": "sub_143A8B830"
+            },
+            {
+                "addr": "0x143b122d0",
+                "name": "sub_143B122D0"
+            },
+            {
+                "addr": "0x143b126d0",
+                "name": "sub_143B126D0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143a8cdf0",
+                "name": "sub_143A8CDF0"
+            },
+            {
+                "addr": "0x143b134f0",
+                "name": "sub_143B134F0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143a8dfb0",
+        "size": "0x10c",
+        "id": 115,
+        "hash": "8F2EDDEB",
+        "name": "NetworkStackLatencyPacket",
+        "payload": null,
+        "desc": "DEPRECATED. Was for testing/debug/telemetry: Used to provide ping time to in game debug graph, also for realms telemetry of actual in game latency.  Sent from both client & server.",
+        "strings": [
+            "NetworkStackLatencyPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "DEPRECATED. Was for testing/debug/telemetry: Used to provide ping time to in game debug graph, also for realms telemetry of actual in game latency.  Sent from both client & server.",
+            "DEPRECATED. Was for testing/debug/telem"
+        ],
+        "calls": [
+            {
+                "addr": "0x143a8fb90",
+                "name": "sub_143A8FB90"
+            },
+            {
+                "addr": "0x143b201b0",
+                "name": "sub_143B201B0"
+            },
+            {
+                "addr": "0x143b20660",
+                "name": "sub_143B20660"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143a900e0",
+                "name": "sub_143A900E0"
+            },
+            {
+                "addr": "0x143a90720",
+                "name": "sub_143A90720"
+            },
+            {
+                "addr": "0x143b21430",
+                "name": "sub_143B21430"
+            }
+        ]
+    },
+    {
+        "fn": "0x143a916b0",
+        "size": "0x10c",
+        "id": 169,
+        "hash": "2A493F76",
+        "name": "NpcDialoguePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "NpcDialoguePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x143a93fe0",
+                "name": "sub_143A93FE0"
+            },
+            {
+                "addr": "0x143b25820",
+                "name": "sub_143B25820"
+            },
+            {
+                "addr": "0x143b25d00",
+                "name": "sub_143B25D00"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143a95610",
+                "name": "sub_143A95610"
+            },
+            {
+                "addr": "0x143b26bc0",
+                "name": "sub_143B26BC0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143a97650",
+        "size": "0x10c",
+        "id": 98,
+        "hash": "E14BD50D",
+        "name": "NpcRequestPacket",
+        "payload": null,
+        "desc": "A request is made from the client during an interaction with an NPC then the request is processed by the server. \n\tActor MUST have the NPCComponent to be handled. \n\tWe currently only use this for EDU, but the goal was to expose the NPC Component to creators.",
+        "strings": [
+            "NpcRequestPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "A request is made from the client during an interaction with an NPC then the request is processed by the server. \n\tActor MUST have the NPCComponent to be handled. \n\tWe currently only use this for EDU, but the goal was to expose the NPC Component to creators.",
+            "A request is made from the client durin"
+        ],
+        "calls": [
+            {
+                "addr": "0x143a99af0",
+                "name": "sub_143A99AF0"
+            },
+            {
+                "addr": "0x143b30a50",
+                "name": "sub_143B30A50"
+            },
+            {
+                "addr": "0x143b30e40",
+                "name": "sub_143B30E40"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143a9bf10",
+                "name": "sub_143A9BF10"
+            },
+            {
+                "addr": "0x143a9c550",
+                "name": "sub_143A9C550"
+            },
+            {
+                "addr": "0x143b31ce0",
+                "name": "sub_143B31CE0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143a9d990",
+        "size": "0x10c",
+        "id": 130,
+        "hash": "C0208C33",
+        "name": "OnScreenTextureAnimationPacket",
+        "payload": null,
+        "desc": "Sent from the player (and in one case from the village) to make those really cool animated effects for the hero of the village and the totem saving you. Just an id (unsigned int). At least thats what the code suggests. May be obsolete / deprecated.",
+        "strings": [
+            "OnScreenTextureAnimationPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent from the player (and in one case from the village) to make those really cool animated effects for the hero of the village and the totem saving you. Just an id (unsigned int). At least thats what the code suggests. May be obsolete / deprecated.",
+            "Sent from the player (and in one case f"
+        ],
+        "calls": [
+            {
+                "addr": "0x143a9f0e0",
+                "name": "sub_143A9F0E0"
+            },
+            {
+                "addr": "0x143b3b220",
+                "name": "sub_143B3B220"
+            },
+            {
+                "addr": "0x143b3b600",
+                "name": "sub_143B3B600"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143a9f210",
+                "name": "sub_143A9F210"
+            },
+            {
+                "addr": "0x143a9f850",
+                "name": "sub_143A9F850"
+            },
+            {
+                "addr": "0x143b3c4b0",
+                "name": "sub_143B3C4B0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143aa02d0",
+        "size": "0x1e8",
+        "id": 303,
+        "hash": "38AF940",
+        "name": "OpenSignPacket",
+        "payload": "OpenSignPacketPayload",
+        "desc": null,
+        "strings": [
+            "OpenSignPacketPayload",
+            "Is Front Side",
+            "OpenSignPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x149ebc9f0",
+                "name": "sub_149EBC9F0"
+            },
+            {
+                "addr": "0x143b3f230",
+                "name": "sub_143B3F230"
+            },
+            {
+                "addr": "0x143b42110",
+                "name": "sub_143B42110"
+            },
+            {
+                "addr": "0x143b42de0",
+                "name": "sub_143B42DE0"
+            },
+            {
+                "addr": "0x143b43880",
+                "name": "sub_143B43880"
+            },
+            {
+                "addr": "0x143b40230",
+                "name": "sub_143B40230"
+            },
+            {
+                "addr": "0x143b40630",
+                "name": "sub_143B40630"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143aa1cd0",
+                "name": "sub_143AA1CD0"
+            },
+            {
+                "addr": "0x143b41450",
+                "name": "sub_143B41450"
+            }
+        ]
+    },
+    {
+        "fn": "0x143aa28c0",
+        "size": "0x10c",
+        "id": 156,
+        "hash": "6EB6B998",
+        "name": "PacketViolationWarningPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "PacketViolationWarningPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x143aa4ea0",
+                "name": "sub_143AA4EA0"
+            },
+            {
+                "addr": "0x143b45d10",
+                "name": "sub_143B45D10"
+            },
+            {
+                "addr": "0x143b46110",
+                "name": "sub_143B46110"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143aa6d50",
+                "name": "sub_143AA6D50"
+            },
+            {
+                "addr": "0x143b46f30",
+                "name": "sub_143B46F30"
+            }
+        ]
+    },
+    {
+        "fn": "0x143aa7fc0",
+        "size": "0x1bf",
+        "id": 342,
+        "hash": "F2CD6C41",
+        "name": "PartyChangedPacket",
+        "payload": "PartyChangedPacketPayload",
+        "desc": null,
+        "strings": [
+            "PartyChangedPacketPayload",
+            "party_info",
+            "PartyChangedPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x14355cfb0",
+                "name": "sub_14355CFB0"
+            },
+            {
+                "addr": "0x143b53140",
+                "name": "sub_143B53140"
+            },
+            {
+                "addr": "0x143b558a0",
+                "name": "sub_143B558A0"
+            },
+            {
+                "addr": "0x143b565c0",
+                "name": "sub_143B565C0"
+            },
+            {
+                "addr": "0x143b53a00",
+                "name": "sub_143B53A00"
+            },
+            {
+                "addr": "0x143b53de0",
+                "name": "sub_143B53DE0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143aa9880",
+                "name": "sub_143AA9880"
+            },
+            {
+                "addr": "0x143b54be0",
+                "name": "sub_143B54BE0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143aaa5d0",
+        "size": "0x10c",
+        "id": 350,
+        "hash": "F5D49CCC",
+        "name": "PartyDestinationCookieResponsePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "PartyDestinationCookieResponsePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x143aabde0",
+                "name": "sub_143AABDE0"
+            },
+            {
+                "addr": "0x143b596e0",
+                "name": "sub_143B596E0"
+            },
+            {
+                "addr": "0x143b59ae0",
+                "name": "sub_143B59AE0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143aacbe0",
+                "name": "sub_143AACBE0"
+            },
+            {
+                "addr": "0x143b5a900",
+                "name": "sub_143B5A900"
+            }
+        ]
+    },
+    {
+        "fn": "0x143aad7b0",
+        "size": "0x10c",
+        "id": 99,
+        "hash": "D3BD30B0",
+        "name": "PhotoTransferPacket",
+        "payload": null,
+        "desc": "\n\tWhen the player uses the camera item or adds a photo to the scrapbook it sends the photo to the server,\n\tthen the server sends a response back on whether that was successful or not.\n\tEither uploads a photo to the server's photoStorage or request one from it to be stored in client's photoStorage.\n\tIf no mPhotoData is provided it is a request for the given filename.\n\t",
+        "strings": [
+            "PhotoTransferPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "\n\tWhen the player uses the camera item or adds a photo to the scrapbook it sends the photo to the server,\n\tthen the server sends a response back on whether that was successful or not.\n\tEither uploads a photo to the server's photoStorage or request one from it to be stored in client's photoStorage.\n\tIf no mPhotoData is provided it is a request for the given filename.\n\t",
+            "\n\tWhen the player uses the camera ite"
+        ],
+        "calls": [
+            {
+                "addr": "0x143ab0450",
+                "name": "sub_143AB0450"
+            },
+            {
+                "addr": "0x143b5f330",
+                "name": "sub_143B5F330"
+            },
+            {
+                "addr": "0x143b5f810",
+                "name": "sub_143B5F810"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143ab27f0",
+                "name": "sub_143AB27F0"
+            },
+            {
+                "addr": "0x143ab2e30",
+                "name": "sub_143AB2E30"
+            },
+            {
+                "addr": "0x143b60760",
+                "name": "sub_143B60760"
+            }
+        ]
+    },
+    {
+        "fn": "0x143ab5080",
+        "size": "0x10c",
+        "id": 86,
+        "hash": "CD8B84DA",
+        "name": "PlaySoundPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "PlaySoundPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x143ab5da0",
+                "name": "sub_143AB5DA0"
+            },
+            {
+                "addr": "0x143b6df80",
+                "name": "sub_143B6DF80"
+            },
+            {
+                "addr": "0x143b6e3a0",
+                "name": "sub_143B6E3A0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143ab7090",
+                "name": "sub_143AB7090"
+            },
+            {
+                "addr": "0x143b6f1e0",
+                "name": "sub_143B6F1E0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143ab85d0",
+        "size": "0x1de",
+        "id": 2,
+        "hash": "757515E1",
+        "name": "PlayStatusPacket",
+        "payload": "PlayStatusPacketPayload",
+        "desc": "\n\tUsed after the Server handles a Login or (Sub)Client Authentication Packet\n\tIf everything is good, then it sends this packet to the client to finish the handshake.\n\tIf everything is not good, it terminates the connection.\n\t",
+        "strings": [
+            "PlayStatusPacketPayload",
+            "Status",
+            "PlayStatusPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "\n\tUsed after the Server handles a Login or (Sub)Client Authentication Packet\n\tIf everything is good, then it sends this packet to the client to finish the handshake.\n\tIf everything is not good, it terminates the connection.\n\t",
+            "\n\tUsed after the Server handles a Log"
+        ],
+        "calls": [
+            {
+                "addr": "0x143aba900",
+                "name": "sub_143ABA900"
+            },
+            {
+                "addr": "0x143b77210",
+                "name": "sub_143B77210"
+            },
+            {
+                "addr": "0x143b7e9a0",
+                "name": "sub_143B7E9A0"
+            },
+            {
+                "addr": "0x143b7f670",
+                "name": "sub_143B7F670"
+            },
+            {
+                "addr": "0x143b80420",
+                "name": "sub_143B80420"
+            },
+            {
+                "addr": "0x143b781e0",
+                "name": "sub_143B781E0"
+            },
+            {
+                "addr": "0x143b785c0",
+                "name": "sub_143B785C0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143ab9f80",
+                "name": "sub_143AB9F80"
+            },
+            {
+                "addr": "0x143aba5c0",
+                "name": "sub_143ABA5C0"
+            },
+            {
+                "addr": "0x143b79470",
+                "name": "sub_143B79470"
+            }
+        ]
+    },
+    {
+        "fn": "0x143abd5f0",
+        "size": "0x10c",
+        "id": 36,
+        "hash": "689FF2E2",
+        "name": "PlayerActionPacket",
+        "payload": null,
+        "desc": "The expected actions change depending on the ServerAuthMovementMode specified in the StartGamePacket.\n\tSee the PlayerActionType enum for details on which have differing behavior.\n\tSee also PlayerAuthInputPacket and InventoryTransactionPacket for similar types of player actions.",
+        "strings": [
+            "PlayerActionPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "The expected actions change depending on the ServerAuthMovementMode specified in the StartGamePacket.\n\tSee the PlayerActionType enum for details on which have differing behavior.\n\tSee also PlayerAuthInputPacket and InventoryTransactionPacket for similar types of player actions.",
+            "The expected actions change depending o"
+        ],
+        "calls": [
+            {
+                "addr": "0x143abf820",
+                "name": "sub_143ABF820"
+            },
+            {
+                "addr": "0x143b81d50",
+                "name": "sub_143B81D50"
+            },
+            {
+                "addr": "0x143b82140",
+                "name": "sub_143B82140"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143ac0120",
+                "name": "sub_143AC0120"
+            },
+            {
+                "addr": "0x143ac0760",
+                "name": "sub_143AC0760"
+            },
+            {
+                "addr": "0x143b82ff0",
+                "name": "sub_143B82FF0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143ac19b0",
+        "size": "0x10c",
+        "id": 149,
+        "hash": "F580650E",
+        "name": "PlayerArmorDamagePacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "PlayerArmorDamagePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x143ac31c0",
+                "name": "sub_143AC31C0"
+            },
+            {
+                "addr": "0x143b8aaf0",
+                "name": "sub_143B8AAF0"
+            },
+            {
+                "addr": "0x143b8aee0",
+                "name": "sub_143B8AEE0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143ac43c0",
+                "name": "sub_143AC43C0"
+            },
+            {
+                "addr": "0x143b8bcf0",
+                "name": "sub_143B8BCF0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143ac59d0",
+        "size": "0x10c",
+        "id": 144,
+        "hash": "0C70702A",
+        "name": "PlayerAuthInputPacket",
+        "payload": null,
+        "desc": "These are for Server Authoritative Movement to sync all player input with the server.",
+        "strings": [
+            "PlayerAuthInputPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "These are for Server Authoritative Movement to sync all player input with the server.",
+            "These are for Server Authoritative Move"
+        ],
+        "calls": [
+            {
+                "addr": "0x143ac7620",
+                "name": "sub_143AC7620"
+            },
+            {
+                "addr": "0x143b97140",
+                "name": "sub_143B97140"
+            },
+            {
+                "addr": "0x143b97620",
+                "name": "sub_143B97620"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141f24ab0",
+                "name": "sub_141F24AB0"
+            },
+            {
+                "addr": "0x143ad0460",
+                "name": "sub_143AD0460"
+            },
+            {
+                "addr": "0x143b984d0",
+                "name": "sub_143B984D0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143adfee0",
+        "size": "0x10c",
+        "id": 146,
+        "hash": "195600A5",
+        "name": "PlayerEnchantOptionsPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "PlayerEnchantOptionsPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x143ae16f0",
+                "name": "sub_143AE16F0"
+            },
+            {
+                "addr": "0x143bd3070",
+                "name": "sub_143BD3070"
+            },
+            {
+                "addr": "0x143bd3470",
+                "name": "sub_143BD3470"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143ae22b0",
+                "name": "sub_143AE22B0"
+            },
+            {
+                "addr": "0x143bd4280",
+                "name": "sub_143BD4280"
+            }
+        ]
+    },
+    {
+        "fn": "0x143ae2e30",
+        "size": "0x10c",
+        "id": 160,
+        "hash": "699ABD98",
+        "name": "PlayerFogPacket",
+        "payload": null,
+        "desc": "This is the packet that tracks the active fog stack from the server so the local players can apply different fog settings.",
+        "strings": [
+            "PlayerFogPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "This is the packet that tracks the active fog stack from the server so the local players can apply different fog settings.",
+            "This is the packet that tracks the acti"
+        ],
+        "calls": [
+            {
+                "addr": "0x143ae4370",
+                "name": "sub_143AE4370"
+            },
+            {
+                "addr": "0x143bdcbe0",
+                "name": "sub_143BDCBE0"
+            },
+            {
+                "addr": "0x143bdcfe0",
+                "name": "sub_143BDCFE0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143ae4f30",
+                "name": "sub_143AE4F30"
+            },
+            {
+                "addr": "0x143ae5570",
+                "name": "sub_143AE5570"
+            },
+            {
+                "addr": "0x143bdde90",
+                "name": "sub_143BDDE90"
+            }
+        ]
+    },
+    {
+        "fn": "0x143ae60d0",
+        "size": "0x10c",
+        "id": 48,
+        "hash": "64D8B584",
+        "name": "PlayerHotbarPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "PlayerHotbarPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x143ae7d00",
+                "name": "sub_143AE7D00"
+            },
+            {
+                "addr": "0x143be1400",
+                "name": "sub_143BE1400"
+            },
+            {
+                "addr": "0x143be17f0",
+                "name": "sub_143BE17F0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x143ae8400",
+                "name": "sub_143AE8400"
+            },
+            {
+                "addr": "0x143be2600",
+                "name": "sub_143BE2600"
+            }
+        ]
+    },
+    {
+        "fn": "0x143ae9820",
+        "size": "0x10c",
+        "id": 63,
+        "hash": "24402070",
+        "name": "PlayerListPacket",
+        "payload": null,
+        "desc": "Sent from the Server at the start of the game or when a player is added to all clients. Lists the players.",
+        "strings": [
+            "PlayerListPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent from the Server at the start of the game or when a player is added to all clients. Lists the players.",
+            "Sent from the Server at the start of th"
+        ],
+        "calls": [
+            {
+                "addr": "0x143aeb030",
+                "name": "sub_143AEB030"
+            },
+            {
+                "addr": "0x143be6980",
+                "name": "sub_143BE6980"
+            },
+            {
+                "addr": "0x143be6d70",
+                "name": "sub_143BE6D70"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143aeed60",
+                "name": "sub_143AEED60"
+            },
+            {
+                "addr": "0x143aef3a0",
+                "name": "sub_143AEF3A0"
+            },
+            {
+                "addr": "0x143be7c20",
+                "name": "sub_143BE7C20"
+            }
+        ]
+    },
+    {
+        "fn": "0x143af0550",
+        "size": "0x10c",
+        "id": 326,
+        "hash": "F4434B33",
+        "name": "PlayerLocationPacket",
+        "payload": null,
+        "desc": "Sent by PlayerLocationSender when a player position changes beyond a certain angle.",
+        "strings": [
+            "PlayerLocationPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent by PlayerLocationSender when a player position changes beyond a certain angle.",
+            "Sent by PlayerLocationSender when a pla"
+        ],
+        "calls": [
+            {
+                "addr": "0x143af1db0",
+                "name": "sub_143AF1DB0"
+            },
+            {
+                "addr": "0x143c05240",
+                "name": "sub_143C05240"
+            },
+            {
+                "addr": "0x143c05630",
+                "name": "sub_143C05630"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141eea5a0",
+                "name": "sub_141EEA5A0"
+            },
+            {
+                "addr": "0x143af4390",
+                "name": "sub_143AF4390"
+            },
+            {
+                "addr": "0x143c06440",
+                "name": "sub_143C06440"
+            }
+        ]
+    },
+    {
+        "fn": "0x143af53b0",
+        "size": "0x10c",
+        "id": 93,
+        "hash": "4C2CD075",
+        "name": "PlayerSkinPacket",
+        "payload": null,
+        "desc": "Sent from the client to server, then processed and broadcasted to all clients. This is used by third-party(3P) servers to send custom geometry.",
+        "strings": [
+            "PlayerSkinPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent from the client to server, then processed and broadcasted to all clients. This is used by third-party(3P) servers to send custom geometry.",
+            "Sent from the client to server, then pr"
+        ],
+        "calls": [
+            {
+                "addr": "0x143af6bc0",
+                "name": "sub_143AF6BC0"
+            },
+            {
+                "addr": "0x143c16b60",
+                "name": "sub_143C16B60"
+            },
+            {
+                "addr": "0x143c16ed0",
+                "name": "sub_143C16ED0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143af6d10",
+                "name": "sub_143AF6D10"
+            },
+            {
+                "addr": "0x143af7350",
+                "name": "sub_143AF7350"
+            },
+            {
+                "addr": "0x143c17cd0",
+                "name": "sub_143C17CD0"
+            }
+        ]
+    },
+    {
+        "fn": "0x143af80e0",
+        "size": "0x10c",
+        "id": 176,
+        "hash": "DCF4D58E",
+        "name": "PlayerStartItemCooldownPacket",
+        "payload": null,
+        "desc": "Packet sent by the player to start the cooldown on an item.",
+        "strings": [
+            "PlayerStartItemCooldownPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Packet sent by the player to start the cooldown on an item.",
+            "Packet sent by the player to start the "
+        ],
+        "calls": [
+            {
+                "addr": "0x143af9a20",
+                "name": "sub_143AF9A20"
+            },
+            {
+                "addr": "0x143c1d220",
+                "name": "sub_143C1D220"
+            },
+            {
+                "addr": "0x143c1d620",
+                "name": "sub_143C1D620"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x143af9b90",
+                "name": "sub_143AF9B90"
+            },
+            {
+                "addr": "0x143afa1d0",
+                "name": "sub_143AFA1D0"
+            },
+            {
+                "addr": "0x143c1e4e0",
+                "name": "sub_143C1E4E0"
+            }
+        ]
+    },
+    {
+        "fn": "0x144345cc0",
+        "size": "0x10c",
+        "id": 189,
+        "hash": "E8A7A999",
+        "name": "DeathInfoPacket",
+        "payload": null,
+        "desc": "mDeathCauseMessage: is untranslated cause of death string vector returned from ActorDamageSource",
+        "strings": [
+            "DeathInfoPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "mDeathCauseMessage: is untranslated cause of death string vector returned from ActorDamageSource",
+            "mDeathCauseMessage: is untranslated cau"
+        ],
+        "calls": [
+            {
+                "addr": "0x1443475c0",
+                "name": "sub_1443475C0"
+            },
+            {
+                "addr": "0x1443f02d0",
+                "name": "sub_1443F02D0"
+            },
+            {
+                "addr": "0x1443f06b0",
+                "name": "sub_1443F06B0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x144347770",
+                "name": "sub_144347770"
+            },
+            {
+                "addr": "0x144347db0",
+                "name": "sub_144347DB0"
+            },
+            {
+                "addr": "0x1443f1540",
+                "name": "sub_1443F1540"
+            }
+        ]
+    },
+    {
+        "fn": "0x144348a60",
+        "size": "0x1e8",
+        "id": 155,
+        "hash": "1F3D38DC",
+        "name": "DebugInfoPacket",
+        "payload": "DebugInfoPacketPayload",
+        "desc": null,
+        "strings": [
+            "DebugInfoPacketPayload",
+            "Actor Id",
+            "Data",
+            "DebugInfoPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x14a0c4400",
+                "name": "sub_14A0C4400"
+            },
+            {
+                "addr": "0x1443f8500",
+                "name": "sub_1443F8500"
+            },
+            {
+                "addr": "0x1443fb760",
+                "name": "sub_1443FB760"
+            },
+            {
+                "addr": "0x1443fc490",
+                "name": "sub_1443FC490"
+            },
+            {
+                "addr": "0x1443fcf40",
+                "name": "sub_1443FCF40"
+            },
+            {
+                "addr": "0x1443f97f0",
+                "name": "sub_1443F97F0"
+            },
+            {
+                "addr": "0x1443f9bf0",
+                "name": "sub_1443F9BF0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x14434a410",
+                "name": "sub_14434A410"
+            },
+            {
+                "addr": "0x1443faa10",
+                "name": "sub_1443FAA10"
+            }
+        ]
+    },
+    {
+        "fn": "0x14434b2a0",
+        "size": "0x10c",
+        "id": 180,
+        "hash": "37C35D87",
+        "name": "DimensionDataPacket",
+        "payload": null,
+        "desc": "Contains dimension definition data including height bounds and generator type for each dimension.",
+        "strings": [
+            "DimensionDataPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Contains dimension definition data including height bounds and generator type for each dimension.",
+            "Contains dimension definition data incl"
+        ],
+        "calls": [
+            {
+                "addr": "0x14434d0c0",
+                "name": "sub_14434D0C0"
+            },
+            {
+                "addr": "0x1443ff190",
+                "name": "sub_1443FF190"
+            },
+            {
+                "addr": "0x1443ff590",
+                "name": "sub_1443FF590"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x14434ff10",
+                "name": "sub_14434FF10"
+            },
+            {
+                "addr": "0x144350550",
+                "name": "sub_144350550"
+            },
+            {
+                "addr": "0x144400440",
+                "name": "sub_144400440"
+            }
+        ]
+    },
+    {
+        "fn": "0x144351570",
+        "size": "0x10c",
+        "id": 5,
+        "hash": "66F35E47",
+        "name": null,
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x144352d80",
+                "name": "sub_144352D80"
+            },
+            {
+                "addr": "0x1444099c0",
+                "name": "sub_1444099C0"
+            },
+            {
+                "addr": "0x144409db0",
+                "name": "sub_144409DB0"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x1443536b0",
+                "name": "sub_1443536B0"
+            },
+            {
+                "addr": "0x14440abc0",
+                "name": "sub_14440ABC0"
+            }
+        ]
+    },
+    {
+        "fn": "0x144354b10",
+        "size": "0x20a",
+        "id": 190,
+        "hash": "DC7AEF36",
+        "name": "EditorNetworkPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "EditorNetworkPacketVariantPayload",
+            "Route To Manager",
+            "Raw Variant Name",
+            "Raw Variant Data",
+            "EditorNetworkPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x144414410",
+                "name": "sub_144414410"
+            },
+            {
+                "addr": "0x144416bf0",
+                "name": "sub_144416BF0"
+            },
+            {
+                "addr": "0x144417930",
+                "name": "sub_144417930"
+            },
+            {
+                "addr": "0x1444183d0",
+                "name": "sub_1444183D0"
+            },
+            {
+                "addr": "0x144418a20",
+                "name": "sub_144418A20"
+            },
+            {
+                "addr": "0x144414d20",
+                "name": "sub_144414D20"
+            },
+            {
+                "addr": "0x144415120",
+                "name": "sub_144415120"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x1443563f0",
+                "name": "sub_1443563F0"
+            },
+            {
+                "addr": "0x144415f30",
+                "name": "sub_144415F30"
+            }
+        ]
+    },
+    {
+        "fn": "0x144357020",
+        "size": "0x1c1",
+        "id": 170,
+        "hash": "518E091B",
+        "name": "EduUriResourcePacket",
+        "payload": "EduUriResourcePacketPayload",
+        "desc": null,
+        "strings": [
+            "EduUriResourcePacketPayload",
+            "Edu Shared URI Resource",
+            "EduUriResourcePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x149ed61a0",
+                "name": "sub_149ED61A0"
+            },
+            {
+                "addr": "0x1444198c0",
+                "name": "sub_1444198C0"
+            },
+            {
+                "addr": "0x14441c8d0",
+                "name": "sub_14441C8D0"
+            },
+            {
+                "addr": "0x14441d5f0",
+                "name": "sub_14441D5F0"
+            },
+            {
+                "addr": "0x14441aa20",
+                "name": "sub_14441AA20"
+            },
+            {
+                "addr": "0x14441ae10",
+                "name": "sub_14441AE10"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x144358920",
+                "name": "sub_144358920"
+            },
+            {
+                "addr": "0x14441bc10",
+                "name": "sub_14441BC10"
+            }
+        ]
+    },
+    {
+        "fn": "0x1443594f0",
+        "size": "0x1c1",
+        "id": 137,
+        "hash": "93BF92C0",
+        "name": "EducationSettingsPacket",
+        "payload": "EducationSettingsPacketPayload",
+        "desc": "Currently transmits EducationLevelSettings to all clients when the game is starting.",
+        "strings": [
+            "EducationSettingsPacketPayload",
+            "Education Level Settings",
+            "EducationSettingsPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Currently transmits EducationLevelSettings to all clients when the game is starting.",
+            "Currently transmits EducationLevelSetti"
+        ],
+        "calls": [
+            {
+                "addr": "0x149ed6290",
+                "name": "sub_149ED6290"
+            },
+            {
+                "addr": "0x14441f670",
+                "name": "sub_14441F670"
+            },
+            {
+                "addr": "0x144422600",
+                "name": "sub_144422600"
+            },
+            {
+                "addr": "0x1444232a0",
+                "name": "sub_1444232A0"
+            },
+            {
+                "addr": "0x144420690",
+                "name": "sub_144420690"
+            },
+            {
+                "addr": "0x144420a90",
+                "name": "sub_144420A90"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x14435abb0",
+                "name": "sub_14435ABB0"
+            },
+            {
+                "addr": "0x14435b1f0",
+                "name": "sub_14435B1F0"
+            },
+            {
+                "addr": "0x144421940",
+                "name": "sub_144421940"
+            }
+        ]
+    },
+    {
+        "fn": "0x14435bf60",
+        "size": "0x10c",
+        "id": 152,
+        "hash": "AACFA587",
+        "name": "EmoteListPacket",
+        "payload": null,
+        "desc": null,
+        "strings": [
+            "EmoteListPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x14435e030",
+                "name": "sub_14435E030"
+            },
+            {
+                "addr": "0x144426780",
+                "name": "sub_144426780"
+            },
+            {
+                "addr": "0x144426b60",
+                "name": "sub_144426B60"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x14435e800",
+                "name": "sub_14435E800"
+            },
+            {
+                "addr": "0x144427970",
+                "name": "sub_144427970"
+            }
+        ]
+    },
+    {
+        "fn": "0x14435f590",
+        "size": "0x10c",
+        "id": 138,
+        "hash": "D161280F",
+        "name": "EmotePacket",
+        "payload": null,
+        "desc": "Sent in both directions; by client to request that an emote is played and then from the server to the clients to indicate which player needs to now emote.",
+        "strings": [
+            "EmotePacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]",
+            "Sent in both directions; by client to request that an emote is played and then from the server to the clients to indicate which player needs to now emote.",
+            "Sent in both directions; by client to r"
+        ],
+        "calls": [
+            {
+                "addr": "0x144361720",
+                "name": "sub_144361720"
+            },
+            {
+                "addr": "0x14442f580",
+                "name": "sub_14442F580"
+            },
+            {
+                "addr": "0x14442fa30",
+                "name": "sub_14442FA30"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x1443622f0",
+                "name": "sub_1443622F0"
+            },
+            {
+                "addr": "0x144362930",
+                "name": "sub_144362930"
+            },
+            {
+                "addr": "0x144430970",
+                "name": "sub_144430970"
+            }
+        ]
+    },
+    {
+        "fn": "0x144363cc0",
+        "size": "0x1c1",
+        "id": 191,
+        "hash": "994DA98E",
+        "name": "FeatureRegistryPacket",
+        "payload": "FeatureRegistryPacketPayload",
+        "desc": null,
+        "strings": [
+            "FeatureRegistryPacketPayload",
+            "FeaturesDataList",
+            "FeatureRegistryPacket",
+            "[cereal:packet]",
+            "[cereal:packet_details]"
+        ],
+        "calls": [
+            {
+                "addr": "0x149ee8ff0",
+                "name": "sub_149EE8FF0"
+            },
+            {
+                "addr": "0x144434fa0",
+                "name": "sub_144434FA0"
+            },
+            {
+                "addr": "0x144438930",
+                "name": "sub_144438930"
+            },
+            {
+                "addr": "0x144439650",
+                "name": "sub_144439650"
+            },
+            {
+                "addr": "0x144436290",
+                "name": "sub_144436290"
+            },
+            {
+                "addr": "0x144436680",
+                "name": "sub_144436680"
+            },
+            {
+                "addr": "0x141ee2c40",
+                "name": "sub_141EE2C40"
+            },
+            {
+                "addr": "0x141ee3290",
+                "name": "sub_141EE3290"
+            },
+            {
+                "addr": "0x144365da0",
+                "name": "sub_144365DA0"
+            },
+            {
+                "addr": "0x144437490",
+                "name": "sub_144437490"
+            }
+        ]
+    }
+]

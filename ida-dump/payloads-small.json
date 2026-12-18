@@ -1,0 +1,6864 @@
+[
+    {
+        "payload": "SyncWorldClocksPacket",
+        "payloadRaw": "SyncWorldClocksPacketPayload",
+        "payloadAddr": "0x1509052b5",
+        "genFn": "sub_14606c190",
+        "fnAddr": "sub_14606C190",
+        "size": 221,
+        "pages": 1,
+        "insnLines": 50,
+        "done": true,
+        "strings": [
+            {
+                "s": "SyncWorldClocksPacketPayload",
+                "addr": "0x1509052b5"
+            },
+            {
+                "s": "Data",
+                "addr": "0x15091f666"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14606CAF0",
+                "addr": "0x14606caf0"
+            },
+            {
+                "fn": "sub_14606DD10",
+                "addr": "0x14606dd10"
+            },
+            {
+                "fn": "sub_14606E8D0",
+                "addr": "0x14606e8d0"
+            },
+            {
+                "fn": "sub_14606EFA0",
+                "addr": "0x14606efa0"
+            },
+            {
+                "fn": "sub_146100EB0",
+                "addr": "0x146100eb0"
+            },
+            {
+                "fn": "sub_14611CCD0",
+                "addr": "0x14611ccd0"
+            },
+            {
+                "fn": "sub_14611D9F0",
+                "addr": "0x14611d9f0"
+            }
+        ]
+    },
+    {
+        "payload": "ClientboundAttributeLayerSyncPacket",
+        "payloadRaw": "ClientboundAttributeLayerSyncPacketPayload",
+        "payloadAddr": "0x150905f76",
+        "genFn": "sub_146f18f20",
+        "fnAddr": "sub_146F18F20",
+        "size": 237,
+        "pages": 1,
+        "insnLines": 54,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientboundAttributeLayerSyncPacketPayload",
+                "addr": "0x150905f76"
+            },
+            {
+                "s": "ClientboundAttributeLayerSyncPacketPayl"
+            },
+            {
+                "s": "Data",
+                "addr": "0x15091f666"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149ED5E00",
+                "addr": "0x149ed5e00"
+            },
+            {
+                "fn": "sub_149EDF5A0",
+                "addr": "0x149edf5a0"
+            },
+            {
+                "fn": "sub_146F19250",
+                "addr": "0x146f19250"
+            },
+            {
+                "fn": "sub_146F19E50",
+                "addr": "0x146f19e50"
+            },
+            {
+                "fn": "sub_146F1ADF0",
+                "addr": "0x146f1adf0"
+            },
+            {
+                "fn": "sub_146F1BC00",
+                "addr": "0x146f1bc00"
+            },
+            {
+                "fn": "sub_146FD9E70",
+                "addr": "0x146fd9e70"
+            },
+            {
+                "fn": "sub_146FF0E90",
+                "addr": "0x146ff0e90"
+            },
+            {
+                "fn": "sub_146FF1BC0",
+                "addr": "0x146ff1bc0"
+            }
+        ]
+    },
+    {
+        "payload": "SpawnExperienceOrbPacket",
+        "payloadRaw": "SpawnExperienceOrbPacketPayload",
+        "payloadAddr": "0x150905fcb",
+        "genFn": "sub_146aeeed0",
+        "fnAddr": "sub_146AEEED0",
+        "size": 264,
+        "pages": 1,
+        "insnLines": 56,
+        "done": true,
+        "strings": [
+            {
+                "s": "SpawnExperienceOrbPacketPayload",
+                "addr": "0x150905fcb"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            },
+            {
+                "s": "XP Value",
+                "addr": "0x1508b4fa7"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_146BF8C20",
+                "addr": "0x146bf8c20"
+            },
+            {
+                "fn": "sub_146BFBB30",
+                "addr": "0x146bfbb30"
+            },
+            {
+                "fn": "sub_146BFC800",
+                "addr": "0x146bfc800"
+            },
+            {
+                "fn": "sub_146BFD2A0",
+                "addr": "0x146bfd2a0"
+            },
+            {
+                "fn": "sub_146BFD8A0",
+                "addr": "0x146bfd8a0"
+            }
+        ]
+    },
+    {
+        "payload": "UnlockedRecipesPacket",
+        "payloadRaw": "UnlockedRecipesPacketPayload",
+        "payloadAddr": "0x150905393",
+        "genFn": "sub_146092460",
+        "fnAddr": "sub_146092460",
+        "size": 268,
+        "pages": 1,
+        "insnLines": 58,
+        "done": true,
+        "strings": [
+            {
+                "s": "UnlockedRecipesPacketPayload",
+                "addr": "0x150905393"
+            },
+            {
+                "s": "Packet Type"
+            },
+            {
+                "s": "Unlocked Recipes List",
+                "addr": "0x150800db2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_1460929B0",
+                "addr": "0x1460929b0"
+            },
+            {
+                "fn": "sub_14616A270",
+                "addr": "0x14616a270"
+            },
+            {
+                "fn": "sub_146171A50",
+                "addr": "0x146171a50"
+            },
+            {
+                "fn": "sub_146172770",
+                "addr": "0x146172770"
+            },
+            {
+                "fn": "sub_146173520",
+                "addr": "0x146173520"
+            },
+            {
+                "fn": "sub_146173680",
+                "addr": "0x146173680"
+            }
+        ]
+    },
+    {
+        "payload": "BlockPickRequestPacket",
+        "payloadRaw": "BlockPickRequestPacketPayload",
+        "payloadAddr": "0x150904dc5",
+        "genFn": "sub_1445dc9e0",
+        "fnAddr": "sub_1445DC9E0",
+        "size": 275,
+        "pages": 1,
+        "insnLines": 58,
+        "done": true,
+        "strings": [
+            {
+                "s": "BlockPickRequestPacketPayload",
+                "addr": "0x150904dc5"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            },
+            {
+                "s": "With Data?",
+                "addr": "0x150b23595"
+            },
+            {
+                "s": "Max Slots",
+                "addr": "0x15081f10d"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_1447450A0",
+                "addr": "0x1447450a0"
+            },
+            {
+                "fn": "sub_144747F10",
+                "addr": "0x144747f10"
+            },
+            {
+                "fn": "sub_144748BE0",
+                "addr": "0x144748be0"
+            },
+            {
+                "fn": "sub_144749680",
+                "addr": "0x144749680"
+            },
+            {
+                "fn": "sub_144749C80",
+                "addr": "0x144749c80"
+            }
+        ]
+    },
+    {
+        "payload": "ShowStoreOfferPacket",
+        "payloadRaw": "ShowStoreOfferPacketPayload",
+        "payloadAddr": "0x1509054a9",
+        "genFn": "sub_146ae6530",
+        "fnAddr": "sub_146AE6530",
+        "size": 275,
+        "pages": 1,
+        "insnLines": 59,
+        "done": true,
+        "strings": [
+            {
+                "s": "ShowStoreOfferPacketPayload",
+                "addr": "0x1509054a9"
+            },
+            {
+                "s": "Offer Id",
+                "addr": "0x15090bbda"
+            },
+            {
+                "s": "Redirect Type",
+                "addr": "0x1508c6302"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C54120",
+                "addr": "0x149c54120"
+            },
+            {
+                "fn": "sub_14A20BE20",
+                "addr": "0x14a20be20"
+            },
+            {
+                "fn": "sub_146BDEEF0",
+                "addr": "0x146bdeef0"
+            },
+            {
+                "fn": "sub_146BE1590",
+                "addr": "0x146be1590"
+            },
+            {
+                "fn": "sub_146BE22B0",
+                "addr": "0x146be22b0"
+            },
+            {
+                "fn": "sub_146BE2D40",
+                "addr": "0x146be2d40"
+            },
+            {
+                "fn": "sub_146BE6950",
+                "addr": "0x146be6950"
+            }
+        ]
+    },
+    {
+        "payload": "SetPlayerFurnaceOptionsPacket",
+        "payloadRaw": "SetPlayerFurnaceOptionsPacketPayload",
+        "payloadAddr": "0x150905270",
+        "genFn": "sub_146abbd80",
+        "fnAddr": "sub_146ABBD80",
+        "size": 276,
+        "pages": 1,
+        "insnLines": 60,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetPlayerFurnaceOptionsPacketPayload",
+                "addr": "0x150905270"
+            },
+            {
+                "s": "FurnaceType",
+                "addr": "0x1508c5f50"
+            },
+            {
+                "s": "Furnace Options",
+                "addr": "0x15082b256"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146ABC0E0",
+                "addr": "0x146abc0e0"
+            },
+            {
+                "fn": "sub_149EEB1F0",
+                "addr": "0x149eeb1f0"
+            },
+            {
+                "fn": "sub_146B6EE20",
+                "addr": "0x146b6ee20"
+            },
+            {
+                "fn": "sub_146B75930",
+                "addr": "0x146b75930"
+            },
+            {
+                "fn": "sub_146B76600",
+                "addr": "0x146b76600"
+            },
+            {
+                "fn": "sub_146B773B0",
+                "addr": "0x146b773b0"
+            },
+            {
+                "fn": "sub_146B77510",
+                "addr": "0x146b77510"
+            }
+        ]
+    },
+    {
+        "payload": "AgentAnimationPacket",
+        "payloadRaw": "AgentAnimationPacketPayload",
+        "payloadAddr": "0x15090563a",
+        "genFn": "sub_14458cf90",
+        "fnAddr": "sub_14458CF90",
+        "size": 276,
+        "pages": 1,
+        "insnLines": 60,
+        "done": true,
+        "strings": [
+            {
+                "s": "AgentAnimationPacketPayload",
+                "addr": "0x15090563a"
+            },
+            {
+                "s": "Agent Animation",
+                "addr": "0x1508799df"
+            },
+            {
+                "s": "Runtime Id"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C88910",
+                "addr": "0x149c88910"
+            },
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_1446D2DF0",
+                "addr": "0x1446d2df0"
+            },
+            {
+                "fn": "sub_1446D5C60",
+                "addr": "0x1446d5c60"
+            },
+            {
+                "fn": "sub_1446D6930",
+                "addr": "0x1446d6930"
+            },
+            {
+                "fn": "sub_1446DA9D0",
+                "addr": "0x1446da9d0"
+            },
+            {
+                "fn": "sub_1446DAB30",
+                "addr": "0x1446dab30"
+            }
+        ]
+    },
+    {
+        "payload": "SetScorePacket",
+        "payloadRaw": "SetScorePacketPayload",
+        "payloadAddr": "0x150905b5f",
+        "genFn": "sub_146ac4ce0",
+        "fnAddr": "sub_146AC4CE0",
+        "size": 282,
+        "pages": 1,
+        "insnLines": 64,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetScorePacketPayload",
+                "addr": "0x150905b5f"
+            },
+            {
+                "s": "Action",
+                "addr": "0x1508766ed"
+            },
+            {
+                "s": "Score Info",
+                "addr": "0x150868501"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146AC5680",
+                "addr": "0x146ac5680"
+            },
+            {
+                "fn": "sub_146AC6530",
+                "addr": "0x146ac6530"
+            },
+            {
+                "fn": "sub_146AC6DE0",
+                "addr": "0x146ac6de0"
+            },
+            {
+                "fn": "sub_146AC7840",
+                "addr": "0x146ac7840"
+            },
+            {
+                "fn": "sub_146AC82A0",
+                "addr": "0x146ac82a0"
+            },
+            {
+                "fn": "sub_146B83D80",
+                "addr": "0x146b83d80"
+            },
+            {
+                "fn": "sub_146B96400",
+                "addr": "0x146b96400"
+            },
+            {
+                "fn": "sub_146B97120",
+                "addr": "0x146b97120"
+            },
+            {
+                "fn": "sub_146B97B40",
+                "addr": "0x146b97b40"
+            },
+            {
+                "fn": "sub_146B97220",
+                "addr": "0x146b97220"
+            }
+        ]
+    },
+    {
+        "payload": "MotionPredictionHintsPacket",
+        "payloadRaw": "MotionPredictionHintsPacketPayload",
+        "payloadAddr": "0x15090515d",
+        "genFn": "sub_1452487b0",
+        "fnAddr": "sub_1452487B0",
+        "size": 283,
+        "pages": 1,
+        "insnLines": 60,
+        "done": true,
+        "strings": [
+            {
+                "s": "MotionPredictionHintsPacketPayload",
+                "addr": "0x15090515d"
+            },
+            {
+                "s": "mRuntimeId",
+                "addr": "0x15090b5b4"
+            },
+            {
+                "s": "mMotion",
+                "addr": "0x150871adc"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_145357250",
+                "addr": "0x145357250"
+            },
+            {
+                "fn": "sub_14535A1F0",
+                "addr": "0x14535a1f0"
+            },
+            {
+                "fn": "sub_14535AF10",
+                "addr": "0x14535af10"
+            },
+            {
+                "fn": "sub_14535B9A0",
+                "addr": "0x14535b9a0"
+            },
+            {
+                "fn": "sub_14535BFB0",
+                "addr": "0x14535bfb0"
+            }
+        ]
+    },
+    {
+        "payload": "UpdateAttributesPacket",
+        "payloadRaw": "UpdateAttributesPacketPayload",
+        "payloadAddr": "0x150905375",
+        "genFn": "sub_14609c670",
+        "fnAddr": "sub_14609C670",
+        "size": 291,
+        "pages": 1,
+        "insnLines": 62,
+        "done": true,
+        "strings": [
+            {
+                "s": "UpdateAttributesPacketPayload",
+                "addr": "0x150905375"
+            },
+            {
+                "s": "Target Runtime ID",
+                "addr": "0x150b1ff12"
+            },
+            {
+                "s": "Attribute List",
+                "addr": "0x150800e6c"
+            },
+            {
+                "s": "Tick"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_14A0C4750",
+                "addr": "0x14a0c4750"
+            },
+            {
+                "fn": "sub_14A12AA90",
+                "addr": "0x14a12aa90"
+            },
+            {
+                "fn": "sub_146181590",
+                "addr": "0x146181590"
+            },
+            {
+                "fn": "sub_146184FB0",
+                "addr": "0x146184fb0"
+            },
+            {
+                "fn": "sub_146185CD0",
+                "addr": "0x146185cd0"
+            },
+            {
+                "fn": "sub_146186760",
+                "addr": "0x146186760"
+            },
+            {
+                "fn": "sub_14618BE10",
+                "addr": "0x14618be10"
+            }
+        ]
+    },
+    {
+        "payload": "SetActorMotionPacket",
+        "payloadRaw": "SetActorMotionPacketPayload",
+        "payloadAddr": "0x15090559d",
+        "genFn": "sub_141f27630",
+        "fnAddr": "sub_141F27630",
+        "size": 291,
+        "pages": 1,
+        "insnLines": 62,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetActorMotionPacketPayload",
+                "addr": "0x15090559d"
+            },
+            {
+                "s": "Target Runtime ID",
+                "addr": "0x150b1ff12"
+            },
+            {
+                "s": "Motion",
+                "addr": "0x150871aec"
+            },
+            {
+                "s": "Tick"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_14A12AA90",
+                "addr": "0x14a12aa90"
+            },
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_141FDCDB0",
+                "addr": "0x141fdcdb0"
+            },
+            {
+                "fn": "sub_141FE0040",
+                "addr": "0x141fe0040"
+            },
+            {
+                "fn": "sub_141FE0D60",
+                "addr": "0x141fe0d60"
+            },
+            {
+                "fn": "sub_141FE17F0",
+                "addr": "0x141fe17f0"
+            },
+            {
+                "fn": "sub_141FE1E00",
+                "addr": "0x141fe1e00"
+            }
+        ]
+    },
+    {
+        "payload": "SetHudPacket",
+        "payloadRaw": "SetHudPacketPayload",
+        "payloadAddr": "0x150905e24",
+        "genFn": "sub_146aaf1f0",
+        "fnAddr": "sub_146AAF1F0",
+        "size": 308,
+        "pages": 1,
+        "insnLines": 65,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetHudPacketPayload",
+                "addr": "0x150905e24"
+            },
+            {
+                "s": "Hud Element",
+                "addr": "0x15080e74d"
+            },
+            {
+                "s": "Hud Visible",
+                "addr": "0x1508d8250"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14C9A7250",
+                "addr": "0x14c9a7250"
+            },
+            {
+                "fn": "sub_14C9AA100",
+                "addr": "0x14c9aa100"
+            },
+            {
+                "fn": "sub_146B506F0",
+                "addr": "0x146b506f0"
+            },
+            {
+                "fn": "sub_146B53FD0",
+                "addr": "0x146b53fd0"
+            },
+            {
+                "fn": "sub_146B54CF0",
+                "addr": "0x146b54cf0"
+            },
+            {
+                "fn": "sub_146B5BC40",
+                "addr": "0x146b5bc40"
+            },
+            {
+                "fn": "sub_146B5BDA0",
+                "addr": "0x146b5bda0"
+            }
+        ]
+    },
+    {
+        "payload": "AgentActionEventPacket",
+        "payloadRaw": "AgentActionEventPacketPayload",
+        "payloadAddr": "0x150904e9c",
+        "genFn": "sub_144586410",
+        "fnAddr": "sub_144586410",
+        "size": 319,
+        "pages": 1,
+        "insnLines": 67,
+        "done": true,
+        "strings": [
+            {
+                "s": "AgentActionEventPacketPayload",
+                "addr": "0x150904e9c"
+            },
+            {
+                "s": "Request Id"
+            },
+            {
+                "s": "Action",
+                "addr": "0x1508766ed"
+            },
+            {
+                "s": "Response",
+                "addr": "0x1508bd40f"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_144586F00",
+                "addr": "0x144586f00"
+            },
+            {
+                "fn": "sub_149FD1D40",
+                "addr": "0x149fd1d40"
+            },
+            {
+                "fn": "sub_1446C7DC0",
+                "addr": "0x1446c7dc0"
+            },
+            {
+                "fn": "sub_1446CFE60",
+                "addr": "0x1446cfe60"
+            },
+            {
+                "fn": "sub_1446D0BC0",
+                "addr": "0x1446d0bc0"
+            },
+            {
+                "fn": "sub_1446D16C0",
+                "addr": "0x1446d16c0"
+            },
+            {
+                "fn": "sub_1446D1FD0",
+                "addr": "0x1446d1fd0"
+            },
+            {
+                "fn": "sub_1446D2130",
+                "addr": "0x1446d2130"
+            }
+        ]
+    },
+    {
+        "payload": "InteractPacket",
+        "payloadRaw": "InteractPacketPayload",
+        "payloadAddr": "0x1509050b7",
+        "genFn": "sub_144388990",
+        "fnAddr": "sub_144388990",
+        "size": 325,
+        "pages": 1,
+        "insnLines": 69,
+        "done": true,
+        "strings": [
+            {
+                "s": "InteractPacketPayload",
+                "addr": "0x1509050b7"
+            },
+            {
+                "s": "Action",
+                "addr": "0x1508766ed"
+            },
+            {
+                "s": "Target Runtime ID",
+                "addr": "0x150b1ff12"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_144389400",
+                "addr": "0x144389400"
+            },
+            {
+                "fn": "sub_1444709A0",
+                "addr": "0x1444709a0"
+            },
+            {
+                "fn": "sub_144477600",
+                "addr": "0x144477600"
+            },
+            {
+                "fn": "sub_144478320",
+                "addr": "0x144478320"
+            },
+            {
+                "fn": "sub_1444790D0",
+                "addr": "0x1444790d0"
+            },
+            {
+                "fn": "sub_144479230",
+                "addr": "0x144479230"
+            },
+            {
+                "fn": "sub_144479840",
+                "addr": "0x144479840"
+            }
+        ]
+    },
+    {
+        "payload": "ClientboundOnlineMusicPlaybackResponsePacket",
+        "payloadRaw": "ClientboundOnlineMusicPlaybackResponsePacketPayload",
+        "payloadAddr": "0x150905aad",
+        "genFn": "sub_148965cf0",
+        "fnAddr": "sub_148965CF0",
+        "size": 326,
+        "pages": 1,
+        "insnLines": 67,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientboundOnlineMusicPlaybackResponsePacketPayload",
+                "addr": "0x150905aad"
+            },
+            {
+                "s": "ClientboundOnlineMusicPlaybackResponseP"
+            },
+            {
+                "s": "Request ID",
+                "addr": "0x150b1fb9c"
+            },
+            {
+                "s": "Shared Metadata",
+                "addr": "0x15091ca5a"
+            },
+            {
+                "s": "Playback Content",
+                "addr": "0x15080afbb"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A1FD170",
+                "addr": "0x14a1fd170"
+            },
+            {
+                "fn": "sub_148966080",
+                "addr": "0x148966080"
+            },
+            {
+                "fn": "sub_148A13CC0",
+                "addr": "0x148a13cc0"
+            },
+            {
+                "fn": "sub_148A16480",
+                "addr": "0x148a16480"
+            },
+            {
+                "fn": "sub_148A171A0",
+                "addr": "0x148a171a0"
+            },
+            {
+                "fn": "sub_148A17C30",
+                "addr": "0x148a17c30"
+            },
+            {
+                "fn": "sub_148A18230",
+                "addr": "0x148a18230"
+            },
+            {
+                "fn": "sub_148A18890",
+                "addr": "0x148a18890"
+            }
+        ]
+    },
+    {
+        "payload": "UpdatePlayerGameTypePacket",
+        "payloadRaw": "UpdatePlayerGameTypePacketPayload",
+        "payloadAddr": "0x150905bb0",
+        "genFn": "sub_1460b1520",
+        "fnAddr": "sub_1460B1520",
+        "size": 327,
+        "pages": 1,
+        "insnLines": 69,
+        "done": true,
+        "strings": [
+            {
+                "s": "UpdatePlayerGameTypePacketPayload",
+                "addr": "0x150905bb0"
+            },
+            {
+                "s": "Player Game Type",
+                "addr": "0x1508c6566"
+            },
+            {
+                "s": "Target player",
+                "addr": "0x1508485b8"
+            },
+            {
+                "s": "Tick"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E87D10",
+                "addr": "0x149e87d10"
+            },
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_14A12AA90",
+                "addr": "0x14a12aa90"
+            },
+            {
+                "fn": "sub_1461AC0B0",
+                "addr": "0x1461ac0b0"
+            },
+            {
+                "fn": "sub_1461AEFE0",
+                "addr": "0x1461aefe0"
+            },
+            {
+                "fn": "sub_1461AFD10",
+                "addr": "0x1461afd10"
+            },
+            {
+                "fn": "sub_1461B07A0",
+                "addr": "0x1461b07a0"
+            },
+            {
+                "fn": "sub_1461B0900",
+                "addr": "0x1461b0900"
+            },
+            {
+                "fn": "sub_1461B0F10",
+                "addr": "0x1461b0f10"
+            }
+        ]
+    },
+    {
+        "payload": "PlayerSkinPacket",
+        "payloadRaw": "PlayerSkinPacketPayload",
+        "payloadAddr": "0x15090569f",
+        "genFn": "sub_143af6bc0",
+        "fnAddr": "sub_143AF6BC0",
+        "size": 329,
+        "pages": 1,
+        "insnLines": 68,
+        "done": true,
+        "strings": [
+            {
+                "s": "PlayerSkinPacketPayload",
+                "addr": "0x15090569f"
+            },
+            {
+                "s": "UUID",
+                "addr": "0x150b1f9b4"
+            },
+            {
+                "s": "Localized New Skin Name",
+                "addr": "0x1508d0765"
+            },
+            {
+                "s": "Localized Old Skin Name",
+                "addr": "0x1508d077d"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C54120",
+                "addr": "0x149c54120"
+            },
+            {
+                "fn": "sub_14A131240",
+                "addr": "0x14a131240"
+            },
+            {
+                "fn": "sub_143C15F30",
+                "addr": "0x143c15f30"
+            },
+            {
+                "fn": "sub_143C18990",
+                "addr": "0x143c18990"
+            },
+            {
+                "fn": "sub_143C197D0",
+                "addr": "0x143c197d0"
+            },
+            {
+                "fn": "sub_143C1A260",
+                "addr": "0x143c1a260"
+            },
+            {
+                "fn": "sub_143C1A8D0",
+                "addr": "0x143c1a8d0"
+            },
+            {
+                "fn": "sub_143C1AF30",
+                "addr": "0x143c1af30"
+            }
+        ]
+    },
+    {
+        "payload": "LevelEventPacket",
+        "payloadRaw": "LevelEventPacketPayload",
+        "payloadAddr": "0x150904eba",
+        "genFn": "sub_145219b10",
+        "fnAddr": "sub_145219B10",
+        "size": 339,
+        "pages": 1,
+        "insnLines": 70,
+        "done": true,
+        "strings": [
+            {
+                "s": "LevelEventPacketPayload",
+                "addr": "0x150904eba"
+            },
+            {
+                "s": "Event Id"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            },
+            {
+                "s": "Data",
+                "addr": "0x15091f666"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_1452FC110",
+                "addr": "0x1452fc110"
+            },
+            {
+                "fn": "sub_1452FF000",
+                "addr": "0x1452ff000"
+            },
+            {
+                "fn": "sub_1452FFD20",
+                "addr": "0x1452ffd20"
+            },
+            {
+                "fn": "sub_1453007B0",
+                "addr": "0x1453007b0"
+            },
+            {
+                "fn": "sub_145300910",
+                "addr": "0x145300910"
+            },
+            {
+                "fn": "sub_145300F20",
+                "addr": "0x145300f20"
+            }
+        ]
+    },
+    {
+        "payload": "BlockEventPacket",
+        "payloadRaw": "BlockEventPacketPayload",
+        "payloadAddr": "0x150904ed2",
+        "genFn": "sub_1445da040",
+        "fnAddr": "sub_1445DA040",
+        "size": 339,
+        "pages": 1,
+        "insnLines": 70,
+        "done": true,
+        "strings": [
+            {
+                "s": "BlockEventPacketPayload",
+                "addr": "0x150904ed2"
+            },
+            {
+                "s": "Block Position",
+                "addr": "0x150872230"
+            },
+            {
+                "s": "Event Type",
+                "addr": "0x1508c62a1"
+            },
+            {
+                "s": "Event Value",
+                "addr": "0x1508b4e6a"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14473F5F0",
+                "addr": "0x14473f5f0"
+            },
+            {
+                "fn": "sub_1447424E0",
+                "addr": "0x1447424e0"
+            },
+            {
+                "fn": "sub_144743200",
+                "addr": "0x144743200"
+            },
+            {
+                "fn": "sub_144743CA0",
+                "addr": "0x144743ca0"
+            },
+            {
+                "fn": "sub_1447442A0",
+                "addr": "0x1447442a0"
+            },
+            {
+                "fn": "sub_144744400",
+                "addr": "0x144744400"
+            }
+        ]
+    },
+    {
+        "payload": "StructureBlockUpdatePacket",
+        "payloadRaw": "StructureBlockUpdatePacketPayload",
+        "payloadAddr": "0x150905999",
+        "genFn": "sub_146b0cbf0",
+        "fnAddr": "sub_146B0CBF0",
+        "size": 365,
+        "pages": 1,
+        "insnLines": 74,
+        "done": true,
+        "strings": [
+            {
+                "s": "StructureBlockUpdatePacketPayload",
+                "addr": "0x150905999"
+            },
+            {
+                "s": "Block Position",
+                "addr": "0x150872230"
+            },
+            {
+                "s": "Structure Data",
+                "addr": "0x15091f61f"
+            },
+            {
+                "s": "Trigger?",
+                "addr": "0x150b22da5"
+            },
+            {
+                "s": "IsWaterlogged",
+                "addr": "0x150901fcc"
+            },
+            {
+                "s": "KeepStructureVoid",
+                "addr": "0x1508f284b"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_149C456E0",
+                "addr": "0x149c456e0"
+            },
+            {
+                "fn": "sub_146C35EC0",
+                "addr": "0x146c35ec0"
+            },
+            {
+                "fn": "sub_146C38940",
+                "addr": "0x146c38940"
+            },
+            {
+                "fn": "sub_146C39770",
+                "addr": "0x146c39770"
+            },
+            {
+                "fn": "sub_146C3A210",
+                "addr": "0x146c3a210"
+            },
+            {
+                "fn": "sub_146C3B6E0",
+                "addr": "0x146c3b6e0"
+            },
+            {
+                "fn": "sub_146C3BCF0",
+                "addr": "0x146c3bcf0"
+            },
+            {
+                "fn": "sub_146C3C300",
+                "addr": "0x146c3c300"
+            }
+        ]
+    },
+    {
+        "payload": "ClientMovementPredictionSyncPacket",
+        "payloadRaw": "ClientMovementPredictionSyncPacketPayload",
+        "payloadAddr": "0x150905fa1",
+        "genFn": "sub_146f14230",
+        "fnAddr": "sub_146F14230",
+        "size": 381,
+        "pages": 1,
+        "insnLines": 78,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientMovementPredictionSyncPacketPayload",
+                "addr": "0x150905fa1"
+            },
+            {
+                "s": "ClientMovementPredictionSyncPacketPaylo"
+            },
+            {
+                "s": "Actor Data Flag",
+                "addr": "0x1508adf6b"
+            },
+            {
+                "s": "Actor Bounding Box",
+                "addr": "0x1507f183a"
+            },
+            {
+                "s": "Movement Attributes",
+                "addr": "0x150835987"
+            },
+            {
+                "s": "Actor Unique ID",
+                "addr": "0x150b1febe"
+            },
+            {
+                "s": "Actor Flying State",
+                "addr": "0x1508b8b25"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C3620",
+                "addr": "0x14a0c3620"
+            },
+            {
+                "fn": "sub_14A0C3560",
+                "addr": "0x14a0c3560"
+            },
+            {
+                "fn": "sub_14A124F50",
+                "addr": "0x14a124f50"
+            },
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_146FCB0E0",
+                "addr": "0x146fcb0e0"
+            },
+            {
+                "fn": "sub_146FCE290",
+                "addr": "0x146fce290"
+            },
+            {
+                "fn": "sub_146FCEFE0",
+                "addr": "0x146fcefe0"
+            },
+            {
+                "fn": "sub_146FD0500",
+                "addr": "0x146fd0500"
+            },
+            {
+                "fn": "sub_146FD14E0",
+                "addr": "0x146fd14e0"
+            },
+            {
+                "fn": "sub_146FD25A0",
+                "addr": "0x146fd25a0"
+            },
+            {
+                "fn": "sub_146FD2BB0",
+                "addr": "0x146fd2bb0"
+            }
+        ]
+    },
+    {
+        "payload": "ServerSettingsRequestPacket",
+        "payloadRaw": "ServerSettingsRequestPacketPayload",
+        "payloadAddr": "0x150904d67",
+        "genFn": "sub_141ee9820",
+        "fnAddr": "sub_141EE9820",
+        "size": 385,
+        "pages": 1,
+        "insnLines": 84,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerSettingsRequestPacketPayload",
+                "addr": "0x150904d67"
+            },
+            {
+                "s": "ServerSettingsRequestPacket",
+                "addr": "0x150817187"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "It is also an empty packet. There is no handler for this packet, should be removed.",
+                "addr": "0x150b6f00c"
+            },
+            {
+                "s": "It is also an empty packet. There is no"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_141F4F4D0",
+                "addr": "0x141f4f4d0"
+            },
+            {
+                "fn": "sub_141F523C0",
+                "addr": "0x141f523c0"
+            },
+            {
+                "fn": "sub_141F50490",
+                "addr": "0x141f50490"
+            },
+            {
+                "fn": "sub_141F50870",
+                "addr": "0x141f50870"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EEA5A0",
+                "addr": "0x141eea5a0"
+            },
+            {
+                "fn": "sub_141EEABE0",
+                "addr": "0x141eeabe0"
+            },
+            {
+                "fn": "sub_141F51710",
+                "addr": "0x141f51710"
+            }
+        ]
+    },
+    {
+        "payload": "RefreshEntitlementsPacket",
+        "payloadRaw": "RefreshEntitlementsPacketPayload",
+        "payloadAddr": "0x150905180",
+        "genFn": "sub_146c6ebd0",
+        "fnAddr": "sub_146C6EBD0",
+        "size": 385,
+        "pages": 1,
+        "insnLines": 84,
+        "done": true,
+        "strings": [
+            {
+                "s": "RefreshEntitlementsPacketPayload",
+                "addr": "0x150905180"
+            },
+            {
+                "s": "RefreshEntitlementsPacket",
+                "addr": "0x15081767c"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146D38160",
+                "addr": "0x146d38160"
+            },
+            {
+                "fn": "sub_146D3AFB0",
+                "addr": "0x146d3afb0"
+            },
+            {
+                "fn": "sub_146D39120",
+                "addr": "0x146d39120"
+            },
+            {
+                "fn": "sub_146D39500",
+                "addr": "0x146d39500"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146C6F950",
+                "addr": "0x146c6f950"
+            },
+            {
+                "fn": "sub_146D3A300",
+                "addr": "0x146d3a300"
+            }
+        ]
+    },
+    {
+        "payload": "ResourcePacksReadyForValidationPacket",
+        "payloadRaw": "ResourcePacksReadyForValidationPacketPayload",
+        "payloadAddr": "0x150905656",
+        "genFn": "sub_146ca1800",
+        "fnAddr": "sub_146CA1800",
+        "size": 385,
+        "pages": 1,
+        "insnLines": 84,
+        "done": true,
+        "strings": [
+            {
+                "s": "ResourcePacksReadyForValidationPacketPayload",
+                "addr": "0x150905656"
+            },
+            {
+                "s": "ResourcePacksReadyForValidationPacketPa"
+            },
+            {
+                "s": "ResourcePacksReadyForValidationPacket",
+                "addr": "0x150817c72"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146DA2A40",
+                "addr": "0x146da2a40"
+            },
+            {
+                "fn": "sub_146DA5030",
+                "addr": "0x146da5030"
+            },
+            {
+                "fn": "sub_146DA31A0",
+                "addr": "0x146da31a0"
+            },
+            {
+                "fn": "sub_146DA3580",
+                "addr": "0x146da3580"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146CA3060",
+                "addr": "0x146ca3060"
+            },
+            {
+                "fn": "sub_146DA4380",
+                "addr": "0x146da4380"
+            }
+        ]
+    },
+    {
+        "payload": "ClientboundCloseFormPacket",
+        "payloadRaw": "ClientboundCloseFormPacketPayload",
+        "payloadAddr": "0x150905731",
+        "genFn": "sub_146f1e500",
+        "fnAddr": "sub_146F1E500",
+        "size": 385,
+        "pages": 1,
+        "insnLines": 84,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientboundCloseFormPacketPayload",
+                "addr": "0x150905731"
+            },
+            {
+                "s": "ClientboundCloseFormPacket",
+                "addr": "0x150817db7"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "This will only have an affect if the client currently has a server form on the UI stack.",
+                "addr": "0x150b61967"
+            },
+            {
+                "s": "This will only have an affect if the cl"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146FFAB70",
+                "addr": "0x146ffab70"
+            },
+            {
+                "fn": "sub_146FFD9C0",
+                "addr": "0x146ffd9c0"
+            },
+            {
+                "fn": "sub_146FFBB30",
+                "addr": "0x146ffbb30"
+            },
+            {
+                "fn": "sub_146FFBF10",
+                "addr": "0x146ffbf10"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_1451F1D10",
+                "addr": "0x1451f1d10"
+            },
+            {
+                "fn": "sub_146F1F280",
+                "addr": "0x146f1f280"
+            },
+            {
+                "fn": "sub_146FFCD10",
+                "addr": "0x146ffcd10"
+            }
+        ]
+    },
+    {
+        "payload": "ServerboundMatchmakingCancelPacket",
+        "payloadRaw": "ServerboundMatchmakingCancelPacketPayload",
+        "payloadAddr": "0x150905790",
+        "genFn": "sub_141f10150",
+        "fnAddr": "sub_141F10150",
+        "size": 385,
+        "pages": 1,
+        "insnLines": 84,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerboundMatchmakingCancelPacketPayload",
+                "addr": "0x150905790"
+            },
+            {
+                "s": "ServerboundMatchmakingCancelPacketPaylo"
+            },
+            {
+                "s": "ServerboundMatchmakingCancelPacket",
+                "addr": "0x150817e01"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_141FB0170",
+                "addr": "0x141fb0170"
+            },
+            {
+                "fn": "sub_141FB2760",
+                "addr": "0x141fb2760"
+            },
+            {
+                "fn": "sub_141FB08D0",
+                "addr": "0x141fb08d0"
+            },
+            {
+                "fn": "sub_141FB0CB0",
+                "addr": "0x141fb0cb0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_141F119B0",
+                "addr": "0x141f119b0"
+            },
+            {
+                "fn": "sub_141FB1AB0",
+                "addr": "0x141fb1ab0"
+            }
+        ]
+    },
+    {
+        "payload": "ClientToServerHandshakePacket",
+        "payloadRaw": "ClientToServerHandshakePacketPayload",
+        "payloadAddr": "0x150905cc2",
+        "genFn": "sub_146f15c40",
+        "fnAddr": "sub_146F15C40",
+        "size": 385,
+        "pages": 1,
+        "insnLines": 84,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientToServerHandshakePacketPayload",
+                "addr": "0x150905cc2"
+            },
+            {
+                "s": "ClientToServerHandshakePacket",
+                "addr": "0x1508183b3"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146FD34C0",
+                "addr": "0x146fd34c0"
+            },
+            {
+                "fn": "sub_146FD6310",
+                "addr": "0x146fd6310"
+            },
+            {
+                "fn": "sub_146FD4480",
+                "addr": "0x146fd4480"
+            },
+            {
+                "fn": "sub_146FD4860",
+                "addr": "0x146fd4860"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146F169C0",
+                "addr": "0x146f169c0"
+            },
+            {
+                "fn": "sub_146FD5660",
+                "addr": "0x146fd5660"
+            }
+        ]
+    },
+    {
+        "payload": "CameraShakePacket",
+        "payloadRaw": "CameraShakePacketPayload",
+        "payloadAddr": "0x150905ce7",
+        "genFn": "sub_146eed4d0",
+        "fnAddr": "sub_146EED4D0",
+        "size": 386,
+        "pages": 1,
+        "insnLines": 79,
+        "done": true,
+        "strings": [
+            {
+                "s": "CameraShakePacketPayload",
+                "addr": "0x150905ce7"
+            },
+            {
+                "s": "Intensity"
+            },
+            {
+                "s": "Seconds",
+                "addr": "0x15083c33b"
+            },
+            {
+                "s": "Shake Type",
+                "addr": "0x1508c6582"
+            },
+            {
+                "s": "Shake Action",
+                "addr": "0x15087668a"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E4FA30",
+                "addr": "0x149e4fa30"
+            },
+            {
+                "fn": "sub_149E4F280",
+                "addr": "0x149e4f280"
+            },
+            {
+                "fn": "sub_146F78080",
+                "addr": "0x146f78080"
+            },
+            {
+                "fn": "sub_146F7A760",
+                "addr": "0x146f7a760"
+            },
+            {
+                "fn": "sub_146F7B440",
+                "addr": "0x146f7b440"
+            },
+            {
+                "fn": "sub_146F7BEE0",
+                "addr": "0x146f7bee0"
+            },
+            {
+                "fn": "sub_146F7C4F0",
+                "addr": "0x146f7c4f0"
+            },
+            {
+                "fn": "sub_146F80100",
+                "addr": "0x146f80100"
+            },
+            {
+                "fn": "sub_146F80260",
+                "addr": "0x146f80260"
+            }
+        ]
+    },
+    {
+        "payload": "ActorEventPacket",
+        "payloadRaw": "ActorEventPacketPayload",
+        "payloadAddr": "0x150904e84",
+        "genFn": "sub_14456ac80",
+        "fnAddr": "sub_14456AC80",
+        "size": 396,
+        "pages": 1,
+        "insnLines": 83,
+        "done": true,
+        "strings": [
+            {
+                "s": "ActorEventPacketPayload",
+                "addr": "0x150904e84"
+            },
+            {
+                "s": "Target Runtime ID",
+                "addr": "0x150b1ff12"
+            },
+            {
+                "s": "Event ID",
+                "addr": "0x150b1fbad"
+            },
+            {
+                "s": "Data",
+                "addr": "0x15091f666"
+            },
+            {
+                "s": "Fire At Position",
+                "addr": "0x1508721ce"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_149C57B70",
+                "addr": "0x149c57b70"
+            },
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_1446866B0",
+                "addr": "0x1446866b0"
+            },
+            {
+                "fn": "sub_144689AC0",
+                "addr": "0x144689ac0"
+            },
+            {
+                "fn": "sub_14468A7E0",
+                "addr": "0x14468a7e0"
+            },
+            {
+                "fn": "sub_14468B270",
+                "addr": "0x14468b270"
+            },
+            {
+                "fn": "sub_14468EE80",
+                "addr": "0x14468ee80"
+            },
+            {
+                "fn": "sub_14468EFE0",
+                "addr": "0x14468efe0"
+            },
+            {
+                "fn": "sub_14468F5E0",
+                "addr": "0x14468f5e0"
+            }
+        ]
+    },
+    {
+        "payload": "MovementEffectPacket",
+        "payloadRaw": "MovementEffectPacketPayload",
+        "payloadAddr": "0x150905084",
+        "genFn": "sub_1452567a0",
+        "fnAddr": "sub_1452567A0",
+        "size": 398,
+        "pages": 1,
+        "insnLines": 83,
+        "done": true,
+        "strings": [
+            {
+                "s": "MovementEffectPacketPayload",
+                "addr": "0x150905084"
+            },
+            {
+                "s": "Target Runtime ID",
+                "addr": "0x150b1ff12"
+            },
+            {
+                "s": "Effect ID",
+                "addr": "0x150b1fcad"
+            },
+            {
+                "s": "Tick"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_14A1FC640",
+                "addr": "0x14a1fc640"
+            },
+            {
+                "fn": "sub_14A12AA90",
+                "addr": "0x14a12aa90"
+            },
+            {
+                "fn": "sub_145374B30",
+                "addr": "0x145374b30"
+            },
+            {
+                "fn": "sub_145377AD0",
+                "addr": "0x145377ad0"
+            },
+            {
+                "fn": "sub_1453787F0",
+                "addr": "0x1453787f0"
+            },
+            {
+                "fn": "sub_145379280",
+                "addr": "0x145379280"
+            },
+            {
+                "fn": "sub_14537CE80",
+                "addr": "0x14537ce80"
+            },
+            {
+                "fn": "sub_14537CFE0",
+                "addr": "0x14537cfe0"
+            },
+            {
+                "fn": "sub_14537D5E0",
+                "addr": "0x14537d5e0"
+            }
+        ]
+    },
+    {
+        "payload": "MobArmorEquipmentPacket",
+        "payloadRaw": "MobArmorEquipmentPacketPayload",
+        "payloadAddr": "0x150904fb1",
+        "genFn": "sub_145232230",
+        "fnAddr": "sub_145232230",
+        "size": 404,
+        "pages": 1,
+        "insnLines": 81,
+        "done": true,
+        "strings": [
+            {
+                "s": "MobArmorEquipmentPacketPayload",
+                "addr": "0x150904fb1"
+            },
+            {
+                "s": "Target Runtime ID",
+                "addr": "0x150b1ff12"
+            },
+            {
+                "s": "Head",
+                "addr": "0x150909865"
+            },
+            {
+                "s": "Torso",
+                "addr": "0x150866327"
+            },
+            {
+                "s": "Legs",
+                "addr": "0x150833e8f"
+            },
+            {
+                "s": "Feet",
+                "addr": "0x1508190e5"
+            },
+            {
+                "s": "Body",
+                "addr": "0x1507ee055"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_14A1271E0",
+                "addr": "0x14a1271e0"
+            },
+            {
+                "fn": "sub_14532E750",
+                "addr": "0x14532e750"
+            },
+            {
+                "fn": "sub_1453319E0",
+                "addr": "0x1453319e0"
+            },
+            {
+                "fn": "sub_145332820",
+                "addr": "0x145332820"
+            },
+            {
+                "fn": "sub_1453332B0",
+                "addr": "0x1453332b0"
+            },
+            {
+                "fn": "sub_145333A70",
+                "addr": "0x145333a70"
+            },
+            {
+                "fn": "sub_145334220",
+                "addr": "0x145334220"
+            },
+            {
+                "fn": "sub_1453349E0",
+                "addr": "0x1453349e0"
+            },
+            {
+                "fn": "sub_1453351A0",
+                "addr": "0x1453351a0"
+            }
+        ]
+    },
+    {
+        "payload": "DeathInfoPacket",
+        "payloadRaw": "DeathInfoPacketPayload",
+        "payloadAddr": "0x15090551d",
+        "genFn": "sub_1443475c0",
+        "fnAddr": "sub_1443475C0",
+        "size": 418,
+        "pages": 1,
+        "insnLines": 89,
+        "done": true,
+        "strings": [
+            {
+                "s": "Death Cause Attack Name",
+                "addr": "0x1508d0808"
+            },
+            {
+                "s": "Death Cause Message List",
+                "addr": "0x150800e8e"
+            },
+            {
+                "s": "DeathInfoPacketPayload",
+                "addr": "0x15090551d"
+            },
+            {
+                "s": "Death Cause Message",
+                "addr": "0x1508df193"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_1443F2350",
+                "addr": "0x1443f2350"
+            },
+            {
+                "fn": "sub_1443F3C40",
+                "addr": "0x1443f3c40"
+            },
+            {
+                "fn": "sub_1443F4970",
+                "addr": "0x1443f4970"
+            },
+            {
+                "fn": "sub_1443F5460",
+                "addr": "0x1443f5460"
+            },
+            {
+                "fn": "sub_1443EEFD0",
+                "addr": "0x1443eefd0"
+            },
+            {
+                "fn": "sub_1443F5AB0",
+                "addr": "0x1443f5ab0"
+            },
+            {
+                "fn": "sub_1443F67E0",
+                "addr": "0x1443f67e0"
+            }
+        ]
+    },
+    {
+        "payload": "PlayerToggleArmorVisibilityRequestPacket",
+        "payloadRaw": "PlayerToggleArmorVisibilityRequestPacketPayload",
+        "payloadAddr": "0x150904cd4",
+        "genFn": "sub_146c453b0",
+        "fnAddr": "sub_146C453B0",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "PlayerToggleArmorVisibilityRequestPacketPayload",
+                "addr": "0x150904cd4"
+            },
+            {
+                "s": "PlayerToggleArmorVisibilityRequestPacke"
+            },
+            {
+                "s": "PlayerToggleArmorVisibilityRequestPacket",
+                "addr": "0x1508170ea"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "The server derives the player identity from the connection.",
+                "addr": "0x150b5c571"
+            },
+            {
+                "s": "The server derives the player identity "
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146CBEFE0",
+                "addr": "0x146cbefe0"
+            },
+            {
+                "fn": "sub_146CC15F0",
+                "addr": "0x146cc15f0"
+            },
+            {
+                "fn": "sub_146CC22B0",
+                "addr": "0x146cc22b0"
+            },
+            {
+                "fn": "sub_146CBF750",
+                "addr": "0x146cbf750"
+            },
+            {
+                "fn": "sub_146CBFB30",
+                "addr": "0x146cbfb30"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_143AF9B90",
+                "addr": "0x143af9b90"
+            },
+            {
+                "fn": "sub_146C46C40",
+                "addr": "0x146c46c40"
+            },
+            {
+                "fn": "sub_146CC0930",
+                "addr": "0x146cc0930"
+            }
+        ]
+    },
+    {
+        "payload": "AwardAchievementPacket",
+        "payloadRaw": "AwardAchievementPacketPayload",
+        "payloadAddr": "0x150904fea",
+        "genFn": "sub_1445a5f50",
+        "fnAddr": "sub_1445A5F50",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "AwardAchievementPacketPayload",
+                "addr": "0x150904fea"
+            },
+            {
+                "s": "AchievementID",
+                "addr": "0x150b1f51a"
+            },
+            {
+                "s": "AwardAchievementPacket",
+                "addr": "0x1508174f5"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_1447276F0",
+                "addr": "0x1447276f0"
+            },
+            {
+                "fn": "sub_14472A570",
+                "addr": "0x14472a570"
+            },
+            {
+                "fn": "sub_14472B240",
+                "addr": "0x14472b240"
+            },
+            {
+                "fn": "sub_1447286C0",
+                "addr": "0x1447286c0"
+            },
+            {
+                "fn": "sub_144728AA0",
+                "addr": "0x144728aa0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_1445A7750",
+                "addr": "0x1445a7750"
+            },
+            {
+                "fn": "sub_1447298B0",
+                "addr": "0x1447298b0"
+            }
+        ]
+    },
+    {
+        "payload": "ClientCacheStatusPacket",
+        "payloadRaw": "ClientCacheStatusPacketPayload",
+        "payloadAddr": "0x1509050f7",
+        "genFn": "sub_146f0acd0",
+        "fnAddr": "sub_146F0ACD0",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientCacheStatusPacketPayload",
+                "addr": "0x1509050f7"
+            },
+            {
+                "s": "Is cache supported?",
+                "addr": "0x150b23581"
+            },
+            {
+                "s": "ClientCacheStatusPacket",
+                "addr": "0x1508175f6"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Sent by the Client once, at login, to communicate if it supports the client blob cache protocol or not.\n\t<br> Documented in <a href=https://github.com/Mojang/bedrock-docs/blob/master/GameplaySystems/ClientBlobCacheProtocol.md>https://github.com/Mojang/bedrock-docs/blob/master/GameplaySystems/ClientBlobCacheProtocol.md</a>",
+                "addr": "0x150b23c0a"
+            },
+            {
+                "s": "Sent by the Client once, at login, to c"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146FBCF20",
+                "addr": "0x146fbcf20"
+            },
+            {
+                "fn": "sub_146FBFE30",
+                "addr": "0x146fbfe30"
+            },
+            {
+                "fn": "sub_146FC0AF0",
+                "addr": "0x146fc0af0"
+            },
+            {
+                "fn": "sub_146FBDEF0",
+                "addr": "0x146fbdef0"
+            },
+            {
+                "fn": "sub_146FBE2D0",
+                "addr": "0x146fbe2d0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146F0C4D0",
+                "addr": "0x146f0c4d0"
+            },
+            {
+                "fn": "sub_146F0CB10",
+                "addr": "0x146f0cb10"
+            },
+            {
+                "fn": "sub_146FBF170",
+                "addr": "0x146fbf170"
+            }
+        ]
+    },
+    {
+        "payload": "TickingAreasLoadStatusPacket",
+        "payloadRaw": "TickingAreasLoadStatusPacketPayload",
+        "payloadAddr": "0x150905116",
+        "genFn": "sub_1460820f0",
+        "fnAddr": "sub_1460820F0",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "TickingAreasLoadStatusPacketPayload",
+                "addr": "0x150905116"
+            },
+            {
+                "s": "Waiting For Preload",
+                "addr": "0x1509089e7"
+            },
+            {
+                "s": "TickingAreasLoadStatusPacket",
+                "addr": "0x15081760e"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146140D40",
+                "addr": "0x146140d40"
+            },
+            {
+                "fn": "sub_146143BB0",
+                "addr": "0x146143bb0"
+            },
+            {
+                "fn": "sub_146144870",
+                "addr": "0x146144870"
+            },
+            {
+                "fn": "sub_146141D10",
+                "addr": "0x146141d10"
+            },
+            {
+                "fn": "sub_1461420F0",
+                "addr": "0x1461420f0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_1460838F0",
+                "addr": "0x1460838f0"
+            },
+            {
+                "fn": "sub_146142EF0",
+                "addr": "0x146142ef0"
+            }
+        ]
+    },
+    {
+        "payload": "RemoveObjectivePacket",
+        "payloadRaw": "RemoveObjectivePacketPayload",
+        "payloadAddr": "0x1509058ce",
+        "genFn": "sub_146c72650",
+        "fnAddr": "sub_146C72650",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "RemoveObjectivePacketPayload",
+                "addr": "0x1509058ce"
+            },
+            {
+                "s": "Objective Name",
+                "addr": "0x1508d083b"
+            },
+            {
+                "s": "RemoveObjectivePacket",
+                "addr": "0x150817fab"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "This is just the name of the objective.",
+                "addr": "0x150b647d9"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146D41260",
+                "addr": "0x146d41260"
+            },
+            {
+                "fn": "sub_146D44520",
+                "addr": "0x146d44520"
+            },
+            {
+                "fn": "sub_146D45240",
+                "addr": "0x146d45240"
+            },
+            {
+                "fn": "sub_146D42520",
+                "addr": "0x146d42520"
+            },
+            {
+                "fn": "sub_146D42910",
+                "addr": "0x146d42910"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146C73E30",
+                "addr": "0x146c73e30"
+            },
+            {
+                "fn": "sub_146C74470",
+                "addr": "0x146c74470"
+            },
+            {
+                "fn": "sub_146D437D0",
+                "addr": "0x146d437d0"
+            }
+        ]
+    },
+    {
+        "payload": "CurrentStructureFeaturePacket",
+        "payloadRaw": "CurrentStructureFeaturePacketPayload",
+        "payloadAddr": "0x150905b0d",
+        "genFn": "sub_1489bb350",
+        "fnAddr": "sub_1489BB350",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "CurrentStructureFeaturePacketPayload",
+                "addr": "0x150905b0d"
+            },
+            {
+                "s": "Current Structure Feature",
+                "addr": "0x1508c1226"
+            },
+            {
+                "s": "CurrentStructureFeaturePacket",
+                "addr": "0x1508181fe"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Sends the name of the Structure Feature the player is currently occupying to the client.\n\tIf the player is not in a structure, this packet contains an empty string.",
+                "addr": "0x150b62bf1"
+            },
+            {
+                "s": "Sends the name of the Structure Feature"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_148B264B0",
+                "addr": "0x148b264b0"
+            },
+            {
+                "fn": "sub_148B29770",
+                "addr": "0x148b29770"
+            },
+            {
+                "fn": "sub_148B2A490",
+                "addr": "0x148b2a490"
+            },
+            {
+                "fn": "sub_148B27770",
+                "addr": "0x148b27770"
+            },
+            {
+                "fn": "sub_148B27B60",
+                "addr": "0x148b27b60"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_1489BCB30",
+                "addr": "0x1489bcb30"
+            },
+            {
+                "fn": "sub_1489BD170",
+                "addr": "0x1489bd170"
+            },
+            {
+                "fn": "sub_148B28A20",
+                "addr": "0x148b28a20"
+            }
+        ]
+    },
+    {
+        "payload": "ShowProfilePacket",
+        "payloadRaw": "ShowProfilePacketPayload",
+        "payloadAddr": "0x150905c6e",
+        "genFn": "sub_146ae21b0",
+        "fnAddr": "sub_146AE21B0",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "ShowProfilePacketPayload",
+                "addr": "0x150905c6e"
+            },
+            {
+                "s": "Player XUID",
+                "addr": "0x150b1f8c0"
+            },
+            {
+                "s": "ShowProfilePacket",
+                "addr": "0x150818374"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "The only use in vanilla is a test command called ProfileCommand. It makes the user's xbox profile popup.",
+                "addr": "0x150b5a7b1"
+            },
+            {
+                "s": "The only use in vanilla is a test comma"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146BDA070",
+                "addr": "0x146bda070"
+            },
+            {
+                "fn": "sub_146BDD330",
+                "addr": "0x146bdd330"
+            },
+            {
+                "fn": "sub_146BDE050",
+                "addr": "0x146bde050"
+            },
+            {
+                "fn": "sub_146BDB330",
+                "addr": "0x146bdb330"
+            },
+            {
+                "fn": "sub_146BDB720",
+                "addr": "0x146bdb720"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146AE3990",
+                "addr": "0x146ae3990"
+            },
+            {
+                "fn": "sub_146AE3FD0",
+                "addr": "0x146ae3fd0"
+            },
+            {
+                "fn": "sub_146BDC5E0",
+                "addr": "0x146bdc5e0"
+            }
+        ]
+    },
+    {
+        "payload": "AddBehaviorTreePacket",
+        "payloadRaw": "AddBehaviorTreePacketPayload",
+        "payloadAddr": "0x150905da5",
+        "genFn": "sub_1445749b0",
+        "fnAddr": "sub_1445749B0",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "AddBehaviorTreePacketPayload",
+                "addr": "0x150905da5"
+            },
+            {
+                "s": "Behavior Tree Structure (JSON)",
+                "addr": "0x150b9395f"
+            },
+            {
+                "s": "AddBehaviorTreePacket",
+                "addr": "0x150818465"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "For automation",
+                "addr": "0x1508795a9"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_1446AABA0",
+                "addr": "0x1446aaba0"
+            },
+            {
+                "fn": "sub_1446ADE60",
+                "addr": "0x1446ade60"
+            },
+            {
+                "fn": "sub_1446AEB80",
+                "addr": "0x1446aeb80"
+            },
+            {
+                "fn": "sub_1446ABE60",
+                "addr": "0x1446abe60"
+            },
+            {
+                "fn": "sub_1446AC250",
+                "addr": "0x1446ac250"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_144576190",
+                "addr": "0x144576190"
+            },
+            {
+                "fn": "sub_1445767D0",
+                "addr": "0x1445767d0"
+            },
+            {
+                "fn": "sub_1446AD110",
+                "addr": "0x1446ad110"
+            }
+        ]
+    },
+    {
+        "payload": "SetCommandsEnabledPacket",
+        "payloadRaw": "SetCommandsEnabledPacketPayload",
+        "payloadAddr": "0x150905eff",
+        "genFn": "sub_141f29120",
+        "fnAddr": "sub_141F29120",
+        "size": 444,
+        "pages": 1,
+        "insnLines": 94,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetCommandsEnabledPacketPayload",
+                "addr": "0x150905eff"
+            },
+            {
+                "s": "Commands Enabled",
+                "addr": "0x150900155"
+            },
+            {
+                "s": "SetCommandsEnabledPacket",
+                "addr": "0x15081861b"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "see SimpleEventPacket",
+                "addr": "0x150817429"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_141FE2AB0",
+                "addr": "0x141fe2ab0"
+            },
+            {
+                "fn": "sub_141FE59C0",
+                "addr": "0x141fe59c0"
+            },
+            {
+                "fn": "sub_141FE6680",
+                "addr": "0x141fe6680"
+            },
+            {
+                "fn": "sub_141FE3A80",
+                "addr": "0x141fe3a80"
+            },
+            {
+                "fn": "sub_141FE3E60",
+                "addr": "0x141fe3e60"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141F2A920",
+                "addr": "0x141f2a920"
+            },
+            {
+                "fn": "sub_141F2AF60",
+                "addr": "0x141f2af60"
+            },
+            {
+                "fn": "sub_141FE4D00",
+                "addr": "0x141fe4d00"
+            }
+        ]
+    },
+    {
+        "payload": "ServerStoreInfoPacket",
+        "payloadRaw": "ServerStoreInfoPacketPayload",
+        "payloadAddr": "0x15090554b",
+        "genFn": "sub_141ef0b20",
+        "fnAddr": "sub_141EF0B20",
+        "size": 447,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerStoreInfoPacketPayload",
+                "addr": "0x15090554b"
+            },
+            {
+                "s": "client_store_entry_point_configuration",
+                "addr": "0x150877c28"
+            },
+            {
+                "s": "ServerStoreInfoPacket",
+                "addr": "0x150817aff"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149CFFD40",
+                "addr": "0x149cffd40"
+            },
+            {
+                "fn": "sub_141F5E4A0",
+                "addr": "0x141f5e4a0"
+            },
+            {
+                "fn": "sub_141F60D00",
+                "addr": "0x141f60d00"
+            },
+            {
+                "fn": "sub_141F61A30",
+                "addr": "0x141f61a30"
+            },
+            {
+                "fn": "sub_141F5EDA0",
+                "addr": "0x141f5eda0"
+            },
+            {
+                "fn": "sub_141F5F1B0",
+                "addr": "0x141f5f1b0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_141EF23B0",
+                "addr": "0x141ef23b0"
+            },
+            {
+                "fn": "sub_141F5FFD0",
+                "addr": "0x141f5ffd0"
+            }
+        ]
+    },
+    {
+        "payload": "ServerPresenceInfoPacket",
+        "payloadRaw": "ServerPresenceInfoPacketPayload",
+        "payloadAddr": "0x150905568",
+        "genFn": "sub_141ee71f0",
+        "fnAddr": "sub_141EE71F0",
+        "size": 447,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerPresenceInfoPacketPayload",
+                "addr": "0x150905568"
+            },
+            {
+                "s": "presence_configuration",
+                "addr": "0x150877c75"
+            },
+            {
+                "s": "ServerPresenceInfoPacket",
+                "addr": "0x150817b15"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149CFFE30",
+                "addr": "0x149cffe30"
+            },
+            {
+                "fn": "sub_141F49590",
+                "addr": "0x141f49590"
+            },
+            {
+                "fn": "sub_141F4BD10",
+                "addr": "0x141f4bd10"
+            },
+            {
+                "fn": "sub_141F4CA30",
+                "addr": "0x141f4ca30"
+            },
+            {
+                "fn": "sub_141F49E70",
+                "addr": "0x141f49e70"
+            },
+            {
+                "fn": "sub_141F4A250",
+                "addr": "0x141f4a250"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_141EE8AB0",
+                "addr": "0x141ee8ab0"
+            },
+            {
+                "fn": "sub_141F4B050",
+                "addr": "0x141f4b050"
+            }
+        ]
+    },
+    {
+        "payload": "PartyChangedPacket",
+        "payloadRaw": "PartyChangedPacketPayload",
+        "payloadAddr": "0x150905f1f",
+        "genFn": "sub_143aa7fc0",
+        "fnAddr": "sub_143AA7FC0",
+        "size": 447,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "PartyChangedPacketPayload",
+                "addr": "0x150905f1f"
+            },
+            {
+                "s": "party_info",
+                "addr": "0x150866f8a"
+            },
+            {
+                "s": "PartyChangedPacket",
+                "addr": "0x150818634"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14355CFB0",
+                "addr": "0x14355cfb0"
+            },
+            {
+                "fn": "sub_143B53140",
+                "addr": "0x143b53140"
+            },
+            {
+                "fn": "sub_143B558A0",
+                "addr": "0x143b558a0"
+            },
+            {
+                "fn": "sub_143B565C0",
+                "addr": "0x143b565c0"
+            },
+            {
+                "fn": "sub_143B53A00",
+                "addr": "0x143b53a00"
+            },
+            {
+                "fn": "sub_143B53DE0",
+                "addr": "0x143b53de0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_143AA9880",
+                "addr": "0x143aa9880"
+            },
+            {
+                "fn": "sub_143B54BE0",
+                "addr": "0x143b54be0"
+            }
+        ]
+    },
+    {
+        "payload": "FeatureRegistryPacket",
+        "payloadRaw": "FeatureRegistryPacketPayload",
+        "payloadAddr": "0x150904bbe",
+        "genFn": "sub_144363cc0",
+        "fnAddr": "sub_144363CC0",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "FeatureRegistryPacketPayload",
+                "addr": "0x150904bbe"
+            },
+            {
+                "s": "FeaturesDataList",
+                "addr": "0x150800ce6"
+            },
+            {
+                "s": "FeatureRegistryPacket",
+                "addr": "0x150816ffa"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EE8FF0",
+                "addr": "0x149ee8ff0"
+            },
+            {
+                "fn": "sub_144434FA0",
+                "addr": "0x144434fa0"
+            },
+            {
+                "fn": "sub_144438930",
+                "addr": "0x144438930"
+            },
+            {
+                "fn": "sub_144439650",
+                "addr": "0x144439650"
+            },
+            {
+                "fn": "sub_144436290",
+                "addr": "0x144436290"
+            },
+            {
+                "fn": "sub_144436680",
+                "addr": "0x144436680"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_144365DA0",
+                "addr": "0x144365da0"
+            },
+            {
+                "fn": "sub_144437490",
+                "addr": "0x144437490"
+            }
+        ]
+    },
+    {
+        "payload": "CameraPresetsPacket",
+        "payloadRaw": "CameraPresetsPacketPayload",
+        "payloadAddr": "0x1509051d7",
+        "genFn": "sub_146ee96a0",
+        "fnAddr": "sub_146EE96A0",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "CameraPresetsPacketPayload",
+                "addr": "0x1509051d7"
+            },
+            {
+                "s": "CameraPresetsPacket",
+                "addr": "0x1508176db"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBEF40",
+                "addr": "0x149ebef40"
+            },
+            {
+                "fn": "sub_146F73740",
+                "addr": "0x146f73740"
+            },
+            {
+                "fn": "sub_146F75FB0",
+                "addr": "0x146f75fb0"
+            },
+            {
+                "fn": "sub_146F76CD0",
+                "addr": "0x146f76cd0"
+            },
+            {
+                "fn": "sub_146F740B0",
+                "addr": "0x146f740b0"
+            },
+            {
+                "fn": "sub_146F744D0",
+                "addr": "0x146f744d0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146EEAF70",
+                "addr": "0x146eeaf70"
+            },
+            {
+                "fn": "sub_146F752F0",
+                "addr": "0x146f752f0"
+            }
+        ]
+    },
+    {
+        "payload": "SetPlayerInventoryOptionsPacket",
+        "payloadRaw": "SetPlayerInventoryOptionsPacketPayload",
+        "payloadAddr": "0x150905227",
+        "genFn": "sub_146ac01e0",
+        "fnAddr": "sub_146AC01E0",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetPlayerInventoryOptionsPacketPayload",
+                "addr": "0x150905227"
+            },
+            {
+                "s": "Inventory Options",
+                "addr": "0x15082b20e"
+            },
+            {
+                "s": "SetPlayerInventoryOptionsPacket",
+                "addr": "0x150817736"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149FA5880",
+                "addr": "0x149fa5880"
+            },
+            {
+                "fn": "sub_146B7DB20",
+                "addr": "0x146b7db20"
+            },
+            {
+                "fn": "sub_146B80A50",
+                "addr": "0x146b80a50"
+            },
+            {
+                "fn": "sub_146B81780",
+                "addr": "0x146b81780"
+            },
+            {
+                "fn": "sub_146B7EB70",
+                "addr": "0x146b7eb70"
+            },
+            {
+                "fn": "sub_146B7EF70",
+                "addr": "0x146b7ef70"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146AC21F0",
+                "addr": "0x146ac21f0"
+            },
+            {
+                "fn": "sub_146B7FD90",
+                "addr": "0x146b7fd90"
+            }
+        ]
+    },
+    {
+        "payload": "EducationSettingsPacket",
+        "payloadRaw": "EducationSettingsPacketPayload",
+        "payloadAddr": "0x150905339",
+        "genFn": "sub_1443594f0",
+        "fnAddr": "sub_1443594F0",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "EducationSettingsPacketPayload",
+                "addr": "0x150905339"
+            },
+            {
+                "s": "Education Level Settings",
+                "addr": "0x1508336ff"
+            },
+            {
+                "s": "EducationSettingsPacket",
+                "addr": "0x15081782a"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Currently transmits EducationLevelSettings to all clients when the game is starting.",
+                "addr": "0x150b62904"
+            },
+            {
+                "s": "Currently transmits EducationLevelSetti"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149ED6290",
+                "addr": "0x149ed6290"
+            },
+            {
+                "fn": "sub_14441F670",
+                "addr": "0x14441f670"
+            },
+            {
+                "fn": "sub_144422600",
+                "addr": "0x144422600"
+            },
+            {
+                "fn": "sub_1444232A0",
+                "addr": "0x1444232a0"
+            },
+            {
+                "fn": "sub_144420690",
+                "addr": "0x144420690"
+            },
+            {
+                "fn": "sub_144420A90",
+                "addr": "0x144420a90"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_14435ABB0",
+                "addr": "0x14435abb0"
+            },
+            {
+                "fn": "sub_14435B1F0",
+                "addr": "0x14435b1f0"
+            },
+            {
+                "fn": "sub_144421940",
+                "addr": "0x144421940"
+            }
+        ]
+    },
+    {
+        "payload": "UpdateAbilitiesPacket",
+        "payloadRaw": "UpdateAbilitiesPacketPayload",
+        "payloadAddr": "0x1509053b0",
+        "genFn": "sub_146094490",
+        "fnAddr": "sub_146094490",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "UpdateAbilitiesPacketPayload",
+                "addr": "0x1509053b0"
+            },
+            {
+                "s": "Data",
+                "addr": "0x15091f666"
+            },
+            {
+                "s": "UpdateAbilitiesPacket",
+                "addr": "0x1508178d2"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A1310B0",
+                "addr": "0x14a1310b0"
+            },
+            {
+                "fn": "sub_146174730",
+                "addr": "0x146174730"
+            },
+            {
+                "fn": "sub_146177A10",
+                "addr": "0x146177a10"
+            },
+            {
+                "fn": "sub_146178730",
+                "addr": "0x146178730"
+            },
+            {
+                "fn": "sub_146175AA0",
+                "addr": "0x146175aa0"
+            },
+            {
+                "fn": "sub_146175EA0",
+                "addr": "0x146175ea0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146095C20",
+                "addr": "0x146095c20"
+            },
+            {
+                "fn": "sub_146176CB0",
+                "addr": "0x146176cb0"
+            }
+        ]
+    },
+    {
+        "payload": "RemoveActorPacket",
+        "payloadRaw": "RemoveActorPacketPayload",
+        "payloadAddr": "0x150905430",
+        "genFn": "sub_146c70370",
+        "fnAddr": "sub_146C70370",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "RemoveActorPacketPayload",
+                "addr": "0x150905430"
+            },
+            {
+                "s": "Target Actor ID",
+                "addr": "0x150b1fcc7"
+            },
+            {
+                "s": "RemoveActorPacket",
+                "addr": "0x150817966"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "This is sent to the client to confirm which entity is being removed. This is done by sending an ActorUniqueID",
+                "addr": "0x150b1f677"
+            },
+            {
+                "s": "This is sent to the client to confirm w"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_146D3C310",
+                "addr": "0x146d3c310"
+            },
+            {
+                "fn": "sub_146D3F190",
+                "addr": "0x146d3f190"
+            },
+            {
+                "fn": "sub_146D3FE60",
+                "addr": "0x146d3fe60"
+            },
+            {
+                "fn": "sub_146D3D2E0",
+                "addr": "0x146d3d2e0"
+            },
+            {
+                "fn": "sub_146D3D6C0",
+                "addr": "0x146d3d6c0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_1452488D0",
+                "addr": "0x1452488d0"
+            },
+            {
+                "fn": "sub_146C71BC0",
+                "addr": "0x146c71bc0"
+            },
+            {
+                "fn": "sub_146D3E4D0",
+                "addr": "0x146d3e4d0"
+            }
+        ]
+    },
+    {
+        "payload": "ServerPlayerPostMovePositionPacket",
+        "payloadRaw": "ServerPlayerPostMovePositionPacketPayload",
+        "payloadAddr": "0x1509055d7",
+        "genFn": "sub_141ee4340",
+        "fnAddr": "sub_141EE4340",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerPlayerPostMovePositionPacketPayload",
+                "addr": "0x1509055d7"
+            },
+            {
+                "s": "ServerPlayerPostMovePositionPacketPaylo"
+            },
+            {
+                "s": "ServerPlayerPostMovePositionPacket",
+                "addr": "0x150817bb3"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Is currently only used for debug draw. Packets will not be sent if debug draw is not available.",
+                "addr": "0x150b6ade9"
+            },
+            {
+                "s": "Is currently only used for debug draw. "
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_141F43450",
+                "addr": "0x141f43450"
+            },
+            {
+                "fn": "sub_141F46CE0",
+                "addr": "0x141f46ce0"
+            },
+            {
+                "fn": "sub_141F479B0",
+                "addr": "0x141f479b0"
+            },
+            {
+                "fn": "sub_141F44450",
+                "addr": "0x141f44450"
+            },
+            {
+                "fn": "sub_141F44840",
+                "addr": "0x141f44840"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE5B90",
+                "addr": "0x141ee5b90"
+            },
+            {
+                "fn": "sub_141EE61D0",
+                "addr": "0x141ee61d0"
+            },
+            {
+                "fn": "sub_141F456F0",
+                "addr": "0x141f456f0"
+            }
+        ]
+    },
+    {
+        "payload": "CameraInstructionPacket",
+        "payloadRaw": "CameraInstructionPacketPayload",
+        "payloadAddr": "0x150905601",
+        "genFn": "sub_146ee49b0",
+        "fnAddr": "sub_146EE49B0",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "CameraInstructionPacketPayload",
+                "addr": "0x150905601"
+            },
+            {
+                "s": "Camera Instruction",
+                "addr": "0x15087370f"
+            },
+            {
+                "s": "CameraInstructionPacket",
+                "addr": "0x150817bd6"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBCB60",
+                "addr": "0x149ebcb60"
+            },
+            {
+                "fn": "sub_146F698B0",
+                "addr": "0x146f698b0"
+            },
+            {
+                "fn": "sub_146F6C420",
+                "addr": "0x146f6c420"
+            },
+            {
+                "fn": "sub_146F6D140",
+                "addr": "0x146f6d140"
+            },
+            {
+                "fn": "sub_146F6A360",
+                "addr": "0x146f6a360"
+            },
+            {
+                "fn": "sub_146F6A7A0",
+                "addr": "0x146f6a7a0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146EE6280",
+                "addr": "0x146ee6280"
+            },
+            {
+                "fn": "sub_146F6B600",
+                "addr": "0x146f6b600"
+            }
+        ]
+    },
+    {
+        "payload": "ItemStackResponsePacket",
+        "payloadRaw": "ItemStackResponsePacketPayload",
+        "payloadAddr": "0x150905a8e",
+        "genFn": "sub_1443a49f0",
+        "fnAddr": "sub_1443A49F0",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "ItemStackResponsePacketPayload",
+                "addr": "0x150905a8e"
+            },
+            {
+                "s": "Responses",
+                "addr": "0x15083688e"
+            },
+            {
+                "s": "ItemStackResponsePacket",
+                "addr": "0x150818128"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_1443A6780",
+                "addr": "0x1443a6780"
+            },
+            {
+                "fn": "sub_1444B97A0",
+                "addr": "0x1444b97a0"
+            },
+            {
+                "fn": "sub_1444D2D50",
+                "addr": "0x1444d2d50"
+            },
+            {
+                "fn": "sub_1444D3A70",
+                "addr": "0x1444d3a70"
+            },
+            {
+                "fn": "sub_1444BA020",
+                "addr": "0x1444ba020"
+            },
+            {
+                "fn": "sub_1444BA410",
+                "addr": "0x1444ba410"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_1443A6370",
+                "addr": "0x1443a6370"
+            },
+            {
+                "fn": "sub_1444BB210",
+                "addr": "0x1444bb210"
+            }
+        ]
+    },
+    {
+        "payload": "ServerToClientHandshakePacket",
+        "payloadRaw": "ServerToClientHandshakePacketPayload",
+        "payloadAddr": "0x150905c9d",
+        "genFn": "sub_141ef3110",
+        "fnAddr": "sub_141EF3110",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerToClientHandshakePacketPayload",
+                "addr": "0x150905c9d"
+            },
+            {
+                "s": "Handshake WebToken",
+                "addr": "0x150881e67"
+            },
+            {
+                "s": "ServerToClientHandshakePacket",
+                "addr": "0x150818395"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Sent from the server at the end of the login packet",
+                "addr": "0x150816d4c"
+            },
+            {
+                "s": "Sent from the server at the end of the "
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C542F0",
+                "addr": "0x149c542f0"
+            },
+            {
+                "fn": "sub_141F64C70",
+                "addr": "0x141f64c70"
+            },
+            {
+                "fn": "sub_141F67D00",
+                "addr": "0x141f67d00"
+            },
+            {
+                "fn": "sub_141F689A0",
+                "addr": "0x141f689a0"
+            },
+            {
+                "fn": "sub_141F65D90",
+                "addr": "0x141f65d90"
+            },
+            {
+                "fn": "sub_141F66190",
+                "addr": "0x141f66190"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EF4BD0",
+                "addr": "0x141ef4bd0"
+            },
+            {
+                "fn": "sub_141EF5210",
+                "addr": "0x141ef5210"
+            },
+            {
+                "fn": "sub_141F67040",
+                "addr": "0x141f67040"
+            }
+        ]
+    },
+    {
+        "payload": "AnvilDamagePacket",
+        "payloadRaw": "AnvilDamagePacketPayload",
+        "payloadAddr": "0x150905d8c",
+        "genFn": "sub_1445981d0",
+        "fnAddr": "sub_1445981D0",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "AnvilDamagePacketPayload",
+                "addr": "0x150905d8c"
+            },
+            {
+                "s": "Block Position",
+                "addr": "0x150872230"
+            },
+            {
+                "s": "AnvilDamagePacket",
+                "addr": "0x150818453"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "\n\tOnly used when Item Stack Net Manager is disabled on the server.\n\tSends the position of the anvil that is requesting to be damaged from the client.\n\t",
+                "addr": "0x150bbb75e"
+            },
+            {
+                "s": "\n\tOnly used when Item Stack Net Manag"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_1446F7570",
+                "addr": "0x1446f7570"
+            },
+            {
+                "fn": "sub_1446FA470",
+                "addr": "0x1446fa470"
+            },
+            {
+                "fn": "sub_1446FB140",
+                "addr": "0x1446fb140"
+            },
+            {
+                "fn": "sub_1446F8530",
+                "addr": "0x1446f8530"
+            },
+            {
+                "fn": "sub_1446F8920",
+                "addr": "0x1446f8920"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_144599A50",
+                "addr": "0x144599a50"
+            },
+            {
+                "fn": "sub_14459A090",
+                "addr": "0x14459a090"
+            },
+            {
+                "fn": "sub_1446F97B0",
+                "addr": "0x1446f97b0"
+            }
+        ]
+    },
+    {
+        "payload": "EduUriResourcePacket",
+        "payloadRaw": "EduUriResourcePacketPayload",
+        "payloadAddr": "0x150905de9",
+        "genFn": "sub_144357020",
+        "fnAddr": "sub_144357020",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "EduUriResourcePacketPayload",
+                "addr": "0x150905de9"
+            },
+            {
+                "s": "Edu Shared URI Resource",
+                "addr": "0x1508e5d4e"
+            },
+            {
+                "s": "EduUriResourcePacket",
+                "addr": "0x15081848d"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149ED61A0",
+                "addr": "0x149ed61a0"
+            },
+            {
+                "fn": "sub_1444198C0",
+                "addr": "0x1444198c0"
+            },
+            {
+                "fn": "sub_14441C8D0",
+                "addr": "0x14441c8d0"
+            },
+            {
+                "fn": "sub_14441D5F0",
+                "addr": "0x14441d5f0"
+            },
+            {
+                "fn": "sub_14441AA20",
+                "addr": "0x14441aa20"
+            },
+            {
+                "fn": "sub_14441AE10",
+                "addr": "0x14441ae10"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_144358920",
+                "addr": "0x144358920"
+            },
+            {
+                "fn": "sub_14441BC10",
+                "addr": "0x14441bc10"
+            }
+        ]
+    },
+    {
+        "payload": "SetLocalPlayerAsInitializedPacket",
+        "payloadRaw": "SetLocalPlayerAsInitializedPacketPayload",
+        "payloadAddr": "0x150905e6c",
+        "genFn": "sub_146ab2b60",
+        "fnAddr": "sub_146AB2B60",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetLocalPlayerAsInitializedPacketPayload",
+                "addr": "0x150905e6c"
+            },
+            {
+                "s": "SetLocalPlayerAsInitializedPacketPayloa"
+            },
+            {
+                "s": "Player ID"
+            },
+            {
+                "s": "SetLocalPlayerAsInitializedPacket",
+                "addr": "0x150818564"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Client tells the server that the client is ready to roll.",
+                "addr": "0x150b60450"
+            },
+            {
+                "s": "Client tells the server that the client"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_146B64E20",
+                "addr": "0x146b64e20"
+            },
+            {
+                "fn": "sub_146B67D40",
+                "addr": "0x146b67d40"
+            },
+            {
+                "fn": "sub_146B68A10",
+                "addr": "0x146b68a10"
+            },
+            {
+                "fn": "sub_146B65DF0",
+                "addr": "0x146b65df0"
+            },
+            {
+                "fn": "sub_146B661D0",
+                "addr": "0x146b661d0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146AB43B0",
+                "addr": "0x146ab43b0"
+            },
+            {
+                "fn": "sub_146AB49F0",
+                "addr": "0x146ab49f0"
+            },
+            {
+                "fn": "sub_146B67080",
+                "addr": "0x146b67080"
+            }
+        ]
+    },
+    {
+        "payload": "GameRulesChangedPacket",
+        "payloadRaw": "GameRulesChangedPacketPayload",
+        "payloadAddr": "0x150905f39",
+        "genFn": "sub_144366bf0",
+        "fnAddr": "sub_144366BF0",
+        "size": 449,
+        "pages": 1,
+        "insnLines": 95,
+        "done": true,
+        "strings": [
+            {
+                "s": "GameRulesChangedPacketPayload",
+                "addr": "0x150905f39"
+            },
+            {
+                "s": "Rule Data",
+                "addr": "0x15091f63f"
+            },
+            {
+                "s": "GameRulesChangedPacket",
+                "addr": "0x150818647"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Informs client about any changes to the game rules.",
+                "addr": "0x150b5450a"
+            },
+            {
+                "s": "Informs client about any changes to the"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149F9E350",
+                "addr": "0x149f9e350"
+            },
+            {
+                "fn": "sub_14443F1C0",
+                "addr": "0x14443f1c0"
+            },
+            {
+                "fn": "sub_144441AC0",
+                "addr": "0x144441ac0"
+            },
+            {
+                "fn": "sub_1444427E0",
+                "addr": "0x1444427e0"
+            },
+            {
+                "fn": "sub_14443FB30",
+                "addr": "0x14443fb30"
+            },
+            {
+                "fn": "sub_14443FF20",
+                "addr": "0x14443ff20"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EF4BD0",
+                "addr": "0x141ef4bd0"
+            },
+            {
+                "fn": "sub_1443684C0",
+                "addr": "0x1443684c0"
+            },
+            {
+                "fn": "sub_144440D30",
+                "addr": "0x144440d30"
+            }
+        ]
+    },
+    {
+        "payload": "UpdateSubChunkBlocksPacket",
+        "payloadRaw": "UpdateSubChunkBlocksPacketPayload",
+        "payloadAddr": "0x1509052d2",
+        "genFn": "sub_1460b8d70",
+        "fnAddr": "sub_1460B8D70",
+        "size": 470,
+        "pages": 1,
+        "insnLines": 99,
+        "done": true,
+        "strings": [
+            {
+                "s": "UpdateSubChunkBlocksChangedInfo",
+                "addr": "0x1508683cf"
+            },
+            {
+                "s": "Blocks Changed - Standards",
+                "addr": "0x15083b82f"
+            },
+            {
+                "s": "Blocks Changed - Extras",
+                "addr": "0x15083d892"
+            },
+            {
+                "s": "UpdateSubChunkBlocksPacketPayload",
+                "addr": "0x1509052d2"
+            },
+            {
+                "s": "Blocks Changed",
+                "addr": "0x150901f75"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_1460BA370",
+                "addr": "0x1460ba370"
+            },
+            {
+                "fn": "sub_1461C3470",
+                "addr": "0x1461c3470"
+            },
+            {
+                "fn": "sub_1461C3A90",
+                "addr": "0x1461c3a90"
+            },
+            {
+                "fn": "sub_1461C47B0",
+                "addr": "0x1461c47b0"
+            },
+            {
+                "fn": "sub_1461C9100",
+                "addr": "0x1461c9100"
+            },
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_1461BC450",
+                "addr": "0x1461bc450"
+            },
+            {
+                "fn": "sub_1461C9720",
+                "addr": "0x1461c9720"
+            },
+            {
+                "fn": "sub_1461CA440",
+                "addr": "0x1461ca440"
+            },
+            {
+                "fn": "sub_1461CAEF0",
+                "addr": "0x1461caef0"
+            }
+        ]
+    },
+    {
+        "payload": "SetHealthPacket",
+        "payloadRaw": "SetHealthPacketPayload",
+        "payloadAddr": "0x150905834",
+        "genFn": "sub_146aaa8e0",
+        "fnAddr": "sub_146AAA8E0",
+        "size": 473,
+        "pages": 1,
+        "insnLines": 100,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetHealthPacketPayload",
+                "addr": "0x150905834"
+            },
+            {
+                "s": "Health",
+                "addr": "0x15089efce"
+            },
+            {
+                "s": "SetHealthPacket",
+                "addr": "0x150817f22"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146B4B5C0",
+                "addr": "0x146b4b5c0"
+            },
+            {
+                "fn": "sub_146B4E440",
+                "addr": "0x146b4e440"
+            },
+            {
+                "fn": "sub_146B4F110",
+                "addr": "0x146b4f110"
+            },
+            {
+                "fn": "sub_146B4FBA0",
+                "addr": "0x146b4fba0"
+            },
+            {
+                "fn": "sub_146B4C590",
+                "addr": "0x146b4c590"
+            },
+            {
+                "fn": "sub_146B4C970",
+                "addr": "0x146b4c970"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146AAC130",
+                "addr": "0x146aac130"
+            },
+            {
+                "fn": "sub_146B4D780",
+                "addr": "0x146b4d780"
+            }
+        ]
+    },
+    {
+        "payload": "SetTimePacket",
+        "payloadRaw": "SetTimePacketPayload",
+        "payloadAddr": "0x150905c2c",
+        "genFn": "sub_146ad21f0",
+        "fnAddr": "sub_146AD21F0",
+        "size": 473,
+        "pages": 1,
+        "insnLines": 100,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetTimePacketPayload",
+                "addr": "0x150905c2c"
+            },
+            {
+                "s": "Time",
+                "addr": "0x1508cabb7"
+            },
+            {
+                "s": "SetTimePacket",
+                "addr": "0x150818347"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Every so often (and at login) the server sends the current time to the client, and additionally the client can set the server time through 2 commands: DayLockCommand and TimeCommand",
+                "addr": "0x1508ef780"
+            },
+            {
+                "s": "Every so often (and at login) the serve"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146BBE340",
+                "addr": "0x146bbe340"
+            },
+            {
+                "fn": "sub_146BC1260",
+                "addr": "0x146bc1260"
+            },
+            {
+                "fn": "sub_146BC1F30",
+                "addr": "0x146bc1f30"
+            },
+            {
+                "fn": "sub_146BC29C0",
+                "addr": "0x146bc29c0"
+            },
+            {
+                "fn": "sub_146BBF310",
+                "addr": "0x146bbf310"
+            },
+            {
+                "fn": "sub_146BBF6F0",
+                "addr": "0x146bbf6f0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146AD3A40",
+                "addr": "0x146ad3a40"
+            },
+            {
+                "fn": "sub_146AD4080",
+                "addr": "0x146ad4080"
+            },
+            {
+                "fn": "sub_146BC05A0",
+                "addr": "0x146bc05a0"
+            }
+        ]
+    },
+    {
+        "payload": "ChunkRadiusUpdatedPacket",
+        "payloadRaw": "ChunkRadiusUpdatedPacketPayload",
+        "payloadAddr": "0x150905eb0",
+        "genFn": "sub_146f00b50",
+        "fnAddr": "sub_146F00B50",
+        "size": 473,
+        "pages": 1,
+        "insnLines": 100,
+        "done": true,
+        "strings": [
+            {
+                "s": "ChunkRadiusUpdatedPacketPayload",
+                "addr": "0x150905eb0"
+            },
+            {
+                "s": "Chunk Radius",
+                "addr": "0x15081e122"
+            },
+            {
+                "s": "ChunkRadiusUpdatedPacket",
+                "addr": "0x1508185da"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146FA6F00",
+                "addr": "0x146fa6f00"
+            },
+            {
+                "fn": "sub_146FA9D80",
+                "addr": "0x146fa9d80"
+            },
+            {
+                "fn": "sub_146FAAA50",
+                "addr": "0x146faaa50"
+            },
+            {
+                "fn": "sub_146FAB4E0",
+                "addr": "0x146fab4e0"
+            },
+            {
+                "fn": "sub_146FA7ED0",
+                "addr": "0x146fa7ed0"
+            },
+            {
+                "fn": "sub_146FA82B0",
+                "addr": "0x146fa82b0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146F023A0",
+                "addr": "0x146f023a0"
+            },
+            {
+                "fn": "sub_146FA90C0",
+                "addr": "0x146fa90c0"
+            }
+        ]
+    },
+    {
+        "payload": "SetLastHurtByPacket",
+        "payloadRaw": "SetLastHurtByPacketPayload",
+        "payloadAddr": "0x150904bfc",
+        "genFn": "sub_146ab0680",
+        "fnAddr": "sub_146AB0680",
+        "size": 478,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetLastHurtByPacketPayload",
+                "addr": "0x150904bfc"
+            },
+            {
+                "s": "LastHurtBy",
+                "addr": "0x1507f0b19"
+            },
+            {
+                "s": "SetLastHurtByPacket",
+                "addr": "0x150817044"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C672E0",
+                "addr": "0x149c672e0"
+            },
+            {
+                "fn": "sub_146B60040",
+                "addr": "0x146b60040"
+            },
+            {
+                "fn": "sub_146B62EC0",
+                "addr": "0x146b62ec0"
+            },
+            {
+                "fn": "sub_146B63B90",
+                "addr": "0x146b63b90"
+            },
+            {
+                "fn": "sub_146B64620",
+                "addr": "0x146b64620"
+            },
+            {
+                "fn": "sub_146B61010",
+                "addr": "0x146b61010"
+            },
+            {
+                "fn": "sub_146B613F0",
+                "addr": "0x146b613f0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146AB2030",
+                "addr": "0x146ab2030"
+            },
+            {
+                "fn": "sub_146B62200",
+                "addr": "0x146b62200"
+            }
+        ]
+    },
+    {
+        "payload": "SimpleEventPacket",
+        "payloadRaw": "SimpleEventPacketPayload",
+        "payloadAddr": "0x150904eea",
+        "genFn": "sub_146ae7070",
+        "fnAddr": "sub_146AE7070",
+        "size": 478,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "SimpleEventPacketPayload",
+                "addr": "0x150904eea"
+            },
+            {
+                "s": "Type",
+                "addr": "0x1508c6608"
+            },
+            {
+                "s": "SimpleEventPacket"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "This is fired from the client to the server and a SetCommandsEnabledPacket is sent back when enabling commands.",
+                "addr": "0x150b560dc"
+            },
+            {
+                "s": "This is fired from the client to the se"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146AE93A0",
+                "addr": "0x146ae93a0"
+            },
+            {
+                "fn": "sub_146BE7150",
+                "addr": "0x146be7150"
+            },
+            {
+                "fn": "sub_146BEE530",
+                "addr": "0x146bee530"
+            },
+            {
+                "fn": "sub_146BEF200",
+                "addr": "0x146bef200"
+            },
+            {
+                "fn": "sub_146BEFFB0",
+                "addr": "0x146beffb0"
+            },
+            {
+                "fn": "sub_146BE8120",
+                "addr": "0x146be8120"
+            },
+            {
+                "fn": "sub_146BE8500",
+                "addr": "0x146be8500"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146AE8A20",
+                "addr": "0x146ae8a20"
+            },
+            {
+                "fn": "sub_146AE9060",
+                "addr": "0x146ae9060"
+            },
+            {
+                "fn": "sub_146BE93B0",
+                "addr": "0x146be93b0"
+            }
+        ]
+    },
+    {
+        "payload": "ClientboundControlSchemeSetPacket",
+        "payloadRaw": "ClientboundControlSchemeSetPacketPayload",
+        "payloadAddr": "0x150905043",
+        "genFn": "sub_146f1ffd0",
+        "fnAddr": "sub_146F1FFD0",
+        "size": 478,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientboundControlSchemeSetPacketPayload",
+                "addr": "0x150905043"
+            },
+            {
+                "s": "ClientboundControlSchemeSetPacketPayloa"
+            },
+            {
+                "s": "Control Scheme",
+                "addr": "0x1508cae35"
+            },
+            {
+                "s": "ClientboundControlSchemeSetPacket",
+                "addr": "0x150817539"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14276A1B0",
+                "addr": "0x14276a1b0"
+            },
+            {
+                "fn": "sub_146FFE990",
+                "addr": "0x146ffe990"
+            },
+            {
+                "fn": "sub_147000FA0",
+                "addr": "0x147000fa0"
+            },
+            {
+                "fn": "sub_147001C60",
+                "addr": "0x147001c60"
+            },
+            {
+                "fn": "sub_147002A10",
+                "addr": "0x147002a10"
+            },
+            {
+                "fn": "sub_146FFF100",
+                "addr": "0x146fff100"
+            },
+            {
+                "fn": "sub_146FFF4E0",
+                "addr": "0x146fff4e0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146F218B0",
+                "addr": "0x146f218b0"
+            },
+            {
+                "fn": "sub_1470002E0",
+                "addr": "0x1470002e0"
+            }
+        ]
+    },
+    {
+        "payload": "PlayStatusPacket",
+        "payloadRaw": "PlayStatusPacketPayload",
+        "payloadAddr": "0x1509050df",
+        "genFn": "sub_143ab85d0",
+        "fnAddr": "sub_143AB85D0",
+        "size": 478,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "PlayStatusPacketPayload",
+                "addr": "0x1509050df"
+            },
+            {
+                "s": "Status",
+                "addr": "0x15081d9a3"
+            },
+            {
+                "s": "PlayStatusPacket",
+                "addr": "0x1508175e5"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "\n\tUsed after the Server handles a Login or (Sub)Client Authentication Packet\n\tIf everything is good, then it sends this packet to the client to finish the handshake.\n\tIf everything is not good, it terminates the connection.\n\t",
+                "addr": "0x150bbbe5e"
+            },
+            {
+                "s": "\n\tUsed after the Server handles a Log"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_143ABA900",
+                "addr": "0x143aba900"
+            },
+            {
+                "fn": "sub_143B77210",
+                "addr": "0x143b77210"
+            },
+            {
+                "fn": "sub_143B7E9A0",
+                "addr": "0x143b7e9a0"
+            },
+            {
+                "fn": "sub_143B7F670",
+                "addr": "0x143b7f670"
+            },
+            {
+                "fn": "sub_143B80420",
+                "addr": "0x143b80420"
+            },
+            {
+                "fn": "sub_143B781E0",
+                "addr": "0x143b781e0"
+            },
+            {
+                "fn": "sub_143B785C0",
+                "addr": "0x143b785c0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_143AB9F80",
+                "addr": "0x143ab9f80"
+            },
+            {
+                "fn": "sub_143ABA5C0",
+                "addr": "0x143aba5c0"
+            },
+            {
+                "fn": "sub_143B79470",
+                "addr": "0x143b79470"
+            }
+        ]
+    },
+    {
+        "payload": "UpdateClientInputLocksPacket",
+        "payloadRaw": "UpdateClientInputLocksPacketPayload",
+        "payloadAddr": "0x1509052f4",
+        "genFn": "sub_1460a5930",
+        "fnAddr": "sub_1460A5930",
+        "size": 478,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "UpdateClientInputLocksPacketPayload",
+                "addr": "0x1509052f4"
+            },
+            {
+                "s": "Input Lock ComponentData",
+                "addr": "0x15091dd48"
+            },
+            {
+                "s": "UpdateClientInputLocksPacket",
+                "addr": "0x1508177f3"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Used to update the players input permissions. Sends the full permission set and the server position of the player at the time the permission was modified.",
+                "addr": "0x150b73cfe"
+            },
+            {
+                "s": "Used to update the players input permis"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_146198330",
+                "addr": "0x146198330"
+            },
+            {
+                "fn": "sub_14619B1B0",
+                "addr": "0x14619b1b0"
+            },
+            {
+                "fn": "sub_14619BE80",
+                "addr": "0x14619be80"
+            },
+            {
+                "fn": "sub_14619C910",
+                "addr": "0x14619c910"
+            },
+            {
+                "fn": "sub_146199300",
+                "addr": "0x146199300"
+            },
+            {
+                "fn": "sub_1461996E0",
+                "addr": "0x1461996e0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_1443622F0",
+                "addr": "0x1443622f0"
+            },
+            {
+                "fn": "sub_1460A7180",
+                "addr": "0x1460a7180"
+            },
+            {
+                "fn": "sub_14619A4F0",
+                "addr": "0x14619a4f0"
+            }
+        ]
+    },
+    {
+        "payload": "SimulationTypePacket",
+        "payloadRaw": "SimulationTypePacketPayload",
+        "payloadAddr": "0x150905b75",
+        "genFn": "sub_146aeaa50",
+        "fnAddr": "sub_146AEAA50",
+        "size": 478,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "SimulationTypePacketPayload",
+                "addr": "0x150905b75"
+            },
+            {
+                "s": "Sim Type",
+                "addr": "0x1508c648a"
+            },
+            {
+                "s": "SimulationTypePacket",
+                "addr": "0x150818287"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "- mSimType: an enum representing the simulation type to switch to.",
+                "addr": "0x150b5ae36"
+            },
+            {
+                "s": "- mSimType: an enum representing the si"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A20C950",
+                "addr": "0x14a20c950"
+            },
+            {
+                "fn": "sub_146BF07B0",
+                "addr": "0x146bf07b0"
+            },
+            {
+                "fn": "sub_146BF36C0",
+                "addr": "0x146bf36c0"
+            },
+            {
+                "fn": "sub_146BF4380",
+                "addr": "0x146bf4380"
+            },
+            {
+                "fn": "sub_146BF8420",
+                "addr": "0x146bf8420"
+            },
+            {
+                "fn": "sub_146BF1780",
+                "addr": "0x146bf1780"
+            },
+            {
+                "fn": "sub_146BF1B60",
+                "addr": "0x146bf1b60"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146AEC400",
+                "addr": "0x146aec400"
+            },
+            {
+                "fn": "sub_146AECA40",
+                "addr": "0x146aeca40"
+            },
+            {
+                "fn": "sub_146BF2A00",
+                "addr": "0x146bf2a00"
+            }
+        ]
+    },
+    {
+        "payload": "SetPlayerGameTypePacket",
+        "payloadRaw": "SetPlayerGameTypePacketPayload",
+        "payloadAddr": "0x150905b91",
+        "genFn": "sub_146abd780",
+        "fnAddr": "sub_146ABD780",
+        "size": 478,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetPlayerGameTypePacketPayload",
+                "addr": "0x150905b91"
+            },
+            {
+                "s": "Player Game Type",
+                "addr": "0x1508c6566"
+            },
+            {
+                "s": "SetPlayerGameTypePacket",
+                "addr": "0x1508182b5"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "The client handles the change of the UI element (the gametype dropdown, although this can be avoided by changing via command or on the server), then the client sends a packet to the server, then the server changes the player's gametype and sends a packet back (UpdatePlayerGameTypePacket) to make sure it matches on the client.",
+                "addr": "0x150b4cd0f"
+            },
+            {
+                "s": "The client handles the change of the UI"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E87D10",
+                "addr": "0x149e87d10"
+            },
+            {
+                "fn": "sub_146B78C00",
+                "addr": "0x146b78c00"
+            },
+            {
+                "fn": "sub_146B7BB20",
+                "addr": "0x146b7bb20"
+            },
+            {
+                "fn": "sub_146B7C7F0",
+                "addr": "0x146b7c7f0"
+            },
+            {
+                "fn": "sub_146B7D280",
+                "addr": "0x146b7d280"
+            },
+            {
+                "fn": "sub_146B79BD0",
+                "addr": "0x146b79bd0"
+            },
+            {
+                "fn": "sub_146B79FB0",
+                "addr": "0x146b79fb0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146ABF000",
+                "addr": "0x146abf000"
+            },
+            {
+                "fn": "sub_146ABF640",
+                "addr": "0x146abf640"
+            },
+            {
+                "fn": "sub_146B7AE60",
+                "addr": "0x146b7ae60"
+            }
+        ]
+    },
+    {
+        "payload": "ServerStatsPacket",
+        "payloadRaw": "ServerStatsPacketPayload",
+        "payloadAddr": "0x1509051f2",
+        "genFn": "sub_141eedcc0",
+        "fnAddr": "sub_141EEDCC0",
+        "size": 483,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerStatsPacketPayload",
+                "addr": "0x1509051f2"
+            },
+            {
+                "s": "ServerTime",
+                "addr": "0x1508ca5cb"
+            },
+            {
+                "s": "NetworkTime",
+                "addr": "0x1508ca759"
+            },
+            {
+                "s": "ServerStatsPacket",
+                "addr": "0x1508176ef"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Sent from server.",
+                "addr": "0x150b580f4"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_141F59320",
+                "addr": "0x141f59320"
+            },
+            {
+                "fn": "sub_141F5C240",
+                "addr": "0x141f5c240"
+            },
+            {
+                "fn": "sub_141F5CF10",
+                "addr": "0x141f5cf10"
+            },
+            {
+                "fn": "sub_141F5D9B0",
+                "addr": "0x141f5d9b0"
+            },
+            {
+                "fn": "sub_141F5A2F0",
+                "addr": "0x141f5a2f0"
+            },
+            {
+                "fn": "sub_141F5A6D0",
+                "addr": "0x141f5a6d0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EEF690",
+                "addr": "0x141eef690"
+            },
+            {
+                "fn": "sub_141EEFCD0",
+                "addr": "0x141eefcd0"
+            },
+            {
+                "fn": "sub_141F5B580",
+                "addr": "0x141f5b580"
+            }
+        ]
+    },
+    {
+        "payload": "CodeBuilderPacket",
+        "payloadRaw": "CodeBuilderPacketPayload",
+        "payloadAddr": "0x1509054c5",
+        "genFn": "sub_14897c620",
+        "fnAddr": "sub_14897C620",
+        "size": 483,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "CodeBuilderPacketPayload",
+                "addr": "0x1509054c5"
+            },
+            {
+                "s": "URL"
+            },
+            {
+                "s": "Should open code builder",
+                "addr": "0x150855234"
+            },
+            {
+                "s": "CodeBuilderPacket",
+                "addr": "0x150817a4e"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "This is EDU exclusively.It is sent once from _sendLevelData() in the start of a game from the server,\n\tand once per CodeBuilderCommand",
+                "addr": "0x1508ef5d4"
+            },
+            {
+                "s": "This is EDU exclusively.It is sent once"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_148A520F0",
+                "addr": "0x148a520f0"
+            },
+            {
+                "fn": "sub_148A55330",
+                "addr": "0x148a55330"
+            },
+            {
+                "fn": "sub_148A56060",
+                "addr": "0x148a56060"
+            },
+            {
+                "fn": "sub_148A56B50",
+                "addr": "0x148a56b50"
+            },
+            {
+                "fn": "sub_148A533C0",
+                "addr": "0x148a533c0"
+            },
+            {
+                "fn": "sub_148A537C0",
+                "addr": "0x148a537c0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_1452323D0",
+                "addr": "0x1452323d0"
+            },
+            {
+                "fn": "sub_14897E010",
+                "addr": "0x14897e010"
+            },
+            {
+                "fn": "sub_148A545E0",
+                "addr": "0x148a545e0"
+            }
+        ]
+    },
+    {
+        "payload": "CompletedUsingItemPacket",
+        "payloadRaw": "CompletedUsingItemPacketPayload",
+        "payloadAddr": "0x150905770",
+        "genFn": "sub_1489915b0",
+        "fnAddr": "sub_1489915B0",
+        "size": 483,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "CompletedUsingItemPacketPayload",
+                "addr": "0x150905770"
+            },
+            {
+                "s": "Item Id",
+                "addr": "0x15090bcb4"
+            },
+            {
+                "s": "CompletedUsingItemPacket",
+                "addr": "0x150817de8"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_148A8AD40",
+                "addr": "0x148a8ad40"
+            },
+            {
+                "fn": "sub_148A8DBC0",
+                "addr": "0x148a8dbc0"
+            },
+            {
+                "fn": "sub_148A8E890",
+                "addr": "0x148a8e890"
+            },
+            {
+                "fn": "sub_148A8F320",
+                "addr": "0x148a8f320"
+            },
+            {
+                "fn": "sub_148A8BD10",
+                "addr": "0x148a8bd10"
+            },
+            {
+                "fn": "sub_148A8C0F0",
+                "addr": "0x148a8c0f0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_148992F50",
+                "addr": "0x148992f50"
+            },
+            {
+                "fn": "sub_148A8CF00",
+                "addr": "0x148a8cf00"
+            }
+        ]
+    },
+    {
+        "payload": "ScriptMessagePacket",
+        "payloadRaw": "ScriptMessagePacketPayload",
+        "payloadAddr": "0x150905d52",
+        "genFn": "sub_146ca79d0",
+        "fnAddr": "sub_146CA79D0",
+        "size": 483,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "ScriptMessagePacketPayload",
+                "addr": "0x150905d52"
+            },
+            {
+                "s": "Message Id",
+                "addr": "0x15090bd7c"
+            },
+            {
+                "s": "Message Value",
+                "addr": "0x1508b4f81"
+            },
+            {
+                "s": "ScriptMessagePacket",
+                "addr": "0x150818427"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146DABBD0",
+                "addr": "0x146dabbd0"
+            },
+            {
+                "fn": "sub_146DAEBC0",
+                "addr": "0x146daebc0"
+            },
+            {
+                "fn": "sub_146DAF900",
+                "addr": "0x146daf900"
+            },
+            {
+                "fn": "sub_146DB03F0",
+                "addr": "0x146db03f0"
+            },
+            {
+                "fn": "sub_146DACD20",
+                "addr": "0x146dacd20"
+            },
+            {
+                "fn": "sub_146DAD100",
+                "addr": "0x146dad100"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146CA93F0",
+                "addr": "0x146ca93f0"
+            },
+            {
+                "fn": "sub_146DADF00",
+                "addr": "0x146dadf00"
+            }
+        ]
+    },
+    {
+        "payload": "SettingsCommandPacket",
+        "payloadRaw": "SettingsCommandPacketPayload",
+        "payloadAddr": "0x150905e4f",
+        "genFn": "sub_146adc040",
+        "fnAddr": "sub_146ADC040",
+        "size": 483,
+        "pages": 1,
+        "insnLines": 101,
+        "done": true,
+        "strings": [
+            {
+                "s": "SettingsCommandPacketPayload",
+                "addr": "0x150905e4f"
+            },
+            {
+                "s": "Command"
+            },
+            {
+                "s": "Suppress Output?",
+                "addr": "0x150b22b9d"
+            },
+            {
+                "s": "SettingsCommandPacket",
+                "addr": "0x150818534"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Used when the player changes the world settings like doDayNightCycle or WeatherCycle via the world settings menu",
+                "addr": "0x1507f6972"
+            },
+            {
+                "s": "Used when the player changes the world "
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146BCF940",
+                "addr": "0x146bcf940"
+            },
+            {
+                "fn": "sub_146BD2B80",
+                "addr": "0x146bd2b80"
+            },
+            {
+                "fn": "sub_146BD38B0",
+                "addr": "0x146bd38b0"
+            },
+            {
+                "fn": "sub_146BD43A0",
+                "addr": "0x146bd43a0"
+            },
+            {
+                "fn": "sub_146BD0C10",
+                "addr": "0x146bd0c10"
+            },
+            {
+                "fn": "sub_146BD1010",
+                "addr": "0x146bd1010"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_1460AA0C0",
+                "addr": "0x1460aa0c0"
+            },
+            {
+                "fn": "sub_146ADDA30",
+                "addr": "0x146adda30"
+            },
+            {
+                "fn": "sub_146BD1E30",
+                "addr": "0x146bd1e30"
+            }
+        ]
+    },
+    {
+        "payload": "MapCreateLockedCopyPacket",
+        "payloadRaw": "MapCreateLockedCopyPacketPayload",
+        "payloadAddr": "0x150904bdb",
+        "genFn": "sub_145227e70",
+        "fnAddr": "sub_145227E70",
+        "size": 488,
+        "pages": 1,
+        "insnLines": 102,
+        "done": true,
+        "strings": [
+            {
+                "s": "MapCreateLockedCopyPacketPayload",
+                "addr": "0x150904bdb"
+            },
+            {
+                "s": "Original Map Id",
+                "addr": "0x15090bbf8"
+            },
+            {
+                "s": "New Map Id",
+                "addr": "0x15090bbed"
+            },
+            {
+                "s": "MapCreateLockedCopyPacket",
+                "addr": "0x150817010"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "\n\tIt sends the original map id and the new map id. \n\tOn the server it follows a similar process to creating a new map, sends the data and the map info to the client.\n\t",
+                "addr": "0x150bbb6b6"
+            },
+            {
+                "s": "\n\tIt sends the original map id and th"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_14531ECC0",
+                "addr": "0x14531ecc0"
+            },
+            {
+                "fn": "sub_145321C10",
+                "addr": "0x145321c10"
+            },
+            {
+                "fn": "sub_1453228E0",
+                "addr": "0x1453228e0"
+            },
+            {
+                "fn": "sub_145323370",
+                "addr": "0x145323370"
+            },
+            {
+                "fn": "sub_14531FCB0",
+                "addr": "0x14531fcb0"
+            },
+            {
+                "fn": "sub_1453200A0",
+                "addr": "0x1453200a0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_145229880",
+                "addr": "0x145229880"
+            },
+            {
+                "fn": "sub_145229EC0",
+                "addr": "0x145229ec0"
+            },
+            {
+                "fn": "sub_145320F50",
+                "addr": "0x145320f50"
+            }
+        ]
+    },
+    {
+        "payload": "ToastRequestPacket",
+        "payloadRaw": "ToastRequestPacketPayload",
+        "payloadAddr": "0x150904d21",
+        "genFn": "sub_146084510",
+        "fnAddr": "sub_146084510",
+        "size": 488,
+        "pages": 1,
+        "insnLines": 104,
+        "done": true,
+        "strings": [
+            {
+                "s": "ToastRequestPacketPayload",
+                "addr": "0x150904d21"
+            },
+            {
+                "s": "Title",
+                "addr": "0x1508d3a66"
+            },
+            {
+                "s": "Content",
+                "addr": "0x15080afea"
+            },
+            {
+                "s": "ToastRequestPacket",
+                "addr": "0x150817129"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146145B50",
+                "addr": "0x146145b50"
+            },
+            {
+                "fn": "sub_146148B40",
+                "addr": "0x146148b40"
+            },
+            {
+                "fn": "sub_146149880",
+                "addr": "0x146149880"
+            },
+            {
+                "fn": "sub_14614A370",
+                "addr": "0x14614a370"
+            },
+            {
+                "fn": "sub_146146CA0",
+                "addr": "0x146146ca0"
+            },
+            {
+                "fn": "sub_146147080",
+                "addr": "0x146147080"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146085F30",
+                "addr": "0x146085f30"
+            },
+            {
+                "fn": "sub_146147E80",
+                "addr": "0x146147e80"
+            }
+        ]
+    },
+    {
+        "payload": "TakeItemActorPacket",
+        "payloadRaw": "TakeItemActorPacketPayload",
+        "payloadAddr": "0x150905415",
+        "genFn": "sub_14606ff40",
+        "fnAddr": "sub_14606FF40",
+        "size": 488,
+        "pages": 1,
+        "insnLines": 102,
+        "done": true,
+        "strings": [
+            {
+                "s": "TakeItemActorPacketPayload",
+                "addr": "0x150905415"
+            },
+            {
+                "s": "Item Runtime ID",
+                "addr": "0x150b1ff4e"
+            },
+            {
+                "s": "Actor Runtime ID",
+                "addr": "0x150b1ff2b"
+            },
+            {
+                "s": "TakeItemActorPacket",
+                "addr": "0x15081793f"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "From this the item and count is turned into an item and the transaction is handled afterwards.",
+                "addr": "0x150b5579d"
+            },
+            {
+                "s": "From this the item and count is turned "
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_146126C80",
+                "addr": "0x146126c80"
+            },
+            {
+                "fn": "sub_146129B90",
+                "addr": "0x146129b90"
+            },
+            {
+                "fn": "sub_14612A860",
+                "addr": "0x14612a860"
+            },
+            {
+                "fn": "sub_14612B2F0",
+                "addr": "0x14612b2f0"
+            },
+            {
+                "fn": "sub_146127C50",
+                "addr": "0x146127c50"
+            },
+            {
+                "fn": "sub_146128030",
+                "addr": "0x146128030"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_146071900",
+                "addr": "0x146071900"
+            },
+            {
+                "fn": "sub_146071F40",
+                "addr": "0x146071f40"
+            },
+            {
+                "fn": "sub_146128ED0",
+                "addr": "0x146128ed0"
+            }
+        ]
+    },
+    {
+        "payload": "DebugInfoPacket",
+        "payloadRaw": "DebugInfoPacketPayload",
+        "payloadAddr": "0x150905534",
+        "genFn": "sub_144348a60",
+        "fnAddr": "sub_144348A60",
+        "size": 488,
+        "pages": 1,
+        "insnLines": 102,
+        "done": true,
+        "strings": [
+            {
+                "s": "DebugInfoPacketPayload",
+                "addr": "0x150905534"
+            },
+            {
+                "s": "Actor Id",
+                "addr": "0x15090bba7"
+            },
+            {
+                "s": "Data",
+                "addr": "0x15091f666"
+            },
+            {
+                "s": "DebugInfoPacket",
+                "addr": "0x150817aef"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_1443F8500",
+                "addr": "0x1443f8500"
+            },
+            {
+                "fn": "sub_1443FB760",
+                "addr": "0x1443fb760"
+            },
+            {
+                "fn": "sub_1443FC490",
+                "addr": "0x1443fc490"
+            },
+            {
+                "fn": "sub_1443FCF40",
+                "addr": "0x1443fcf40"
+            },
+            {
+                "fn": "sub_1443F97F0",
+                "addr": "0x1443f97f0"
+            },
+            {
+                "fn": "sub_1443F9BF0",
+                "addr": "0x1443f9bf0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_14434A410",
+                "addr": "0x14434a410"
+            },
+            {
+                "fn": "sub_1443FAA10",
+                "addr": "0x1443faa10"
+            }
+        ]
+    },
+    {
+        "payload": "OpenSignPacket",
+        "payloadRaw": "OpenSignPacketPayload",
+        "payloadAddr": "0x1509056b7",
+        "genFn": "sub_143aa02d0",
+        "fnAddr": "sub_143AA02D0",
+        "size": 488,
+        "pages": 1,
+        "insnLines": 102,
+        "done": true,
+        "strings": [
+            {
+                "s": "OpenSignPacketPayload",
+                "addr": "0x1509056b7"
+            },
+            {
+                "s": "Is Front Side",
+                "addr": "0x1508e5931"
+            },
+            {
+                "s": "OpenSignPacket",
+                "addr": "0x150817ce9"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_143B3F230",
+                "addr": "0x143b3f230"
+            },
+            {
+                "fn": "sub_143B42110",
+                "addr": "0x143b42110"
+            },
+            {
+                "fn": "sub_143B42DE0",
+                "addr": "0x143b42de0"
+            },
+            {
+                "fn": "sub_143B43880",
+                "addr": "0x143b43880"
+            },
+            {
+                "fn": "sub_143B40230",
+                "addr": "0x143b40230"
+            },
+            {
+                "fn": "sub_143B40630",
+                "addr": "0x143b40630"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_143AA1CD0",
+                "addr": "0x143aa1cd0"
+            },
+            {
+                "fn": "sub_143B41450",
+                "addr": "0x143b41450"
+            }
+        ]
+    },
+    {
+        "payload": "CameraPacket",
+        "payloadRaw": "CameraPacketPayload",
+        "payloadAddr": "0x1509060bd",
+        "genFn": "sub_146ee6fd0",
+        "fnAddr": "sub_146EE6FD0",
+        "size": 488,
+        "pages": 1,
+        "insnLines": 102,
+        "done": true,
+        "strings": [
+            {
+                "s": "CameraPacketPayload",
+                "addr": "0x1509060bd"
+            },
+            {
+                "s": "Camera ID",
+                "addr": "0x150b2003f"
+            },
+            {
+                "s": "Target Player ID",
+                "addr": "0x150b1fd04"
+            },
+            {
+                "s": "CameraPacket",
+                "addr": "0x15081882b"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_146F6EE80",
+                "addr": "0x146f6ee80"
+            },
+            {
+                "fn": "sub_146F714D0",
+                "addr": "0x146f714d0"
+            },
+            {
+                "fn": "sub_146F721A0",
+                "addr": "0x146f721a0"
+            },
+            {
+                "fn": "sub_146F72C30",
+                "addr": "0x146f72c30"
+            },
+            {
+                "fn": "sub_146F6F610",
+                "addr": "0x146f6f610"
+            },
+            {
+                "fn": "sub_146F6FA00",
+                "addr": "0x146f6fa00"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146EE88C0",
+                "addr": "0x146ee88c0"
+            },
+            {
+                "fn": "sub_146F70810",
+                "addr": "0x146f70810"
+            }
+        ]
+    },
+    {
+        "payload": "CommandOutputPacket",
+        "payloadRaw": "CommandOutputPacketPayload",
+        "payloadAddr": "0x150904c29",
+        "genFn": "sub_14898b230",
+        "fnAddr": "sub_14898B230",
+        "size": 496,
+        "pages": 1,
+        "insnLines": 104,
+        "done": true,
+        "strings": [
+            {
+                "s": "CommandOutputPacketPayload",
+                "addr": "0x150904c29"
+            },
+            {
+                "s": "Origin Data",
+                "addr": "0x15091f5b2"
+            },
+            {
+                "s": "Output"
+            },
+            {
+                "s": "CommandOutputPacket",
+                "addr": "0x150817069"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EC3110",
+                "addr": "0x149ec3110"
+            },
+            {
+                "fn": "sub_149EC4640",
+                "addr": "0x149ec4640"
+            },
+            {
+                "fn": "sub_148A7B2B0",
+                "addr": "0x148a7b2b0"
+            },
+            {
+                "fn": "sub_148A7DCD0",
+                "addr": "0x148a7dcd0"
+            },
+            {
+                "fn": "sub_148A7EA00",
+                "addr": "0x148a7ea00"
+            },
+            {
+                "fn": "sub_148A803D0",
+                "addr": "0x148a803d0"
+            },
+            {
+                "fn": "sub_148A7BCF0",
+                "addr": "0x148a7bcf0"
+            },
+            {
+                "fn": "sub_148A7C140",
+                "addr": "0x148a7c140"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_14898CB20",
+                "addr": "0x14898cb20"
+            },
+            {
+                "fn": "sub_148A7CF90",
+                "addr": "0x148a7cf90"
+            }
+        ]
+    },
+    {
+        "payload": "CreativeContentPacket",
+        "payloadRaw": "CreativeContentPacketPayload",
+        "payloadAddr": "0x150904f94",
+        "genFn": "sub_1489b80c0",
+        "fnAddr": "sub_1489B80C0",
+        "size": 496,
+        "pages": 1,
+        "insnLines": 104,
+        "done": true,
+        "strings": [
+            {
+                "s": "CreativeContentPacketPayload",
+                "addr": "0x150904f94"
+            },
+            {
+                "s": "Groups",
+                "addr": "0x15082935c"
+            },
+            {
+                "s": "Entries",
+                "addr": "0x150839be6"
+            },
+            {
+                "s": "CreativeContentPacket",
+                "addr": "0x1508174b4"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Sent once by the server on startup to tell clients all of the items that can show up in the creative menu and recipe book.",
+                "addr": "0x150b60e7b"
+            },
+            {
+                "s": "Sent once by the server on startup to t"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_1489B9C60",
+                "addr": "0x1489b9c60"
+            },
+            {
+                "fn": "sub_1489BA810",
+                "addr": "0x1489ba810"
+            },
+            {
+                "fn": "sub_148B112D0",
+                "addr": "0x148b112d0"
+            },
+            {
+                "fn": "sub_148B1B490",
+                "addr": "0x148b1b490"
+            },
+            {
+                "fn": "sub_148B1C1B0",
+                "addr": "0x148b1c1b0"
+            },
+            {
+                "fn": "sub_148B21100",
+                "addr": "0x148b21100"
+            },
+            {
+                "fn": "sub_148B11CF0",
+                "addr": "0x148b11cf0"
+            },
+            {
+                "fn": "sub_148B120B0",
+                "addr": "0x148b120b0"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_143AE4F30",
+                "addr": "0x143ae4f30"
+            },
+            {
+                "fn": "sub_1489B9A20",
+                "addr": "0x1489b9a20"
+            },
+            {
+                "fn": "sub_148B12E80",
+                "addr": "0x148b12e80"
+            }
+        ]
+    },
+    {
+        "payload": "TrimDataPacket",
+        "payloadRaw": "TrimDataPacketPayload",
+        "payloadAddr": "0x150906020",
+        "genFn": "sub_14608c020",
+        "fnAddr": "sub_14608C020",
+        "size": 496,
+        "pages": 1,
+        "insnLines": 104,
+        "done": true,
+        "strings": [
+            {
+                "s": "TrimDataPacketPayload",
+                "addr": "0x150906020"
+            },
+            {
+                "s": "TrimPattern List",
+                "addr": "0x150800e1b"
+            },
+            {
+                "s": "TrimMaterial List",
+                "addr": "0x150800e2c"
+            },
+            {
+                "s": "TrimDataPacket",
+                "addr": "0x150818795"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C54030",
+                "addr": "0x149c54030"
+            },
+            {
+                "fn": "sub_149C53F10",
+                "addr": "0x149c53f10"
+            },
+            {
+                "fn": "sub_146157C80",
+                "addr": "0x146157c80"
+            },
+            {
+                "fn": "sub_14615D2C0",
+                "addr": "0x14615d2c0"
+            },
+            {
+                "fn": "sub_14615DFE0",
+                "addr": "0x14615dfe0"
+            },
+            {
+                "fn": "sub_146163E70",
+                "addr": "0x146163e70"
+            },
+            {
+                "fn": "sub_146158F20",
+                "addr": "0x146158f20"
+            },
+            {
+                "fn": "sub_146159340",
+                "addr": "0x146159340"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_144582230",
+                "addr": "0x144582230"
+            },
+            {
+                "fn": "sub_14608FA10",
+                "addr": "0x14608fa10"
+            },
+            {
+                "fn": "sub_14615A160",
+                "addr": "0x14615a160"
+            }
+        ]
+    },
+    {
+        "payload": "ServerboundDataDrivenScreenClosedPacket",
+        "payloadRaw": "ServerboundDataDrivenScreenClosedPacketPayload",
+        "payloadAddr": "0x150905ed0",
+        "genFn": "sub_141ef9e30",
+        "fnAddr": "sub_141EF9E30",
+        "size": 499,
+        "pages": 1,
+        "insnLines": 107,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerboundDataDrivenScreenClosedPacketPayload",
+                "addr": "0x150905ed0"
+            },
+            {
+                "s": "ServerboundDataDrivenScreenClosedPacket"
+            },
+            {
+                "s": "FormId",
+                "addr": "0x15090a722"
+            },
+            {
+                "s": "CloseReason",
+                "addr": "0x15086de7a"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E7C240",
+                "addr": "0x149e7c240"
+            },
+            {
+                "fn": "sub_141F71410",
+                "addr": "0x141f71410"
+            },
+            {
+                "fn": "sub_141F73A30",
+                "addr": "0x141f73a30"
+            },
+            {
+                "fn": "sub_141F748C0",
+                "addr": "0x141f748c0"
+            },
+            {
+                "fn": "sub_141F74700",
+                "addr": "0x141f74700"
+            },
+            {
+                "fn": "sub_141F75290",
+                "addr": "0x141f75290"
+            },
+            {
+                "fn": "sub_141F71B80",
+                "addr": "0x141f71b80"
+            },
+            {
+                "fn": "sub_141F71F60",
+                "addr": "0x141f71f60"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_141EFB700",
+                "addr": "0x141efb700"
+            },
+            {
+                "fn": "sub_141F72D70",
+                "addr": "0x141f72d70"
+            }
+        ]
+    },
+    {
+        "payload": "RecordStartedPacket",
+        "payloadRaw": "RecordStartedPacketPayload",
+        "payloadAddr": "0x150905e95",
+        "genFn": "sub_146c6c570",
+        "fnAddr": "sub_146C6C570",
+        "size": 501,
+        "pages": 1,
+        "insnLines": 107,
+        "done": true,
+        "strings": [
+            {
+                "s": "RecordStartedPacketPayload",
+                "addr": "0x150905e95"
+            },
+            {
+                "s": "Block Position",
+                "addr": "0x150872230"
+            },
+            {
+                "s": "Server Sound Handle",
+                "addr": "0x1508d6441"
+            },
+            {
+                "s": "RecordStartedPacket",
+                "addr": "0x1508185a1"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14A1362A0",
+                "addr": "0x14a1362a0"
+            },
+            {
+                "fn": "sub_146D336A0",
+                "addr": "0x146d336a0"
+            },
+            {
+                "fn": "sub_146D35D30",
+                "addr": "0x146d35d30"
+            },
+            {
+                "fn": "sub_146D36A40",
+                "addr": "0x146d36a40"
+            },
+            {
+                "fn": "sub_146D374E0",
+                "addr": "0x146d374e0"
+            },
+            {
+                "fn": "sub_146D33E70",
+                "addr": "0x146d33e70"
+            },
+            {
+                "fn": "sub_146D34270",
+                "addr": "0x146d34270"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_146C6DE70",
+                "addr": "0x146c6de70"
+            },
+            {
+                "fn": "sub_146D35070",
+                "addr": "0x146d35070"
+            }
+        ]
+    },
+    {
+        "payload": "ServerSettingsResponsePacket",
+        "payloadRaw": "ServerSettingsResponsePacketPayload",
+        "payloadAddr": "0x150905a4b",
+        "genFn": "sub_141eeb6a0",
+        "fnAddr": "sub_141EEB6A0",
+        "size": 517,
+        "pages": 1,
+        "insnLines": 110,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerSettingsResponsePacketPayload",
+                "addr": "0x150905a4b"
+            },
+            {
+                "s": "Form ID",
+                "addr": "0x150b1fde4"
+            },
+            {
+                "s": "Form UI JSON",
+                "addr": "0x150b1b129"
+            },
+            {
+                "s": "ServerSettingsResponsePacket",
+                "addr": "0x1508180f3"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_141F53AB0",
+                "addr": "0x141f53ab0"
+            },
+            {
+                "fn": "sub_141F56D10",
+                "addr": "0x141f56d10"
+            },
+            {
+                "fn": "sub_141F57A30",
+                "addr": "0x141f57a30"
+            },
+            {
+                "fn": "sub_141F584C0",
+                "addr": "0x141f584c0"
+            },
+            {
+                "fn": "sub_141F58620",
+                "addr": "0x141f58620"
+            },
+            {
+                "fn": "sub_141F54D90",
+                "addr": "0x141f54d90"
+            },
+            {
+                "fn": "sub_141F55190",
+                "addr": "0x141f55190"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_141EED070",
+                "addr": "0x141eed070"
+            },
+            {
+                "fn": "sub_141F55FB0",
+                "addr": "0x141f55fb0"
+            }
+        ]
+    },
+    {
+        "payload": "ActorPickRequestPacket",
+        "payloadRaw": "ActorPickRequestPacketPayload",
+        "payloadAddr": "0x150904da7",
+        "genFn": "sub_14456c2d0",
+        "fnAddr": "sub_14456C2D0",
+        "size": 522,
+        "pages": 1,
+        "insnLines": 108,
+        "done": true,
+        "strings": [
+            {
+                "s": "ActorPickRequestPacketPayload",
+                "addr": "0x150904da7"
+            },
+            {
+                "s": "Actor ID",
+                "addr": "0x150b1fcf0"
+            },
+            {
+                "s": "Max Slots",
+                "addr": "0x15081f10d"
+            },
+            {
+                "s": "With Data",
+                "addr": "0x15091f60b"
+            },
+            {
+                "s": "ActorPickRequestPacket",
+                "addr": "0x150817208"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_144690290",
+                "addr": "0x144690290"
+            },
+            {
+                "fn": "sub_144693130",
+                "addr": "0x144693130"
+            },
+            {
+                "fn": "sub_144693E00",
+                "addr": "0x144693e00"
+            },
+            {
+                "fn": "sub_144694890",
+                "addr": "0x144694890"
+            },
+            {
+                "fn": "sub_144694E90",
+                "addr": "0x144694e90"
+            },
+            {
+                "fn": "sub_144691270",
+                "addr": "0x144691270"
+            },
+            {
+                "fn": "sub_144691660",
+                "addr": "0x144691660"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_14456DE00",
+                "addr": "0x14456de00"
+            },
+            {
+                "fn": "sub_144692470",
+                "addr": "0x144692470"
+            }
+        ]
+    },
+    {
+        "payload": "GameTestResultsPacket",
+        "payloadRaw": "GameTestResultsPacketPayload",
+        "payloadAddr": "0x1509051a1",
+        "genFn": "sub_14436e0e0",
+        "fnAddr": "sub_14436E0E0",
+        "size": 522,
+        "pages": 1,
+        "insnLines": 108,
+        "done": true,
+        "strings": [
+            {
+                "s": "GameTestResultsPacketPayload",
+                "addr": "0x1509051a1"
+            },
+            {
+                "s": "Succeeded",
+                "addr": "0x1509031a0"
+            },
+            {
+                "s": "Error",
+                "addr": "0x150845c94"
+            },
+            {
+                "s": "TestName",
+                "addr": "0x1508cf94a"
+            },
+            {
+                "s": "GameTestResultsPacket",
+                "addr": "0x150817696"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "Internal Text Packet",
+                "addr": "0x150818838"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14444B6D0",
+                "addr": "0x14444b6d0"
+            },
+            {
+                "fn": "sub_14444E8F0",
+                "addr": "0x14444e8f0"
+            },
+            {
+                "fn": "sub_14444F630",
+                "addr": "0x14444f630"
+            },
+            {
+                "fn": "sub_1444500D0",
+                "addr": "0x1444500d0"
+            },
+            {
+                "fn": "sub_144450730",
+                "addr": "0x144450730"
+            },
+            {
+                "fn": "sub_14444C9A0",
+                "addr": "0x14444c9a0"
+            },
+            {
+                "fn": "sub_14444CD90",
+                "addr": "0x14444cd90"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_14436FC10",
+                "addr": "0x14436fc10"
+            },
+            {
+                "fn": "sub_144370250",
+                "addr": "0x144370250"
+            },
+            {
+                "fn": "sub_14444DC30",
+                "addr": "0x14444dc30"
+            }
+        ]
+    },
+    {
+        "payload": "CreatePhotoPacket",
+        "payloadRaw": "CreatePhotoPacketPayload",
+        "payloadAddr": "0x150905504",
+        "genFn": "sub_1489b4060",
+        "fnAddr": "sub_1489B4060",
+        "size": 522,
+        "pages": 1,
+        "insnLines": 108,
+        "done": true,
+        "strings": [
+            {
+                "s": "CreatePhotoPacketPayload",
+                "addr": "0x150905504"
+            },
+            {
+                "s": "Raw ID"
+            },
+            {
+                "s": "Photo Name",
+                "addr": "0x1508d072d"
+            },
+            {
+                "s": "CreatePhotoPacket",
+                "addr": "0x150817ab5"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_148B0A0B0",
+                "addr": "0x148b0a0b0"
+            },
+            {
+                "fn": "sub_148B0D230",
+                "addr": "0x148b0d230"
+            },
+            {
+                "fn": "sub_148B0DF70",
+                "addr": "0x148b0df70"
+            },
+            {
+                "fn": "sub_148B0EA60",
+                "addr": "0x148b0ea60"
+            },
+            {
+                "fn": "sub_148B0F0C0",
+                "addr": "0x148b0f0c0"
+            },
+            {
+                "fn": "sub_148B0B380",
+                "addr": "0x148b0b380"
+            },
+            {
+                "fn": "sub_148B0B770",
+                "addr": "0x148b0b770"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_141EE3290",
+                "addr": "0x141ee3290"
+            },
+            {
+                "fn": "sub_1489B5D90",
+                "addr": "0x1489b5d90"
+            },
+            {
+                "fn": "sub_148B0C570",
+                "addr": "0x148b0c570"
+            }
+        ]
+    },
+    {
+        "payload": "GuiDataPickItemPacket",
+        "payloadRaw": "GuiDataPickItemPacketPayload",
+        "payloadAddr": "0x150905753",
+        "genFn": "sub_144380350",
+        "fnAddr": "sub_144380350",
+        "size": 522,
+        "pages": 1,
+        "insnLines": 108,
+        "done": true,
+        "strings": [
+            {
+                "s": "GuiDataPickItemPacketPayload",
+                "addr": "0x150905753"
+            },
+            {
+                "s": "Item Name",
+                "addr": "0x1508d07c0"
+            },
+            {
+                "s": "Item Effect Name",
+                "addr": "0x1508d0696"
+            },
+            {
+                "s": "Slot",
+                "addr": "0x150805d2a"
+            },
+            {
+                "s": "GuiDataPickItemPacket",
+                "addr": "0x150817dd2"
+            },
+            {
+                "s": "[cereal:packet]",
+                "addr": "0x15095282a"
+            },
+            {
+                "s": "[cereal:packet_details]",
+                "addr": "0x15095f4b2"
+            },
+            {
+                "s": "This is only used when players use pick block, a command is used, tests, and some 3rd party content.",
+                "addr": "0x150b4aeff"
+            },
+            {
+                "s": "This is only used when players use pick"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_144465E40",
+                "addr": "0x144465e40"
+            },
+            {
+                "fn": "sub_144468EF0",
+                "addr": "0x144468ef0"
+            },
+            {
+                "fn": "sub_144469C30",
+                "addr": "0x144469c30"
+            },
+            {
+                "fn": "sub_14446A720",
+                "addr": "0x14446a720"
+            },
+            {
+                "fn": "sub_14446AD80",
+                "addr": "0x14446ad80"
+            },
+            {
+                "fn": "sub_144466FA0",
+                "addr": "0x144466fa0"
+            },
+            {
+                "fn": "sub_144467390",
+                "addr": "0x144467390"
+            },
+            {
+                "fn": "sub_141EE2C40",
+                "addr": "0x141ee2c40"
+            },
+            {
+                "fn": "sub_144381F00",
+                "addr": "0x144381f00"
+            },
+            {
+                "fn": "sub_144382540",
+                "addr": "0x144382540"
+            },
+            {
+                "fn": "sub_144468230",
+                "addr": "0x144468230"
+            }
+        ]
+    },
+    {
+        "payload": "ClientCacheBlobStatusPacket",
+        "payloadRaw": "ClientCacheBlobStatusPacketPayload",
+        "payloadAddr": "0x15090513a",
+        "genFn": "sub_146f04e50",
+        "fnAddr": "sub_146F04E50",
+        "size": 999,
+        "pages": 1,
+        "insnLines": 243,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientCacheBlobStatusPacketPayload",
+                "addr": "0x15090513a"
+            },
+            {
+                "s": "Missing Ids",
+                "addr": "0x15083d11f"
+            },
+            {
+                "s": "Found Ids",
+                "addr": "0x15083d12b"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146FABF40",
+                "addr": "0x146fabf40"
+            },
+            {
+                "fn": "sub_146FAF190",
+                "addr": "0x146faf190"
+            },
+            {
+                "fn": "sub_146FAFD50",
+                "addr": "0x146fafd50"
+            },
+            {
+                "fn": "sub_14611C360",
+                "addr": "0x14611c360"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_14611B5B0",
+                "addr": "0x14611b5b0"
+            },
+            {
+                "fn": "sub_146FB01F0",
+                "addr": "0x146fb01f0"
+            },
+            {
+                "fn": "sub_146FB0460",
+                "addr": "0x146fb0460"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_141F0AC30",
+                "addr": "0x141f0ac30"
+            },
+            {
+                "fn": "sub_146FB0690",
+                "addr": "0x146fb0690"
+            },
+            {
+                "fn": "sub_146FB0900",
+                "addr": "0x146fb0900"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    }
+]

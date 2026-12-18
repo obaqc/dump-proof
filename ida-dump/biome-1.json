@@ -1,0 +1,486 @@
+{
+    "fn": "sub_1445ab6a0",
+    "lines": 15091,
+    "pages": 32,
+    "done": true,
+    "next": null,
+    "lastAddr": "1445d4411",
+    "strings": [
+        {
+            "s": "weight",
+            "addr": "0x150813bdd",
+            "at": "1445c3c75"
+        },
+        {
+            "s": "BiomeCoordinateData",
+            "addr": "0x15091ea4f",
+            "at": "1445c3dd3"
+        },
+        {
+            "s": "min value type",
+            "addr": "0x1508c4202",
+            "at": "1445c3eba"
+        },
+        {
+            "s": "min value",
+            "addr": "0x1508b45f7",
+            "at": "1445c40a3"
+        },
+        {
+            "s": "max value type",
+            "addr": "0x1508c41f3",
+            "at": "1445c426c"
+        },
+        {
+            "s": "max value",
+            "addr": "0x1508b4297",
+            "at": "1445c4433"
+        },
+        {
+            "s": "grid offset",
+            "addr": "0x15081564e",
+            "at": "1445c454c"
+        },
+        {
+            "s": "grid step size",
+            "addr": "0x1508b04e7",
+            "at": "1445c467b"
+        },
+        {
+            "s": "distribution",
+            "addr": "0x15086e9f7",
+            "at": "1445c4795"
+        },
+        {
+            "s": "BiomeReplacementData",
+            "addr": "0x15091ddc8",
+            "at": "1445c490f"
+        },
+        {
+            "s": "replacement biome",
+            "addr": "0x1508c90ac",
+            "at": "1445c495b"
+        },
+        {
+            "s": "dimension",
+            "addr": "0x15087d274",
+            "at": "1445c4a94"
+        },
+        {
+            "s": "target biomes",
+            "addr": "0x150837d14",
+            "at": "1445c4bae"
+        },
+        {
+            "s": "amount",
+            "addr": "0x150806456",
+            "at": "1445c4cf1"
+        },
+        {
+            "s": "noise frequency scale",
+            "addr": "0x1508da250",
+            "at": "1445c4e20"
+        },
+        {
+            "s": "replacement index",
+            "addr": "0x1507f2bab",
+            "at": "1445c4f3a"
+        },
+        {
+            "s": "BiomeConditionalTransformationData",
+            "addr": "0x15091e535",
+            "at": "1445c5095"
+        },
+        {
+            "s": "transforms into",
+            "addr": "0x1508661ba",
+            "at": "1445c50e1"
+        },
+        {
+            "s": "condition json",
+            "addr": "0x15086d909",
+            "at": "1445c5232"
+        },
+        {
+            "s": "min passing neighbors",
+            "addr": "0x150825fb6",
+            "at": "1445c5364"
+        },
+        {
+            "s": "BiomeElementData",
+            "addr": "0x15091ddb7",
+            "at": "1445c54bf"
+        },
+        {
+            "s": "noise freq scale",
+            "addr": "0x1508da266",
+            "at": "1445c550b"
+        },
+        {
+            "s": "noise lower bound",
+            "addr": "0x1508ee30e",
+            "at": "1445c5644"
+        },
+        {
+            "s": "noise upper bound",
+            "addr": "0x1508ee320",
+            "at": "1445c575e"
+        },
+        {
+            "s": "height min type",
+            "addr": "0x1508c3fc3",
+            "at": "1445c5913"
+        },
+        {
+            "s": "height min",
+            "addr": "0x15087eab1",
+            "at": "1445c5af3"
+        },
+        {
+            "s": "height max type",
+            "addr": "0x1508c39c4",
+            "at": "1445c5cbc"
+        },
+        {
+            "s": "height max",
+            "addr": "0x1507f3935",
+            "at": "1445c5e83"
+        },
+        {
+            "s": "BiomeScatterParamData",
+            "addr": "0x15091e6d9",
+            "at": "1445c60f7"
+        },
+        {
+            "s": "eval order",
+            "addr": "0x1508549b5",
+            "at": "1445c6294"
+        },
+        {
+            "s": "chance percent type",
+            "addr": "0x1508c3b6c",
+            "at": "1445c6483"
+        },
+        {
+            "s": "chance percent",
+            "addr": "0x15080f49f",
+            "at": "1445c6653"
+        },
+        {
+            "s": "iterations type",
+            "addr": "0x1508c3caf",
+            "at": "1445c6a57"
+        },
+        {
+            "s": "iterations",
+            "addr": "0x15082bf2f",
+            "at": "1445c6c23"
+        },
+        {
+            "s": "BiomeCappedSurfaceData",
+            "addr": "0x15091f0c3",
+            "at": "1445c6d6f"
+        },
+        {
+            "s": "floor blocks",
+            "addr": "0x150830b67",
+            "at": "1445c6dbb"
+        },
+        {
+            "s": "ceiling blocks",
+            "addr": "0x150830b94",
+            "at": "1445c6f13"
+        },
+        {
+            "s": "sea block",
+            "addr": "0x150899a0d",
+            "at": "1445c7048"
+        },
+        {
+            "s": "foundation block",
+            "addr": "0x1508999be",
+            "at": "1445c7190"
+        },
+        {
+            "s": "beach block",
+            "addr": "0x1508999f7",
+            "at": "1445c72c3"
+        },
+        {
+            "s": "BiomeSurfaceMaterialAdjustmentData",
+            "addr": "0x15091dd61",
+            "at": "1445c7422"
+        },
+        {
+            "s": "BiomeReplacementsData",
+            "addr": "0x15091de4c",
+            "at": "1445c7a1f"
+        },
+        {
+            "s": "BiomeLegacyWorldGenRulesData",
+            "addr": "0x15091dfca",
+            "at": "1445c803f"
+        },
+        {
+            "s": "BiomeConsolidatedFeatureData",
+            "addr": "0x15091ef01",
+            "at": "1445c866f"
+        },
+        {
+            "s": "scatter",
+            "addr": "0x15084ac62",
+            "at": "1445c86bb"
+        },
+        {
+            "s": "feature",
+            "addr": "0x1508c11c4",
+            "at": "1445c87f4"
+        },
+        {
+            "s": "identifier",
+            "at": "1445c8923"
+        },
+        {
+            "s": "pass",
+            "addr": "0x150824fd7",
+            "at": "1445c8a3d"
+        },
+        {
+            "s": "can use internal feature",
+            "addr": "0x1508c1165",
+            "at": "1445c8b57"
+        },
+        {
+            "s": "BiomeConsolidatedFeaturesData",
+            "addr": "0x15091df75",
+            "at": "1445c8cb2"
+        },
+        {
+            "s": "BiomeOverworldGenRulesData",
+            "addr": "0x15091dfaf",
+            "at": "1445c929f"
+        },
+        {
+            "s": "hills transformations",
+            "addr": "0x15082c0f4",
+            "at": "1445c92eb"
+        },
+        {
+            "s": "mutate transformations",
+            "addr": "0x15082c120",
+            "at": "1445c943c"
+        },
+        {
+            "s": "river transformations",
+            "addr": "0x15082c10a",
+            "at": "1445c956a"
+        },
+        {
+            "s": "shore transformations",
+            "addr": "0x15082c137",
+            "at": "1445c9698"
+        },
+        {
+            "s": "post shore edge",
+            "addr": "0x1508dd777",
+            "at": "1445c9910"
+        },
+        {
+            "s": "climate",
+            "addr": "0x1508b92fd",
+            "at": "1445c9a3e"
+        },
+        {
+            "s": "SerializedNoiseBlockSpecifier",
+            "addr": "0x1508520b5",
+            "at": "1445c9bc0"
+        },
+        {
+            "s": "noise",
+            "at": "1445c9cee"
+        },
+        {
+            "s": "threshold",
+            "addr": "0x1508f0d08",
+            "at": "1445c9f0e"
+        },
+        {
+            "s": "range",
+            "addr": "0x1508dcd93",
+            "at": "1445ca11e"
+        },
+        {
+            "s": "BiomeNoiseGradientSurfaceData",
+            "addr": "0x15091f0a5",
+            "at": "1445ca498"
+        },
+        {
+            "s": "non-replaceable blocks",
+            "addr": "0x150830c02",
+            "at": "1445ca4e4"
+        },
+        {
+            "s": "gradient blocks",
+            "addr": "0x150830b57",
+            "at": "1445ca635"
+        },
+        {
+            "s": "BiomeSurfaceBuilderData",
+            "addr": "0x15091e31f",
+            "at": "1445ca8dd"
+        },
+        {
+            "s": "surface materials",
+            "addr": "0x15083005b",
+            "at": "1445ca929"
+        },
+        {
+            "s": "has default overworld surface",
+            "addr": "0x1508eac00",
+            "at": "1445caa7f"
+        },
+        {
+            "s": "has swamp surface",
+            "addr": "0x1508eab83",
+            "at": "1445cabb8"
+        },
+        {
+            "s": "has frozen ocean surface",
+            "addr": "0x1508eabd3",
+            "at": "1445cacd9"
+        },
+        {
+            "s": "has the end surface",
+            "addr": "0x1508eabec",
+            "at": "1445cadfa"
+        },
+        {
+            "s": "capped surface",
+            "addr": "0x1508eac1e",
+            "at": "1445cb06a"
+        },
+        {
+            "s": "noise gradient surface",
+            "addr": "0x1508eab6c",
+            "at": "1445cb1b9"
+        },
+        {
+            "s": "BiomeDefinitionChunkGenData",
+            "addr": "0x15091e5d2",
+            "at": "1445cb334"
+        },
+        {
+            "s": "consolidated features",
+            "addr": "0x150836f17",
+            "at": "1445cb4d1"
+        },
+        {
+            "s": "mountain params",
+            "addr": "0x15082eeb7",
+            "at": "1445cb61b"
+        },
+        {
+            "s": "surface material adjustments",
+            "addr": "0x150820091",
+            "at": "1445cb765"
+        },
+        {
+            "s": "overworld gen rules",
+            "addr": "0x1508384cd",
+            "at": "1445cb8af"
+        },
+        {
+            "s": "multinoise gen rules",
+            "addr": "0x1508384b8",
+            "at": "1445cb9f9"
+        },
+        {
+            "s": "legacy world gen rules",
+            "addr": "0x1508384e1",
+            "at": "1445cbb43"
+        },
+        {
+            "s": "replacement biomes",
+            "addr": "0x150837d01",
+            "at": "1445cbc8d"
+        },
+        {
+            "s": "Village Type",
+            "addr": "0x1508c6598",
+            "at": "1445cbdd7"
+        },
+        {
+            "s": "surface builder data",
+            "addr": "0x15091d259",
+            "at": "1445cc025"
+        },
+        {
+            "s": "BiomeDefinitionData",
+            "at": "1445cc2c9"
+        },
+        {
+            "s": "id",
+            "at": "1445cc3af"
+        },
+        {
+            "s": "temperature",
+            "addr": "0x1508bf3ab",
+            "at": "1445cc581"
+        },
+        {
+            "s": "downfall",
+            "addr": "0x150890e56",
+            "at": "1445cc6ba"
+        },
+        {
+            "s": "depth",
+            "addr": "0x15089ea20",
+            "at": "1445cc8fc"
+        },
+        {
+            "s": "scale",
+            "addr": "0x1508da2ab",
+            "at": "1445cca1d"
+        },
+        {
+            "s": "map water color ARGB",
+            "addr": "0x150b2161f",
+            "at": "1445ccb3e"
+        },
+        {
+            "s": "rain",
+            "addr": "0x15087f9d5",
+            "at": "1445ccc74"
+        },
+        {
+            "s": "tags",
+            "addr": "0x150834005",
+            "at": "1445ccdaa"
+        },
+        {
+            "s": "chunk gen data",
+            "addr": "0x15091d2dc",
+            "at": "1445ccef9"
+        },
+        {
+            "s": "BiomeStringList",
+            "addr": "0x150800adf",
+            "at": "1445cd074"
+        },
+        {
+            "s": "BiomeDefinitionListPacketPayload",
+            "addr": "0x150904c9c",
+            "at": "1445cd66f"
+        },
+        {
+            "s": "Map of Biome names to data",
+            "addr": "0x15091d26e",
+            "at": "1445cd6bb"
+        },
+        {
+            "s": "String list",
+            "addr": "0x1508004d9",
+            "at": "1445cd81f"
+        }
+    ]
+}

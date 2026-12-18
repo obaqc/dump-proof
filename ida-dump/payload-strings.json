@@ -1,0 +1,1993 @@
+[
+    {
+        "name": "ChangeMobPropertyPacketPayload",
+        "addr": "0x150904b2c",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_146EF6780",
+                "at": "0x146ef67dd"
+            }
+        ]
+    },
+    {
+        "name": "SetDifficultyPacketPayload",
+        "addr": "0x150904b4b",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_141F30330",
+                "at": "0x141f30388"
+            }
+        ]
+    },
+    {
+        "name": "SetScoreboardIdentityPacketPayload",
+        "addr": "0x150904b66",
+        "length": 34,
+        "xrefs": [
+            {
+                "fn": "sub_146ACC100",
+                "at": "0x146accc20"
+            }
+        ]
+    },
+    {
+        "name": "AnimateEntityPacketPayload",
+        "addr": "0x150904b89",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_144591250",
+                "at": "0x1445912b7"
+            }
+        ]
+    },
+    {
+        "name": "ItemRegistryPacketPayload",
+        "addr": "0x150904ba4",
+        "length": 25,
+        "xrefs": [
+            {
+                "fn": "sub_14439C320",
+                "at": "0x14439c377"
+            }
+        ]
+    },
+    {
+        "name": "FeatureRegistryPacketPayload",
+        "addr": "0x150904bbe",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_144363CC0",
+                "at": "0x144363d00"
+            }
+        ]
+    },
+    {
+        "name": "MapCreateLockedCopyPacketPayload",
+        "addr": "0x150904bdb",
+        "length": 32,
+        "xrefs": [
+            {
+                "fn": "sub_145227E70",
+                "at": "0x145227eb0"
+            }
+        ]
+    },
+    {
+        "name": "SetLastHurtByPacketPayload",
+        "addr": "0x150904bfc",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_146AB0680",
+                "at": "0x146ab06c0"
+            }
+        ]
+    },
+    {
+        "name": "TextPacketPayload",
+        "addr": "0x150904c17",
+        "length": 17,
+        "xrefs": [
+            {
+                "fn": "sub_146072570",
+                "at": "0x146077c9b"
+            }
+        ]
+    },
+    {
+        "name": "CommandOutputPacketPayload",
+        "addr": "0x150904c29",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_14898B230",
+                "at": "0x14898b278"
+            }
+        ]
+    },
+    {
+        "name": "PlayerAuthInputPacketPayload",
+        "addr": "0x150904c44",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_143AC7620",
+                "at": "0x143acccc5"
+            }
+        ]
+    },
+    {
+        "name": "CameraAimAssistPacketPayload",
+        "addr": "0x150904c67",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_146EDE200",
+                "at": "0x146edefe7"
+            }
+        ]
+    },
+    {
+        "name": "PlayerListPacketPayload",
+        "addr": "0x150904c84",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_143AEB030",
+                "at": "0x143aed2b4"
+            }
+        ]
+    },
+    {
+        "name": "BiomeDefinitionListPacketPayload",
+        "addr": "0x150904c9c",
+        "length": 32,
+        "xrefs": [
+            {
+                "fn": "sub_1445AB6A0",
+                "at": "0x1445cd66f"
+            }
+        ]
+    },
+    {
+        "name": "EmoteListPacketPayload",
+        "addr": "0x150904cbd",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_14435E030",
+                "at": "0x14435e090"
+            }
+        ]
+    },
+    {
+        "name": "PlayerToggleArmorVisibilityRequestPacketPayload",
+        "addr": "0x150904cd4",
+        "length": 47,
+        "xrefs": [
+            {
+                "fn": "sub_146C453B0",
+                "at": "0x146c453eb"
+            }
+        ]
+    },
+    {
+        "name": "GameTestRequestPacketPayload",
+        "addr": "0x150904d04",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_14436BA50",
+                "at": "0x14436bab5"
+            }
+        ]
+    },
+    {
+        "name": "ToastRequestPacketPayload",
+        "addr": "0x150904d21",
+        "length": 25,
+        "xrefs": [
+            {
+                "fn": "sub_146084510",
+                "at": "0x14608454c"
+            }
+        ]
+    },
+    {
+        "name": "PlayerToggleCrafterSlotRequestPacketPayload",
+        "addr": "0x150904d3b",
+        "length": 43,
+        "xrefs": [
+            {
+                "fn": "sub_146C495F0",
+                "at": "0x146c49648"
+            }
+        ]
+    },
+    {
+        "name": "ServerSettingsRequestPacketPayload",
+        "addr": "0x150904d67",
+        "length": 34,
+        "xrefs": [
+            {
+                "fn": "sub_141EE9820",
+                "at": "0x141ee985b"
+            }
+        ]
+    },
+    {
+        "name": "SubChunkRequestPacketPayload",
+        "addr": "0x150904d8a",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_146062AD0",
+                "at": "0x146062c25"
+            }
+        ]
+    },
+    {
+        "name": "ActorPickRequestPacketPayload",
+        "addr": "0x150904da7",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_14456C2D0",
+                "at": "0x14456c30b"
+            }
+        ]
+    },
+    {
+        "name": "BlockPickRequestPacketPayload",
+        "addr": "0x150904dc5",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_1445DC9E0",
+                "at": "0x1445dca1c"
+            }
+        ]
+    },
+    {
+        "name": "ItemStackRequestPacketPayload",
+        "addr": "0x150904de3",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_1443A1360",
+                "at": "0x1443a1ece"
+            }
+        ]
+    },
+    {
+        "name": "CommandRequestPacketPayload",
+        "addr": "0x150904e01",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_14898F2D0",
+                "at": "0x14898f339"
+            }
+        ]
+    },
+    {
+        "name": "NpcRequestPacketPayload",
+        "addr": "0x150904e1d",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_143A99AF0",
+                "at": "0x143a9b167"
+            }
+        ]
+    },
+    {
+        "name": "PurchaseReceiptPacketPayload",
+        "addr": "0x150904e35",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_146C6A2F0",
+                "at": "0x146c6a343"
+            }
+        ]
+    },
+    {
+        "name": "InventorySlotPacketPayload",
+        "addr": "0x150904e52",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_1443935D0",
+                "at": "0x144393639"
+            }
+        ]
+    },
+    {
+        "name": "BossEventPacketPayload",
+        "addr": "0x150904e6d",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_146ED7650",
+                "at": "0x146ed76c9"
+            }
+        ]
+    },
+    {
+        "name": "ActorEventPacketPayload",
+        "addr": "0x150904e84",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_14456AC80",
+                "at": "0x14456accc"
+            }
+        ]
+    },
+    {
+        "name": "AgentActionEventPacketPayload",
+        "addr": "0x150904e9c",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_144586410",
+                "at": "0x144586454"
+            }
+        ]
+    },
+    {
+        "name": "LevelEventPacketPayload",
+        "addr": "0x150904eba",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_145219B10",
+                "at": "0x145219b4c"
+            }
+        ]
+    },
+    {
+        "name": "BlockEventPacketPayload",
+        "addr": "0x150904ed2",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_1445DA040",
+                "at": "0x1445da07c"
+            }
+        ]
+    },
+    {
+        "name": "SimpleEventPacketPayload",
+        "addr": "0x150904eea",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_146AE7070",
+                "at": "0x146ae70b0"
+            }
+        ]
+    },
+    {
+        "name": "LevelSoundEventPacketPayload",
+        "addr": "0x150904f03",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_14521E0F0",
+                "at": "0x14521e157"
+            }
+        ]
+    },
+    {
+        "name": "InventoryContentPacketPayload",
+        "addr": "0x150904f20",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_14438DB20",
+                "at": "0x14438db89"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundPlayAudioContentPacketPayload",
+        "addr": "0x150904f3e",
+        "length": 40,
+        "xrefs": [
+            {
+                "fn": "sub_1489697A0",
+                "at": "0x14896a1d7"
+            }
+        ]
+    },
+    {
+        "name": "ServerboundRegisterAudioContentPacketPayload",
+        "addr": "0x150904f67",
+        "length": 44,
+        "xrefs": [
+            {
+                "fn": "sub_141F174C0",
+                "at": "0x141f18050"
+            }
+        ]
+    },
+    {
+        "name": "CreativeContentPacketPayload",
+        "addr": "0x150904f94",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_1489B80C0",
+                "at": "0x1489b8108"
+            }
+        ]
+    },
+    {
+        "name": "MobArmorEquipmentPacketPayload",
+        "addr": "0x150904fb1",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_145232230",
+                "at": "0x145232274"
+            }
+        ]
+    },
+    {
+        "name": "MobEquipmentPacketPayload",
+        "addr": "0x150904fd0",
+        "length": 25,
+        "xrefs": [
+            {
+                "fn": "sub_14523D5C0",
+                "at": "0x14523d62d"
+            }
+        ]
+    },
+    {
+        "name": "AwardAchievementPacketPayload",
+        "addr": "0x150904fea",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_1445A5F50",
+                "at": "0x1445a5f8b"
+            }
+        ]
+    },
+    {
+        "name": "BookEditPacketPayload",
+        "addr": "0x150905008",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_1445DF4F0",
+                "at": "0x1445e22d4"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundTextureShiftPacketPayload",
+        "addr": "0x15090501e",
+        "length": 36,
+        "xrefs": [
+            {
+                "fn": "sub_148970CA0",
+                "at": "0x148971ce7"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundControlSchemeSetPacketPayload",
+        "addr": "0x150905043",
+        "length": 40,
+        "xrefs": [
+            {
+                "fn": "sub_146F1FFD0",
+                "at": "0x146f20010"
+            }
+        ]
+    },
+    {
+        "name": "DisconnectPacketPayload",
+        "addr": "0x15090506c",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_144352D80",
+                "at": "0x1443530aa"
+            }
+        ]
+    },
+    {
+        "name": "MovementEffectPacketPayload",
+        "addr": "0x150905084",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_1452567A0",
+                "at": "0x1452567ec"
+            }
+        ]
+    },
+    {
+        "name": "MobEffectPacketPayload",
+        "addr": "0x1509050a0",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_145237C20",
+                "at": "0x14523896f"
+            }
+        ]
+    },
+    {
+        "name": "InteractPacketPayload",
+        "addr": "0x1509050b7",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_144388990",
+                "at": "0x1443889dc"
+            }
+        ]
+    },
+    {
+        "name": "ChatPacketPayload",
+        "addr": "0x1509050cd",
+        "length": 17,
+        "xrefs": [
+            {
+                "fn": "sub_146EF7B90",
+                "at": "0x146efada0"
+            }
+        ]
+    },
+    {
+        "name": "PlayStatusPacketPayload",
+        "addr": "0x1509050df",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_143AB85D0",
+                "at": "0x143ab8610"
+            }
+        ]
+    },
+    {
+        "name": "ClientCacheStatusPacketPayload",
+        "addr": "0x1509050f7",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_146F0ACD0",
+                "at": "0x146f0ad0b"
+            }
+        ]
+    },
+    {
+        "name": "TickingAreasLoadStatusPacketPayload",
+        "addr": "0x150905116",
+        "length": 35,
+        "xrefs": [
+            {
+                "fn": "sub_1460820F0",
+                "at": "0x14608212b"
+            }
+        ]
+    },
+    {
+        "name": "ClientCacheBlobStatusPacketPayload",
+        "addr": "0x15090513a",
+        "length": 34,
+        "xrefs": [
+            {
+                "fn": "sub_146F04E50",
+                "at": "0x146f04ea5"
+            }
+        ]
+    },
+    {
+        "name": "MotionPredictionHintsPacketPayload",
+        "addr": "0x15090515d",
+        "length": 34,
+        "xrefs": [
+            {
+                "fn": "sub_1452487B0",
+                "at": "0x1452487f4"
+            }
+        ]
+    },
+    {
+        "name": "RefreshEntitlementsPacketPayload",
+        "addr": "0x150905180",
+        "length": 32,
+        "xrefs": [
+            {
+                "fn": "sub_146C6EBD0",
+                "at": "0x146c6ec0b"
+            }
+        ]
+    },
+    {
+        "name": "GameTestResultsPacketPayload",
+        "addr": "0x1509051a1",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_14436E0E0",
+                "at": "0x14436e11b"
+            }
+        ]
+    },
+    {
+        "name": "ShowCreditsPacketPayload",
+        "addr": "0x1509051be",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_146AE00D0",
+                "at": "0x146ae0130"
+            }
+        ]
+    },
+    {
+        "name": "CameraPresetsPacketPayload",
+        "addr": "0x1509051d7",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_146EE96A0",
+                "at": "0x146ee96e0"
+            }
+        ]
+    },
+    {
+        "name": "ServerStatsPacketPayload",
+        "addr": "0x1509051f2",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_141EEDCC0",
+                "at": "0x141eedcfb"
+            }
+        ]
+    },
+    {
+        "name": "LessonProgressPacketPayload",
+        "addr": "0x15090520b",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_14520E990",
+                "at": "0x14520f3b7"
+            }
+        ]
+    },
+    {
+        "name": "SetPlayerInventoryOptionsPacketPayload",
+        "addr": "0x150905227",
+        "length": 38,
+        "xrefs": [
+            {
+                "fn": "sub_146AC01E0",
+                "at": "0x146ac0220"
+            }
+        ]
+    },
+    {
+        "name": "PlayerEnchantOptionsPacketPayload",
+        "addr": "0x15090524e",
+        "length": 33,
+        "xrefs": [
+            {
+                "fn": "sub_143AE16F0",
+                "at": "0x143ae1748"
+            }
+        ]
+    },
+    {
+        "name": "SetPlayerFurnaceOptionsPacketPayload",
+        "addr": "0x150905270",
+        "length": 36,
+        "xrefs": [
+            {
+                "fn": "sub_146ABBD80",
+                "at": "0x146abbdc4"
+            }
+        ]
+    },
+    {
+        "name": "RequestPermissionsPacketPayload",
+        "addr": "0x150905295",
+        "length": 31,
+        "xrefs": [
+            {
+                "fn": "sub_146C81E20",
+                "at": "0x146c81e79"
+            }
+        ]
+    },
+    {
+        "name": "SyncWorldClocksPacketPayload",
+        "addr": "0x1509052b5",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_14606C190",
+                "at": "0x14606c1e4"
+            }
+        ]
+    },
+    {
+        "name": "UpdateSubChunkBlocksPacketPayload",
+        "addr": "0x1509052d2",
+        "length": 33,
+        "xrefs": [
+            {
+                "fn": "sub_1460B8D70",
+                "at": "0x1460b8e8f"
+            }
+        ]
+    },
+    {
+        "name": "UpdateClientInputLocksPacketPayload",
+        "addr": "0x1509052f4",
+        "length": 35,
+        "xrefs": [
+            {
+                "fn": "sub_1460A5930",
+                "at": "0x1460a5970"
+            }
+        ]
+    },
+    {
+        "name": "MultiplayerSettingsPacketPayload",
+        "addr": "0x150905318",
+        "length": 32,
+        "xrefs": [
+            {
+                "fn": "sub_143A82BD0",
+                "at": "0x143a835f7"
+            }
+        ]
+    },
+    {
+        "name": "EducationSettingsPacketPayload",
+        "addr": "0x150905339",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_1443594F0",
+                "at": "0x144359530"
+            }
+        ]
+    },
+    {
+        "name": "NetworkSettingsPacketPayload",
+        "addr": "0x150905358",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_143A8B830",
+                "at": "0x143a8c267"
+            }
+        ]
+    },
+    {
+        "name": "UpdateAttributesPacketPayload",
+        "addr": "0x150905375",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_14609C670",
+                "at": "0x14609c6bc"
+            }
+        ]
+    },
+    {
+        "name": "UnlockedRecipesPacketPayload",
+        "addr": "0x150905393",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_146092460",
+                "at": "0x14609249c"
+            }
+        ]
+    },
+    {
+        "name": "UpdateAbilitiesPacketPayload",
+        "addr": "0x1509053b0",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_146094490",
+                "at": "0x1460944d0"
+            }
+        ]
+    },
+    {
+        "name": "PlayerUpdateEntityOverridesPacketPayload",
+        "addr": "0x1509053cd",
+        "length": 40,
+        "xrefs": [
+            {
+                "fn": "sub_146C4CD90",
+                "at": "0x146c4f524"
+            }
+        ]
+    },
+    {
+        "name": "AvailableCommandsPacketPayload",
+        "addr": "0x1509053f6",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_1445A3F10",
+                "at": "0x1445a3f88"
+            }
+        ]
+    },
+    {
+        "name": "TakeItemActorPacketPayload",
+        "addr": "0x150905415",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_14606FF40",
+                "at": "0x14606ff80"
+            }
+        ]
+    },
+    {
+        "name": "RemoveActorPacketPayload",
+        "addr": "0x150905430",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_146C70370",
+                "at": "0x146c703b0"
+            }
+        ]
+    },
+    {
+        "name": "AddActorPacketPayload",
+        "addr": "0x150905449",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_144570A40",
+                "at": "0x144570fd6"
+            }
+        ]
+    },
+    {
+        "name": "MovePlayerPacketPayload",
+        "addr": "0x15090545f",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_1452520A0",
+                "at": "0x1452523ea"
+            }
+        ]
+    },
+    {
+        "name": "AddPlayerPacketPayload",
+        "addr": "0x150905477",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_144580500",
+                "at": "0x1445805b9"
+            }
+        ]
+    },
+    {
+        "name": "PhotoTransferPacketPayload",
+        "addr": "0x15090548e",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_143AB0450",
+                "at": "0x143ab0eca"
+            }
+        ]
+    },
+    {
+        "name": "ShowStoreOfferPacketPayload",
+        "addr": "0x1509054a9",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_146AE6530",
+                "at": "0x146ae6574"
+            }
+        ]
+    },
+    {
+        "name": "CodeBuilderPacketPayload",
+        "addr": "0x1509054c5",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_14897C620",
+                "at": "0x14897c65b"
+            }
+        ]
+    },
+    {
+        "name": "ContainerRegistryCleanupPacketPayload",
+        "addr": "0x1509054de",
+        "length": 37,
+        "xrefs": [
+            {
+                "fn": "sub_14899CA40",
+                "at": "0x14899ca98"
+            }
+        ]
+    },
+    {
+        "name": "CreatePhotoPacketPayload",
+        "addr": "0x150905504",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_1489B4060",
+                "at": "0x1489b409b"
+            }
+        ]
+    },
+    {
+        "name": "DeathInfoPacketPayload",
+        "addr": "0x15090551d",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_1443475C0",
+                "at": "0x1443476d2"
+            }
+        ]
+    },
+    {
+        "name": "DebugInfoPacketPayload",
+        "addr": "0x150905534",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_144348A60",
+                "at": "0x144348aa0"
+            }
+        ]
+    },
+    {
+        "name": "ServerStoreInfoPacketPayload",
+        "addr": "0x15090554b",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_141EF0B20",
+                "at": "0x141ef0b60"
+            }
+        ]
+    },
+    {
+        "name": "ServerPresenceInfoPacketPayload",
+        "addr": "0x150905568",
+        "length": 31,
+        "xrefs": [
+            {
+                "fn": "sub_141EE71F0",
+                "at": "0x141ee7230"
+            }
+        ]
+    },
+    {
+        "name": "RespawnPacketPayload",
+        "addr": "0x150905588",
+        "length": 20,
+        "xrefs": [
+            {
+                "fn": "sub_146CA58B0",
+                "at": "0x146ca5918"
+            }
+        ]
+    },
+    {
+        "name": "SetActorMotionPacketPayload",
+        "addr": "0x15090559d",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_141F27630",
+                "at": "0x141f2767c"
+            }
+        ]
+    },
+    {
+        "name": "SetSpawnPositionPacketPayload",
+        "addr": "0x1509055b9",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_146AD03B0",
+                "at": "0x146ad0ad7"
+            }
+        ]
+    },
+    {
+        "name": "ServerPlayerPostMovePositionPacketPayload",
+        "addr": "0x1509055d7",
+        "length": 41,
+        "xrefs": [
+            {
+                "fn": "sub_141EE4340",
+                "at": "0x141ee4380"
+            }
+        ]
+    },
+    {
+        "name": "CameraInstructionPacketPayload",
+        "addr": "0x150905601",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_146EE49B0",
+                "at": "0x146ee49f0"
+            }
+        ]
+    },
+    {
+        "name": "PlayerActionPacketPayload",
+        "addr": "0x150905620",
+        "length": 25,
+        "xrefs": [
+            {
+                "fn": "sub_143ABF820",
+                "at": "0x143abf88d"
+            }
+        ]
+    },
+    {
+        "name": "AgentAnimationPacketPayload",
+        "addr": "0x15090563a",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_14458CF90",
+                "at": "0x14458cfd4"
+            }
+        ]
+    },
+    {
+        "name": "ResourcePacksReadyForValidationPacketPayload",
+        "addr": "0x150905656",
+        "length": 44,
+        "xrefs": [
+            {
+                "fn": "sub_146CA1800",
+                "at": "0x146ca183b"
+            }
+        ]
+    },
+    {
+        "name": "PlayerLocationPacketPayload",
+        "addr": "0x150905683",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_143AF1DB0",
+                "at": "0x143af362a"
+            }
+        ]
+    },
+    {
+        "name": "PlayerSkinPacketPayload",
+        "addr": "0x15090569f",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_143AF6BC0",
+                "at": "0x143af6c04"
+            }
+        ]
+    },
+    {
+        "name": "OpenSignPacketPayload",
+        "addr": "0x1509056b7",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_143AA02D0",
+                "at": "0x143aa0310"
+            }
+        ]
+    },
+    {
+        "name": "ContainerOpenPacketPayload",
+        "addr": "0x1509056d4",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_148998ED0",
+                "at": "0x148998f45"
+            }
+        ]
+    },
+    {
+        "name": "ServerboundLoadingScreenPacketPayload",
+        "addr": "0x1509056ef",
+        "length": 37,
+        "xrefs": [
+            {
+                "fn": "sub_141F0D590",
+                "at": "0x141f0dfb7"
+            }
+        ]
+    },
+    {
+        "name": "UpdateSoftEnumPacketPayload",
+        "addr": "0x150905715",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_1460B44C0",
+                "at": "0x1460b4ee7"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundCloseFormPacketPayload",
+        "addr": "0x150905731",
+        "length": 33,
+        "xrefs": [
+            {
+                "fn": "sub_146F1E500",
+                "at": "0x146f1e53b"
+            }
+        ]
+    },
+    {
+        "name": "GuiDataPickItemPacketPayload",
+        "addr": "0x150905753",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_144380350",
+                "at": "0x14438038b"
+            }
+        ]
+    },
+    {
+        "name": "CompletedUsingItemPacketPayload",
+        "addr": "0x150905770",
+        "length": 31,
+        "xrefs": [
+            {
+                "fn": "sub_1489915B0",
+                "at": "0x1489915eb"
+            }
+        ]
+    },
+    {
+        "name": "ServerboundMatchmakingCancelPacketPayload",
+        "addr": "0x150905790",
+        "length": 41,
+        "xrefs": [
+            {
+                "fn": "sub_141F10150",
+                "at": "0x141f1018b"
+            }
+        ]
+    },
+    {
+        "name": "LevelChunkPacketPayload",
+        "addr": "0x1509057ba",
+        "length": 23,
+        "xrefs": [
+            {
+                "fn": "sub_145212580",
+                "at": "0x145212c1e"
+            }
+        ]
+    },
+    {
+        "name": "SubChunkPacketPayload",
+        "addr": "0x1509057d2",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_14605A910",
+                "at": "0x14605a978"
+            }
+        ]
+    },
+    {
+        "name": "UpdateBlockPacketPayload",
+        "addr": "0x1509057e8",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_14609F880",
+                "at": "0x14609f8dd"
+            }
+        ]
+    },
+    {
+        "name": "ServerboundRequestOnlineMusicPlaybackPacketPayload",
+        "addr": "0x150905801",
+        "length": 50,
+        "xrefs": [
+            {
+                "fn": "sub_141F1B840",
+                "at": "0x141f1b89c"
+            }
+        ]
+    },
+    {
+        "name": "SetHealthPacketPayload",
+        "addr": "0x150905834",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_146AAA8E0",
+                "at": "0x146aaa91b"
+            }
+        ]
+    },
+    {
+        "name": "PlayerFogPacketPayload",
+        "addr": "0x15090584b",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_143AE4370",
+                "at": "0x143ae43c3"
+            }
+        ]
+    },
+    {
+        "name": "PacketViolationWarningPacketPayload",
+        "addr": "0x150905862",
+        "length": 35,
+        "xrefs": [
+            {
+                "fn": "sub_143AA4EA0",
+                "at": "0x143aa629f"
+            }
+        ]
+    },
+    {
+        "name": "ServerboundCursorItemDragPacketPayload",
+        "addr": "0x150905886",
+        "length": 38,
+        "xrefs": [
+            {
+                "fn": "sub_141EF7C00",
+                "at": "0x141ef7c5f"
+            }
+        ]
+    },
+    {
+        "name": "SetDisplayObjectivePacketPayload",
+        "addr": "0x1509058ad",
+        "length": 32,
+        "xrefs": [
+            {
+                "fn": "sub_141F343F0",
+                "at": "0x141f3444d"
+            }
+        ]
+    },
+    {
+        "name": "RemoveObjectivePacketPayload",
+        "addr": "0x1509058ce",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_146C72650",
+                "at": "0x146c7268b"
+            }
+        ]
+    },
+    {
+        "name": "NpcDialoguePacketPayload",
+        "addr": "0x1509058eb",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_143A93FE0",
+                "at": "0x143a946f7"
+            }
+        ]
+    },
+    {
+        "name": "EmotePacketPayload",
+        "addr": "0x150905904",
+        "length": 18,
+        "xrefs": [
+            {
+                "fn": "sub_144361720",
+                "at": "0x14436177f"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundMatchmakingStatePacketPayload",
+        "addr": "0x150905917",
+        "length": 40,
+        "xrefs": [
+            {
+                "fn": "sub_14895BA30",
+                "at": "0x14895e024"
+            }
+        ]
+    },
+    {
+        "name": "AnimatePacketPayload",
+        "addr": "0x150905940",
+        "length": 20,
+        "xrefs": [
+            {
+                "fn": "sub_1445954B0",
+                "at": "0x144596517"
+            }
+        ]
+    },
+    {
+        "name": "NetworkChunkPublisherUpdatePacketPayload",
+        "addr": "0x150905955",
+        "length": 40,
+        "xrefs": [
+            {
+                "fn": "sub_143A873C0",
+                "at": "0x143a87421"
+            }
+        ]
+    },
+    {
+        "name": "LecternUpdatePacketPayload",
+        "addr": "0x15090597e",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_1451F1530",
+                "at": "0x1451f158d"
+            }
+        ]
+    },
+    {
+        "name": "StructureBlockUpdatePacketPayload",
+        "addr": "0x150905999",
+        "length": 33,
+        "xrefs": [
+            {
+                "fn": "sub_146B0CBF0",
+                "at": "0x146b0cc34"
+            }
+        ]
+    },
+    {
+        "name": "CommandBlockUpdatePacketPayload",
+        "addr": "0x1509059bb",
+        "length": 31,
+        "xrefs": [
+            {
+                "fn": "sub_148985FF0",
+                "at": "0x14898775c"
+            }
+        ]
+    },
+    {
+        "name": "VirtualContainerClosePacketPayload",
+        "addr": "0x1509059db",
+        "length": 34,
+        "xrefs": [
+            {
+                "fn": "sub_1460C30C0",
+                "at": "0x1460c3127"
+            }
+        ]
+    },
+    {
+        "name": "ResourcePackClientResponsePacketPayload",
+        "addr": "0x1509059fe",
+        "length": 39,
+        "xrefs": [
+            {
+                "fn": "sub_146C8BE60",
+                "at": "0x146c8e482"
+            }
+        ]
+    },
+    {
+        "name": "ClientCacheMissResponsePacketPayload",
+        "addr": "0x150905a26",
+        "length": 36,
+        "xrefs": [
+            {
+                "fn": "sub_146F08B20",
+                "at": "0x146f08e54"
+            }
+        ]
+    },
+    {
+        "name": "ServerSettingsResponsePacketPayload",
+        "addr": "0x150905a4b",
+        "length": 35,
+        "xrefs": [
+            {
+                "fn": "sub_141EEB6A0",
+                "at": "0x141eeb6dc"
+            }
+        ]
+    },
+    {
+        "name": "ModalFormResponsePacketPayload",
+        "addr": "0x150905a6f",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_145244650",
+                "at": "0x145244d67"
+            }
+        ]
+    },
+    {
+        "name": "ItemStackResponsePacketPayload",
+        "addr": "0x150905a8e",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_1443A49F0",
+                "at": "0x1443a4a30"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundOnlineMusicPlaybackResponsePacketPayload",
+        "addr": "0x150905aad",
+        "length": 51,
+        "xrefs": [
+            {
+                "fn": "sub_148965CF0",
+                "at": "0x148965d34"
+            }
+        ]
+    },
+    {
+        "name": "PartyDestinationCookieResponsePacketPayload",
+        "addr": "0x150905ae1",
+        "length": 43,
+        "xrefs": [
+            {
+                "fn": "sub_143AABDE0",
+                "at": "0x143aabe3c"
+            }
+        ]
+    },
+    {
+        "name": "CurrentStructureFeaturePacketPayload",
+        "addr": "0x150905b0d",
+        "length": 36,
+        "xrefs": [
+            {
+                "fn": "sub_1489BB350",
+                "at": "0x1489bb38b"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundMusicPlaybackFailurePacketPayload",
+        "addr": "0x150905b32",
+        "length": 44,
+        "xrefs": [
+            {
+                "fn": "sub_148961BB0",
+                "at": "0x148962520"
+            }
+        ]
+    },
+    {
+        "name": "SetScorePacketPayload",
+        "addr": "0x150905b5f",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_146AC4CE0",
+                "at": "0x146ac4d3d"
+            }
+        ]
+    },
+    {
+        "name": "SimulationTypePacketPayload",
+        "addr": "0x150905b75",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_146AEAA50",
+                "at": "0x146aeaa90"
+            }
+        ]
+    },
+    {
+        "name": "SetPlayerGameTypePacketPayload",
+        "addr": "0x150905b91",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_146ABD780",
+                "at": "0x146abd7c0"
+            }
+        ]
+    },
+    {
+        "name": "UpdatePlayerGameTypePacketPayload",
+        "addr": "0x150905bb0",
+        "length": 33,
+        "xrefs": [
+            {
+                "fn": "sub_1460B1520",
+                "at": "0x1460b156c"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundStonecutterSetRecipePacketPayload",
+        "addr": "0x150905bd2",
+        "length": 44,
+        "xrefs": [
+            {
+                "fn": "sub_14896CF30",
+                "at": "0x14896cf88"
+            }
+        ]
+    },
+    {
+        "name": "ServerboundStonecutterSetRecipePacketPayload",
+        "addr": "0x150905bff",
+        "length": 44,
+        "xrefs": [
+            {
+                "fn": "sub_141F1EBA0",
+                "at": "0x141f1ebf3"
+            }
+        ]
+    },
+    {
+        "name": "SetTimePacketPayload",
+        "addr": "0x150905c2c",
+        "length": 20,
+        "xrefs": [
+            {
+                "fn": "sub_146AD21F0",
+                "at": "0x146ad222b"
+            }
+        ]
+    },
+    {
+        "name": "StartGamePacketPayload",
+        "addr": "0x150905c41",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_146AF70E0",
+                "at": "0x146af8429"
+            }
+        ]
+    },
+    {
+        "name": "SetTitlePacketPayload",
+        "addr": "0x150905c58",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_146AD7760",
+                "at": "0x146ad93e7"
+            }
+        ]
+    },
+    {
+        "name": "ShowProfilePacketPayload",
+        "addr": "0x150905c6e",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_146AE21B0",
+                "at": "0x146ae21eb"
+            }
+        ]
+    },
+    {
+        "name": "LabTablePacketPayload",
+        "addr": "0x150905c87",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_1451ED290",
+                "at": "0x1451ed2f8"
+            }
+        ]
+    },
+    {
+        "name": "ServerToClientHandshakePacketPayload",
+        "addr": "0x150905c9d",
+        "length": 36,
+        "xrefs": [
+            {
+                "fn": "sub_141EF3110",
+                "at": "0x141ef3150"
+            }
+        ]
+    },
+    {
+        "name": "ClientToServerHandshakePacketPayload",
+        "addr": "0x150905cc2",
+        "length": 36,
+        "xrefs": [
+            {
+                "fn": "sub_146F15C40",
+                "at": "0x146f15c7b"
+            }
+        ]
+    },
+    {
+        "name": "CameraShakePacketPayload",
+        "addr": "0x150905ce7",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_146EED4D0",
+                "at": "0x146eed514"
+            }
+        ]
+    },
+    {
+        "name": "SendPartyDestinationCookiePacketPayload",
+        "addr": "0x150905d00",
+        "length": 39,
+        "xrefs": [
+            {
+                "fn": "sub_141EE1240",
+                "at": "0x141ee1caa"
+            }
+        ]
+    },
+    {
+        "name": "ServerboundPackSettingChangePacketPayload",
+        "addr": "0x150905d28",
+        "length": 41,
+        "xrefs": [
+            {
+                "fn": "sub_141F13F20",
+                "at": "0x141f13f81"
+            }
+        ]
+    },
+    {
+        "name": "ScriptMessagePacketPayload",
+        "addr": "0x150905d52",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_146CA79D0",
+                "at": "0x146ca7a0b"
+            }
+        ]
+    },
+    {
+        "name": "PlayerArmorDamagePacketPayload",
+        "addr": "0x150905d6d",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_143AC31C0",
+                "at": "0x143ac3602"
+            }
+        ]
+    },
+    {
+        "name": "AnvilDamagePacketPayload",
+        "addr": "0x150905d8c",
+        "length": 24,
+        "xrefs": [
+            {
+                "fn": "sub_1445981D0",
+                "at": "0x144598210"
+            }
+        ]
+    },
+    {
+        "name": "AddBehaviorTreePacketPayload",
+        "addr": "0x150905da5",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_1445749B0",
+                "at": "0x1445749eb"
+            }
+        ]
+    },
+    {
+        "name": "GraphicsParameterOverridePacketPayload",
+        "addr": "0x150905dc2",
+        "length": 38,
+        "xrefs": [
+            {
+                "fn": "sub_144372DD0",
+                "at": "0x144372e39"
+            }
+        ]
+    },
+    {
+        "name": "EduUriResourcePacketPayload",
+        "addr": "0x150905de9",
+        "length": 27,
+        "xrefs": [
+            {
+                "fn": "sub_144357020",
+                "at": "0x144357060"
+            }
+        ]
+    },
+    {
+        "name": "CodeBuilderSourcePacketPayload",
+        "addr": "0x150905e05",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_148980F00",
+                "at": "0x148980f68"
+            }
+        ]
+    },
+    {
+        "name": "SetHudPacketPayload",
+        "addr": "0x150905e24",
+        "length": 19,
+        "xrefs": [
+            {
+                "fn": "sub_146AAF1F0",
+                "at": "0x146aaf234"
+            }
+        ]
+    },
+    {
+        "name": "PlaySoundPacketPayload",
+        "addr": "0x150905e38",
+        "length": 22,
+        "xrefs": [
+            {
+                "fn": "sub_143AB5DA0",
+                "at": "0x143ab5e0f"
+            }
+        ]
+    },
+    {
+        "name": "SettingsCommandPacketPayload",
+        "addr": "0x150905e4f",
+        "length": 28,
+        "xrefs": [
+            {
+                "fn": "sub_146ADC040",
+                "at": "0x146adc07b"
+            }
+        ]
+    },
+    {
+        "name": "SetLocalPlayerAsInitializedPacketPayload",
+        "addr": "0x150905e6c",
+        "length": 40,
+        "xrefs": [
+            {
+                "fn": "sub_146AB2B60",
+                "at": "0x146ab2ba0"
+            }
+        ]
+    },
+    {
+        "name": "RecordStartedPacketPayload",
+        "addr": "0x150905e95",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_146C6C570",
+                "at": "0x146c6c5b9"
+            }
+        ]
+    },
+    {
+        "name": "ChunkRadiusUpdatedPacketPayload",
+        "addr": "0x150905eb0",
+        "length": 31,
+        "xrefs": [
+            {
+                "fn": "sub_146F00B50",
+                "at": "0x146f00b8b"
+            }
+        ]
+    },
+    {
+        "name": "ServerboundDataDrivenScreenClosedPacketPayload",
+        "addr": "0x150905ed0",
+        "length": 46,
+        "xrefs": [
+            {
+                "fn": "sub_141EF9E30",
+                "at": "0x141ef9e71"
+            }
+        ]
+    },
+    {
+        "name": "SetCommandsEnabledPacketPayload",
+        "addr": "0x150905eff",
+        "length": 31,
+        "xrefs": [
+            {
+                "fn": "sub_141F29120",
+                "at": "0x141f2915b"
+            }
+        ]
+    },
+    {
+        "name": "PartyChangedPacketPayload",
+        "addr": "0x150905f1f",
+        "length": 25,
+        "xrefs": [
+            {
+                "fn": "sub_143AA7FC0",
+                "at": "0x143aa8000"
+            }
+        ]
+    },
+    {
+        "name": "GameRulesChangedPacketPayload",
+        "addr": "0x150905f39",
+        "length": 29,
+        "xrefs": [
+            {
+                "fn": "sub_144366BF0",
+                "at": "0x144366c30"
+            }
+        ]
+    },
+    {
+        "name": "UpdateBlockSyncedPacketPayload",
+        "addr": "0x150905f57",
+        "length": 30,
+        "xrefs": [
+            {
+                "fn": "sub_1460A3480",
+                "at": "0x1460a34e5"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundAttributeLayerSyncPacketPayload",
+        "addr": "0x150905f76",
+        "length": 42,
+        "xrefs": [
+            {
+                "fn": "sub_146F18F20",
+                "at": "0x146f18f84"
+            }
+        ]
+    },
+    {
+        "name": "ClientMovementPredictionSyncPacketPayload",
+        "addr": "0x150905fa1",
+        "length": 41,
+        "xrefs": [
+            {
+                "fn": "sub_146F14230",
+                "at": "0x146f14284"
+            }
+        ]
+    },
+    {
+        "name": "SpawnExperienceOrbPacketPayload",
+        "addr": "0x150905fcb",
+        "length": 31,
+        "xrefs": [
+            {
+                "fn": "sub_146AEEED0",
+                "at": "0x146aeef0c"
+            }
+        ]
+    },
+    {
+        "name": "SetActorDataPacketPayload",
+        "addr": "0x150905feb",
+        "length": 25,
+        "xrefs": [
+            {
+                "fn": "sub_141F217B0",
+                "at": "0x141f21820"
+            }
+        ]
+    },
+    {
+        "name": "DimensionDataPacketPayload",
+        "addr": "0x150906005",
+        "length": 26,
+        "xrefs": [
+            {
+                "fn": "sub_14434D0C0",
+                "at": "0x14434e57f"
+            }
+        ]
+    },
+    {
+        "name": "TrimDataPacketPayload",
+        "addr": "0x150906020",
+        "length": 21,
+        "xrefs": [
+            {
+                "fn": "sub_14608C020",
+                "at": "0x14608c068"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundMapItemDataPacketPayload",
+        "addr": "0x150906036",
+        "length": 35,
+        "xrefs": [
+            {
+                "fn": "sub_148955A60",
+                "at": "0x148955ad9"
+            }
+        ]
+    },
+    {
+        "name": "CraftingDataPacketPayload",
+        "addr": "0x15090605a",
+        "length": 25,
+        "xrefs": [
+            {
+                "fn": "sub_1489A8030",
+                "at": "0x1489ac35b"
+            }
+        ]
+    },
+    {
+        "name": "JigsawStructureDataPacketPayload",
+        "addr": "0x150906074",
+        "length": 32,
+        "xrefs": [
+            {
+                "fn": "sub_1451E8F60",
+                "at": "0x1451e8fb8"
+            }
+        ]
+    },
+    {
+        "name": "ClientboundUpdateSoundDataPacketPayload",
+        "addr": "0x150906095",
+        "length": 39,
+        "xrefs": [
+            {
+                "fn": "sub_148975C10",
+                "at": "0x14897a360"
+            }
+        ]
+    },
+    {
+        "name": "CameraPacketPayload",
+        "addr": "0x1509060bd",
+        "length": 19,
+        "xrefs": [
+            {
+                "fn": "sub_146EE6FD0",
+                "at": "0x146ee7010"
+            }
+        ]
+    }
+]

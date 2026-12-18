@@ -1,0 +1,792 @@
+{
+    "fn": "sub_1445ab6a0",
+    "lines": 20000,
+    "pages": 40,
+    "done": false,
+    "next": 20000,
+    "lastAddr": "1445c39e6",
+    "strings": [
+        {
+            "s": "ExpressionOp",
+            "addr": "0x150865e73",
+            "at": "1445ab704"
+        },
+        {
+            "s": "Unknown",
+            "addr": "0x1508690d2",
+            "at": "1445ab757"
+        },
+        {
+            "s": "LeftBrace",
+            "addr": "0x1508ea0a5",
+            "at": "1445aba83"
+        },
+        {
+            "s": "RightBrace",
+            "addr": "0x1508ea07d",
+            "at": "1445abd9c"
+        },
+        {
+            "s": "LeftBracket",
+            "addr": "0x150816cae",
+            "at": "1445ac0ac"
+        },
+        {
+            "s": "RightBracket",
+            "addr": "0x150816c5f",
+            "at": "1445ac3bc"
+        },
+        {
+            "s": "LeftParenthesis",
+            "addr": "0x1508323f6",
+            "at": "1445ac6cc"
+        },
+        {
+            "s": "RightParenthesis",
+            "addr": "0x1508323c2",
+            "at": "1445ac9dc"
+        },
+        {
+            "s": "Negate",
+            "addr": "0x1508ba07d",
+            "at": "1445accec"
+        },
+        {
+            "s": "LogicalNot",
+            "addr": "0x1508061b3",
+            "at": "1445acffc"
+        },
+        {
+            "s": "Abs",
+            "addr": "0x15083d84b",
+            "at": "1445ad30c"
+        },
+        {
+            "s": "Acos",
+            "addr": "0x150829984",
+            "at": "1445ad92c"
+        },
+        {
+            "s": "Asin",
+            "addr": "0x15087e6d1",
+            "at": "1445adc3c"
+        },
+        {
+            "s": "Atan",
+            "addr": "0x150884fbe",
+            "at": "1445adf4c"
+        },
+        {
+            "s": "Atan2",
+            "addr": "0x150b3412d",
+            "at": "1445ae25c"
+        },
+        {
+            "s": "Ceil",
+            "addr": "0x1508915c1",
+            "at": "1445ae56c"
+        },
+        {
+            "s": "Clamp",
+            "addr": "0x1508644b7",
+            "at": "1445ae87c"
+        },
+        {
+            "s": "CopySign",
+            "addr": "0x15088111f",
+            "at": "1445aeb8c"
+        },
+        {
+            "s": "DieRoll",
+            "addr": "0x15088fdaf",
+            "at": "1445af1ac"
+        },
+        {
+            "s": "DieRollInt",
+            "addr": "0x15080fe00",
+            "at": "1445af4bc"
+        },
+        {
+            "s": "Div",
+            "addr": "0x1507f645a",
+            "at": "1445af7cc"
+        },
+        {
+            "s": "Exp",
+            "at": "1445afadc"
+        },
+        {
+            "s": "Floor",
+            "addr": "0x150845d65",
+            "at": "1445afdec"
+        },
+        {
+            "s": "HermiteBlend",
+            "addr": "0x1508eecde",
+            "at": "1445b00fc"
+        },
+        {
+            "s": "Lerp",
+            "addr": "0x15085a817",
+            "at": "1445b040c"
+        },
+        {
+            "s": "LerpRotate",
+            "addr": "0x1508b7e9d",
+            "at": "1445b071c"
+        },
+        {
+            "s": "Ln",
+            "addr": "0x150885d99",
+            "at": "1445b0a2c"
+        },
+        {
+            "s": "MinAngle",
+            "addr": "0x1508d5aa1",
+            "at": "1445b135c"
+        },
+        {
+            "s": "Mod",
+            "addr": "0x1508ed215",
+            "at": "1445b166c"
+        },
+        {
+            "s": "Mul",
+            "addr": "0x15088e22f",
+            "at": "1445b197c"
+        },
+        {
+            "s": "Pow",
+            "addr": "0x1507f550c",
+            "at": "1445b1c8c"
+        },
+        {
+            "s": "Random",
+            "addr": "0x150887c69",
+            "at": "1445b1f9c"
+        },
+        {
+            "s": "RandomInt",
+            "addr": "0x15080fdf6",
+            "at": "1445b22ac"
+        },
+        {
+            "s": "Round",
+            "addr": "0x1508ee40d",
+            "at": "1445b25bc"
+        },
+        {
+            "s": "Sin",
+            "addr": "0x150880529",
+            "at": "1445b28cc"
+        },
+        {
+            "s": "Sign",
+            "addr": "0x1508811e6",
+            "at": "1445b2bdc"
+        },
+        {
+            "s": "Sqrt",
+            "addr": "0x1508032b7",
+            "at": "1445b2eec"
+        },
+        {
+            "s": "Trunc",
+            "addr": "0x15090d976",
+            "at": "1445b31fc"
+        },
+        {
+            "s": "QueryFunction",
+            "addr": "0x150873a3d",
+            "at": "1445b350c"
+        },
+        {
+            "s": "ArrayVariable",
+            "addr": "0x1508d983c",
+            "at": "1445b381c"
+        },
+        {
+            "s": "ContextVariable",
+            "addr": "0x1508d984a",
+            "at": "1445b3b2c"
+        },
+        {
+            "s": "EntityVariable",
+            "addr": "0x1508d981c",
+            "at": "1445b3e3c"
+        },
+        {
+            "s": "TempVariable",
+            "addr": "0x1508d9888",
+            "at": "1445b414c"
+        },
+        {
+            "s": "MemberAccessor",
+            "addr": "0x1508430a6",
+            "at": "1445b445c"
+        },
+        {
+            "s": "HashedStringHash",
+            "addr": "0x1508a16b2",
+            "at": "1445b476c"
+        },
+        {
+            "s": "GeometryVariable",
+            "addr": "0x1508d982b",
+            "at": "1445b4a7c"
+        },
+        {
+            "s": "MaterialVariable",
+            "addr": "0x1508d9895",
+            "at": "1445b4d8c"
+        },
+        {
+            "s": "TextureVariable",
+            "addr": "0x1508d98a6",
+            "at": "1445b509c"
+        },
+        {
+            "s": "LessThan",
+            "addr": "0x1508853f9",
+            "at": "1445b53ac"
+        },
+        {
+            "s": "LessEqual",
+            "addr": "0x150894315",
+            "at": "1445b56bc"
+        },
+        {
+            "s": "GreaterEqual",
+            "addr": "0x15089431f",
+            "at": "1445b59cc"
+        },
+        {
+            "s": "GreaterThan",
+            "addr": "0x150885421",
+            "at": "1445b5cdc"
+        },
+        {
+            "s": "LogicalEqual",
+            "addr": "0x15089432c",
+            "at": "1445b5fec"
+        },
+        {
+            "s": "LogicalNotEqual",
+            "addr": "0x150894305",
+            "at": "1445b62fc"
+        },
+        {
+            "s": "LogicalOr",
+            "addr": "0x150857b65",
+            "at": "1445b660c"
+        },
+        {
+            "s": "LogicalAnd",
+            "addr": "0x1508efd2e",
+            "at": "1445b691c"
+        },
+        {
+            "s": "NullCoalescing",
+            "addr": "0x1508aba62",
+            "at": "1445b6c2c"
+        },
+        {
+            "s": "Conditional",
+            "addr": "0x15089554b",
+            "at": "1445b6f3c"
+        },
+        {
+            "s": "ConditionalElse",
+            "addr": "0x1508bd697",
+            "at": "1445b724c"
+        },
+        {
+            "s": "Float",
+            "addr": "0x15081b83e",
+            "at": "1445b755c"
+        },
+        {
+            "s": "Pi",
+            "addr": "0x15089e139",
+            "at": "1445b786c"
+        },
+        {
+            "s": "Array",
+            "addr": "0x1507ef520",
+            "at": "1445b7b7c"
+        },
+        {
+            "s": "Geometry",
+            "addr": "0x1507e7384",
+            "at": "1445b7e8c"
+        },
+        {
+            "s": "Material",
+            "addr": "0x150895fc9",
+            "at": "1445b819c"
+        },
+        {
+            "s": "Loop",
+            "addr": "0x150863a08",
+            "at": "1445b87bc"
+        },
+        {
+            "s": "ForEach",
+            "addr": "0x1508a359d",
+            "at": "1445b8acc"
+        },
+        {
+            "s": "Break",
+            "addr": "0x15089d491",
+            "at": "1445b8ddc"
+        },
+        {
+            "s": "Assignment",
+            "addr": "0x15080dd0f",
+            "at": "1445b93fc"
+        },
+        {
+            "s": "Pointer",
+            "addr": "0x15084b505",
+            "at": "1445b970c"
+        },
+        {
+            "s": "Semicolon",
+            "addr": "0x15086e453",
+            "at": "1445b9a1c"
+        },
+        {
+            "s": "Return",
+            "addr": "0x15086a637",
+            "at": "1445b9d2c"
+        },
+        {
+            "s": "Comma",
+            "addr": "0x1509201bb",
+            "at": "1445ba03c"
+        },
+        {
+            "s": "This",
+            "addr": "0x150832550",
+            "at": "1445ba34c"
+        },
+        {
+            "s": "Internal_NonEvaluatedArray",
+            "addr": "0x1507ef3c3",
+            "at": "1445ba65c"
+        },
+        {
+            "s": "EaseInQuad",
+            "addr": "0x150903f33",
+            "at": "1445bac7c"
+        },
+        {
+            "s": "EaseOutQuad",
+            "addr": "0x150903f14",
+            "at": "1445baf8c"
+        },
+        {
+            "s": "EaseInOutQuad",
+            "addr": "0x150903f06",
+            "at": "1445bb29c"
+        },
+        {
+            "s": "EaseInCubic",
+            "addr": "0x15090e7ce",
+            "at": "1445bb5ac"
+        },
+        {
+            "s": "EaseOutCubic",
+            "addr": "0x15090e7c1",
+            "at": "1445bb8bc"
+        },
+        {
+            "s": "EaseInOutCubic",
+            "addr": "0x15090e7b2",
+            "at": "1445bbbcc"
+        },
+        {
+            "s": "EaseInQuart",
+            "addr": "0x150804482",
+            "at": "1445bbedc"
+        },
+        {
+            "s": "EaseOutQuart",
+            "addr": "0x150804475",
+            "at": "1445bc1ec"
+        },
+        {
+            "s": "EaseInOutQuart",
+            "addr": "0x150804466",
+            "at": "1445bc4fc"
+        },
+        {
+            "s": "EaseInQuint",
+            "addr": "0x15080823b",
+            "at": "1445bc80c"
+        },
+        {
+            "s": "EaseOutQuint",
+            "addr": "0x15080822e",
+            "at": "1445bcb1c"
+        },
+        {
+            "s": "EaseInOutQuint",
+            "addr": "0x15080821f",
+            "at": "1445bce2c"
+        },
+        {
+            "s": "EaseInSine",
+            "addr": "0x1508c8368",
+            "at": "1445bd13c"
+        },
+        {
+            "s": "EaseOutSine",
+            "addr": "0x1508c835c",
+            "at": "1445bd44c"
+        },
+        {
+            "s": "EaseInOutSine",
+            "addr": "0x1508c834e",
+            "at": "1445bd75c"
+        },
+        {
+            "s": "EaseInExpo",
+            "addr": "0x15086662c",
+            "at": "1445bda6c"
+        },
+        {
+            "s": "EaseOutExpo",
+            "addr": "0x150866620",
+            "at": "1445bdd7c"
+        },
+        {
+            "s": "EaseInOutExpo",
+            "addr": "0x150866612",
+            "at": "1445be08c"
+        },
+        {
+            "s": "EaseInCirc",
+            "addr": "0x15090d40e",
+            "at": "1445be39c"
+        },
+        {
+            "s": "EaseOutCirc",
+            "addr": "0x15090d402",
+            "at": "1445be6ac"
+        },
+        {
+            "s": "EaseInOutCirc",
+            "addr": "0x15090d3f4",
+            "at": "1445be9bc"
+        },
+        {
+            "s": "EaseInBounce",
+            "addr": "0x1508e62c6",
+            "at": "1445beccc"
+        },
+        {
+            "s": "EaseOutBounce",
+            "addr": "0x1508e62b8",
+            "at": "1445befdc"
+        },
+        {
+            "s": "EaseInOutBounce",
+            "addr": "0x1508e62a8",
+            "at": "1445bf2ec"
+        },
+        {
+            "s": "EaseInBack",
+            "addr": "0x15089d17e",
+            "at": "1445bf5fc"
+        },
+        {
+            "s": "EaseOutBack",
+            "addr": "0x15089d064",
+            "at": "1445bf90c"
+        },
+        {
+            "s": "EaseInOutBack",
+            "addr": "0x15089d056",
+            "at": "1445bfc1c"
+        },
+        {
+            "s": "EaseInElastic",
+            "addr": "0x15090dc4e",
+            "at": "1445bff2c"
+        },
+        {
+            "s": "EaseOutElastic",
+            "addr": "0x15090dc3f",
+            "at": "1445c023c"
+        },
+        {
+            "s": "EaseInOutElastic",
+            "addr": "0x15090dc2e",
+            "at": "1445c054c"
+        },
+        {
+            "s": "RandomDistributionType",
+            "addr": "0x1508c5315",
+            "at": "1445c0888"
+        },
+        {
+            "s": "SingleValued",
+            "addr": "0x1508f522c",
+            "at": "1445c08ee"
+        },
+        {
+            "s": "Uniform",
+            "addr": "0x150886af6",
+            "at": "1445c0c20"
+        },
+        {
+            "s": "Gaussian",
+            "addr": "0x1508851b0",
+            "at": "1445c0c43"
+        },
+        {
+            "s": "FixedGrid",
+            "addr": "0x1508f267f",
+            "at": "1445c0c93"
+        },
+        {
+            "s": "JitteredGrid",
+            "addr": "0x1508f2689",
+            "at": "1445c0cbb"
+        },
+        {
+            "s": "Triangle",
+            "addr": "0x1508d59fa",
+            "at": "1445c0cda"
+        },
+        {
+            "s": "CoordinateEvaluationOrder",
+            "addr": "0x150854a7b",
+            "at": "1445c0d25"
+        },
+        {
+            "s": "XYZ",
+            "at": "1445c0d8e"
+        },
+        {
+            "s": "YXZ",
+            "addr": "0x150b15cfe",
+            "at": "1445c0ddf"
+        },
+        {
+            "s": "YZX",
+            "addr": "0x150b16bb7",
+            "at": "1445c0e07"
+        },
+        {
+            "s": "ZXY",
+            "addr": "0x150b1607c",
+            "at": "1445c0e2f"
+        },
+        {
+            "s": "ZYX",
+            "addr": "0x150b16bbb",
+            "at": "1445c0e4e"
+        },
+        {
+            "s": "BiomeTemperatureCategory",
+            "addr": "0x1507e8adb",
+            "at": "1445c0e99"
+        },
+        {
+            "s": "Medium",
+            "addr": "0x150886594",
+            "at": "1445c0f02"
+        },
+        {
+            "s": "Warm",
+            "addr": "0x150887184",
+            "at": "1445c0f2b"
+        },
+        {
+            "s": "Lukewarm",
+            "addr": "0x150886df6",
+            "at": "1445c0f53"
+        },
+        {
+            "s": "Cold",
+            "addr": "0x1508f102c",
+            "at": "1445c0f7b"
+        },
+        {
+            "s": "Frozen",
+            "addr": "0x1508811fc",
+            "at": "1445c0fa3"
+        },
+        {
+            "s": "VillageType",
+            "addr": "0x1508c5e59",
+            "at": "1445c0fee"
+        },
+        {
+            "s": "Desert",
+            "addr": "0x1508040d5",
+            "at": "1445c1057"
+        },
+        {
+            "s": "Ice",
+            "at": "1445c1080"
+        },
+        {
+            "s": "Savanna",
+            "addr": "0x150920071",
+            "at": "1445c10a8"
+        },
+        {
+            "s": "Taiga",
+            "addr": "0x150920be0",
+            "at": "1445c10d0"
+        },
+        {
+            "s": "BiomeClimateData",
+            "addr": "0x15091ea63",
+            "at": "1445c1143"
+        },
+        {
+            "s": "temperature",
+            "addr": "0x1508bf3ab",
+            "at": "1445c118f"
+        },
+        {
+            "s": "downfall",
+            "addr": "0x150890e56",
+            "at": "1445c12c8"
+        },
+        {
+            "s": "snow accumulation min",
+            "addr": "0x15087eabc",
+            "at": "1445c13e2"
+        },
+        {
+            "s": "snow accumulation max",
+            "addr": "0x1507f3940",
+            "at": "1445c14fc"
+        },
+        {
+            "s": "BiomeMultinoiseGenRulesData",
+            "addr": "0x15091df93",
+            "at": "1445c1642"
+        },
+        {
+            "s": "weirdness",
+            "addr": "0x150823a85",
+            "at": "1445c19fb"
+        },
+        {
+            "s": "weight",
+            "addr": "0x150813bdd",
+            "at": "1445c1b15"
+        },
+        {
+            "s": "BiomeSurfaceMaterialData",
+            "addr": "0x15091e7ae",
+            "at": "1445c1c5b"
+        },
+        {
+            "s": "top block",
+            "addr": "0x1508999a8",
+            "at": "1445c1ca7"
+        },
+        {
+            "s": "mid block",
+            "addr": "0x150899a03",
+            "at": "1445c1de0"
+        },
+        {
+            "s": "sea floor block",
+            "addr": "0x150899973",
+            "at": "1445c1efa"
+        },
+        {
+            "s": "foundation block",
+            "addr": "0x1508999be",
+            "at": "1445c2014"
+        },
+        {
+            "s": "sea block",
+            "addr": "0x150899a0d",
+            "at": "1445c212e"
+        },
+        {
+            "s": "sea floor depth",
+            "addr": "0x15089e933",
+            "at": "1445c2248"
+        },
+        {
+            "s": "BiomeMesaSurfaceData",
+            "addr": "0x15091f0da",
+            "at": "1445c23a3"
+        },
+        {
+            "s": "clay material",
+            "addr": "0x150895f00",
+            "at": "1445c23ef"
+        },
+        {
+            "s": "bryce pillars",
+            "addr": "0x150828f09",
+            "at": "1445c2642"
+        },
+        {
+            "s": "BiomeMountainParamsData",
+            "addr": "0x15091dea3",
+            "at": "1445c28b7"
+        },
+        {
+            "s": "steep block",
+            "addr": "0x1508999b2",
+            "at": "1445c2903"
+        },
+        {
+            "s": "north slopes",
+            "addr": "0x150837403",
+            "at": "1445c2a3c"
+        },
+        {
+            "s": "south slopes",
+            "addr": "0x1508373f6",
+            "at": "1445c2b6b"
+        },
+        {
+            "s": "west slopes",
+            "addr": "0x1508373de",
+            "at": "1445c2c85"
+        },
+        {
+            "s": "east slopes",
+            "addr": "0x1508373ea",
+            "at": "1445c2d9f"
+        },
+        {
+            "s": "top slide enabled",
+            "addr": "0x1508ff95e",
+            "at": "1445c2eb9"
+        },
+        {
+            "s": "BiomeWeightedData",
+            "addr": "0x15091f1e0",
+            "at": "1445c2fff"
+        },
+        {
+            "s": "biome identifier",
+            "addr": "0x150851791",
+            "at": "1445c304b"
+        },
+        {
+            "s": "BiomeTagsData",
+            "addr": "0x15091df27",
+            "at": "1445c32df"
+        },
+        {
+            "s": "BiomeWeightedTemperatureData",
+            "addr": "0x15091eee4",
+            "at": "1445c38cf"
+        }
+    ]
+}

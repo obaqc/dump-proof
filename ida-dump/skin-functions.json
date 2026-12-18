@@ -1,0 +1,196 @@
+{
+    "0x140E07AC0": {
+        "lines": 2254,
+        "pages": 5,
+        "done": true,
+        "strings": [
+            "SkinId",
+            "SkinData",
+            "SkinImageWidth",
+            "SkinImageHeight",
+            "CapeData",
+            "AnimationExpression",
+            "Type",
+            "Image",
+            "ImageWidth",
+            "ImageHeight",
+            "Frames",
+            "ArmSize",
+            "SkinColor",
+            "PersonaPieces",
+            "ProductId",
+            "{:08x}-{:04x}-{:04x}-{:04x}-{:08x}{:04x}",
+            "{:08x}-{:04x}-{:04x}-{:04x}-{:08x}{:04x",
+            "PackId",
+            "PieceId",
+            "IsDefault",
+            "PieceType",
+            "PieceTintColors",
+            "Colors",
+            "TrustedSkin",
+            "PremiumSkin",
+            "PersonaSkin",
+            "OverrideSkin",
+            "CapeId",
+            "ProfileHash"
+        ]
+    },
+    "0x140E16830": {
+        "lines": 1307,
+        "pages": 3,
+        "done": true,
+        "strings": [
+            "SelfSignedId",
+            "ServerAddress",
+            "ClientRandomId",
+            "IsEduMode",
+            "{}.{}.{}",
+            "EduTokenChain",
+            "EduSessionToken",
+            "EduJoinerToHostNonce",
+            "ADRole",
+            "ClientIsEditorCapable",
+            "ClientEditorConnectionIntent",
+            "GameVersion",
+            "DeviceModel",
+            "DeviceOS",
+            "DefaultInputMode",
+            "GuiScale",
+            "LanguageCode",
+            "PlatformUserId",
+            "ThirdPartyName",
+            "PlatformType",
+            "DeviceId",
+            "PartyId",
+            "IsPartyLeader",
+            "Nonce"
+        ]
+    },
+    "0x142AC3ED0": {
+        "lines": 761,
+        "pages": 2,
+        "done": true,
+        "strings": [
+            "SelfSignedId",
+            "ClientRandomId",
+            "PlatformUserId",
+            "DeviceId",
+            "DefaultInputMode",
+            "ThirdPartyName",
+            "PlatformType",
+            "DeviceOS",
+            "Nonce",
+            "PrimaryPlayFabId"
+        ]
+    },
+    "0x144361720": {
+        "lines": 642,
+        "pages": 2,
+        "done": true,
+        "strings": [
+            "EmotePacketPayload",
+            "Actor Runtime Id",
+            "Emote Id",
+            "Xuid",
+            "PlatformId",
+            "Flags"
+        ]
+    },
+    "0x14A131240": {
+        "lines": 4239,
+        "pages": 9,
+        "done": true,
+        "strings": [
+            "SerializedPersonaPieceHandle",
+            "PieceId",
+            "PieceType",
+            "PackId",
+            "IsDefaultPiece",
+            "ProductId",
+            "SerializedSkin",
+            "CapeImageData",
+            "CapeID",
+            "FullID",
+            "ArmSize",
+            "SkinColor",
+            "PersonaPieces",
+            "PieceTintColors",
+            "IsPremium",
+            "IsPersona",
+            "IsPrimaryUser",
+            "OverridesPlayerAppearance",
+            "TrustedSkinFlag",
+            "ProfileHash"
+        ]
+    },
+    "0x14A0C45C0": {
+        "lines": 81,
+        "pages": 1,
+        "done": true,
+        "strings": [
+            "SkinImage",
+            "AnimatedTextureType",
+            "Frames",
+            "AnimationExpression"
+        ]
+    },
+    "0x147609490": {
+        "lines": 1329,
+        "pages": 3,
+        "done": true,
+        "strings": [
+            "personaProfile",
+            "personaProfileNotFound",
+            "personaProfile5",
+            "personaProfile1",
+            "personaProfileMultiplayer",
+            "personaProfileTemporary",
+            "personaProfile2",
+            "personaProfile3",
+            "personaProfile4",
+            "PersonaSlot",
+            "tint",
+            "none",
+            "new",
+            "old",
+            ":",
+            ",",
+            "ItemsEquipped",
+            "IsNew",
+            "Deleted",
+            "Saved",
+            "SaveState",
+            "ArmSize",
+            "BodySize",
+            "SkinId",
+            "Classic",
+            "Persona",
+            "SkinType",
+            "EmotesEquipped",
+            "TimeStamp"
+        ]
+    },
+    "0x143AF6BC0": {
+        "lines": 68,
+        "pages": 1,
+        "done": true,
+        "strings": [
+            "PlayerSkinPacketPayload",
+            "UUID",
+            "Localized New Skin Name",
+            "Localized Old Skin Name"
+        ]
+    },
+    "0x14435EC80": {
+        "lines": 125,
+        "pages": 1,
+        "done": true,
+        "strings": [
+            "Actor Runtime ID",
+            "Emote Id",
+            "Xuid",
+            "PlatformId",
+            "Flags"
+        ]
+    }
+}

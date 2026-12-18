@@ -1,0 +1,7128 @@
+[
+    {
+        "payload": "ServerboundStonecutterSetRecipePacket",
+        "payloadRaw": "ServerboundStonecutterSetRecipePacketPayload",
+        "payloadAddr": "0x150905bff",
+        "genFn": "sub_141f1eba0",
+        "fnAddr": "sub_141F1EBA0",
+        "size": 1170,
+        "pages": 1,
+        "insnLines": 284,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerboundStonecutterSetRecipePacketPayload",
+                "addr": "0x150905bff"
+            },
+            {
+                "s": "ServerboundStonecutterSetRecipePacketPa"
+            },
+            {
+                "s": "Container Id",
+                "addr": "0x15090bbcd"
+            },
+            {
+                "s": "Recipe Index",
+                "addr": "0x1507f2fcc"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_141FCA5A0",
+                "addr": "0x141fca5a0"
+            },
+            {
+                "fn": "sub_141FCCBD0",
+                "addr": "0x141fccbd0"
+            },
+            {
+                "fn": "sub_14061BEE0",
+                "addr": "0x14061bee0"
+            },
+            {
+                "fn": "sub_141FCD740",
+                "addr": "0x141fcd740"
+            },
+            {
+                "fn": "sub_141FCDBE0",
+                "addr": "0x141fcdbe0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141CD5F00",
+                "addr": "0x141cd5f00"
+            },
+            {
+                "fn": "sub_141FCDC10",
+                "addr": "0x141fcdc10"
+            },
+            {
+                "fn": "sub_141FCDE10",
+                "addr": "0x141fcde10"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_141FCE2A0",
+                "addr": "0x141fce2a0"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_141FCE400",
+                "addr": "0x141fce400"
+            },
+            {
+                "fn": "sub_141FCE600",
+                "addr": "0x141fce600"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "CodeBuilderSourcePacket",
+        "payloadRaw": "CodeBuilderSourcePacketPayload",
+        "payloadAddr": "0x150905e05",
+        "genFn": "sub_148980f00",
+        "fnAddr": "sub_148980F00",
+        "size": 1252,
+        "pages": 1,
+        "insnLines": 294,
+        "done": true,
+        "strings": [
+            {
+                "s": "CodeBuilderSourcePacketPayload",
+                "addr": "0x150905e05"
+            },
+            {
+                "s": "Operation",
+                "addr": "0x150878cb8"
+            },
+            {
+                "s": "Category",
+                "addr": "0x1507e9078"
+            },
+            {
+                "s": "CodeStatus",
+                "addr": "0x15081d81f"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E522F0",
+                "addr": "0x149e522f0"
+            },
+            {
+                "fn": "sub_149E517C0",
+                "addr": "0x149e517c0"
+            },
+            {
+                "fn": "sub_149E501E0",
+                "addr": "0x149e501e0"
+            },
+            {
+                "fn": "sub_148A57820",
+                "addr": "0x148a57820"
+            },
+            {
+                "fn": "sub_148A5A6A0",
+                "addr": "0x148a5a6a0"
+            },
+            {
+                "fn": "sub_148A5B210",
+                "addr": "0x148a5b210"
+            },
+            {
+                "fn": "sub_148A5E970",
+                "addr": "0x148a5e970"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_148A5E100",
+                "addr": "0x148a5e100"
+            },
+            {
+                "fn": "sub_148A5E9A0",
+                "addr": "0x148a5e9a0"
+            },
+            {
+                "fn": "sub_148A5EBA0",
+                "addr": "0x148a5eba0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_148A5F0F0",
+                "addr": "0x148a5f0f0"
+            },
+            {
+                "fn": "sub_148A62510",
+                "addr": "0x148a62510"
+            },
+            {
+                "fn": "sub_148A61CA0",
+                "addr": "0x148a61ca0"
+            },
+            {
+                "fn": "sub_148A62540",
+                "addr": "0x148a62540"
+            },
+            {
+                "fn": "sub_148A62740",
+                "addr": "0x148a62740"
+            },
+            {
+                "fn": "sub_148A65F60",
+                "addr": "0x148a65f60"
+            },
+            {
+                "fn": "sub_148A656F0",
+                "addr": "0x148a656f0"
+            },
+            {
+                "fn": "sub_148A65F90",
+                "addr": "0x148a65f90"
+            },
+            {
+                "fn": "sub_148A66190",
+                "addr": "0x148a66190"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ClientboundStonecutterSetRecipePacket",
+        "payloadRaw": "ClientboundStonecutterSetRecipePacketPayload",
+        "payloadAddr": "0x150905bd2",
+        "genFn": "sub_14896cf30",
+        "fnAddr": "sub_14896CF30",
+        "size": 1506,
+        "pages": 1,
+        "insnLines": 362,
+        "done": true,
+        "strings": [
+            {
+                "s": "ClientboundStonecutterSetRecipePacketPayload",
+                "addr": "0x150905bd2"
+            },
+            {
+                "s": "ClientboundStonecutterSetRecipePacketPa"
+            },
+            {
+                "s": "Player Id",
+                "addr": "0x15090bbb0"
+            },
+            {
+                "s": "Container Id",
+                "addr": "0x15090bbcd"
+            },
+            {
+                "s": "Recipe Index",
+                "addr": "0x1507f2fcc"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_148A242A0",
+                "addr": "0x148a242a0"
+            },
+            {
+                "fn": "sub_148A268F0",
+                "addr": "0x148a268f0"
+            },
+            {
+                "fn": "sub_148A27470",
+                "addr": "0x148a27470"
+            },
+            {
+                "fn": "sub_143BF14B0",
+                "addr": "0x143bf14b0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_143BCF8E0",
+                "addr": "0x143bcf8e0"
+            },
+            {
+                "fn": "sub_148A27910",
+                "addr": "0x148a27910"
+            },
+            {
+                "fn": "sub_148A27B10",
+                "addr": "0x148a27b10"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14365D290",
+                "addr": "0x14365d290"
+            },
+            {
+                "fn": "sub_141FCDBE0",
+                "addr": "0x141fcdbe0"
+            },
+            {
+                "fn": "sub_141CD5F00",
+                "addr": "0x141cd5f00"
+            },
+            {
+                "fn": "sub_148A27D40",
+                "addr": "0x148a27d40"
+            },
+            {
+                "fn": "sub_148A27F40",
+                "addr": "0x148a27f40"
+            },
+            {
+                "fn": "sub_148A280B0",
+                "addr": "0x148a280b0"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_148A28210",
+                "addr": "0x148a28210"
+            },
+            {
+                "fn": "sub_148A28410",
+                "addr": "0x148a28410"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "EmoteListPacket",
+        "payloadRaw": "EmoteListPacketPayload",
+        "payloadAddr": "0x150904cbd",
+        "genFn": "sub_14435e030",
+        "fnAddr": "sub_14435E030",
+        "size": 1678,
+        "pages": 1,
+        "insnLines": 461,
+        "done": true,
+        "strings": [
+            {
+                "s": "EmoteListPacketPayload",
+                "addr": "0x150904cbd"
+            },
+            {
+                "s": "Runtime id",
+                "addr": "0x1508f3ec7"
+            },
+            {
+                "s": "Emote piece ids",
+                "addr": "0x15083cd49"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_149C54120",
+                "addr": "0x149c54120"
+            },
+            {
+                "fn": "sub_144425370",
+                "addr": "0x144425370"
+            },
+            {
+                "fn": "sub_144428890",
+                "addr": "0x144428890"
+            },
+            {
+                "fn": "sub_144429450",
+                "addr": "0x144429450"
+            },
+            {
+                "fn": "sub_141FD2E70",
+                "addr": "0x141fd2e70"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141FD2B00",
+                "addr": "0x141fd2b00"
+            },
+            {
+                "fn": "sub_1444298F0",
+                "addr": "0x1444298f0"
+            },
+            {
+                "fn": "sub_144429AF0",
+                "addr": "0x144429af0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14442CAC0",
+                "addr": "0x14442cac0"
+            },
+            {
+                "fn": "sub_14442B950",
+                "addr": "0x14442b950"
+            },
+            {
+                "fn": "sub_14442CAF0",
+                "addr": "0x14442caf0"
+            },
+            {
+                "fn": "sub_14442CD60",
+                "addr": "0x14442cd60"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "LecternUpdatePacket",
+        "payloadRaw": "LecternUpdatePacketPayload",
+        "payloadAddr": "0x15090597e",
+        "genFn": "sub_1451f1530",
+        "fnAddr": "sub_1451F1530",
+        "size": 1722,
+        "pages": 1,
+        "insnLines": 449,
+        "done": true,
+        "strings": [
+            {
+                "s": "LecternUpdatePacketPayload",
+                "addr": "0x15090597e"
+            },
+            {
+                "s": "New page to show",
+                "addr": "0x1507f51b4"
+            },
+            {
+                "s": "Total Pages",
+                "addr": "0x15083a9aa"
+            },
+            {
+                "s": "Position of Lectern to update",
+                "addr": "0x1508ba7d3"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14527B600",
+                "addr": "0x14527b600"
+            },
+            {
+                "fn": "sub_14527E6E0",
+                "addr": "0x14527e6e0"
+            },
+            {
+                "fn": "sub_14527F290",
+                "addr": "0x14527f290"
+            },
+            {
+                "fn": "sub_14527F2A0",
+                "addr": "0x14527f2a0"
+            },
+            {
+                "fn": "sub_141FCDBE0",
+                "addr": "0x141fcdbe0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141CD5F00",
+                "addr": "0x141cd5f00"
+            },
+            {
+                "fn": "sub_14527F740",
+                "addr": "0x14527f740"
+            },
+            {
+                "fn": "sub_14527F940",
+                "addr": "0x14527f940"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14527FAB0",
+                "addr": "0x14527fab0"
+            },
+            {
+                "fn": "sub_14527FAC0",
+                "addr": "0x14527fac0"
+            },
+            {
+                "fn": "sub_14527FCC0",
+                "addr": "0x14527fcc0"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_14527FE30",
+                "addr": "0x14527fe30"
+            },
+            {
+                "fn": "sub_145280040",
+                "addr": "0x145280040"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "SetActorDataPacket",
+        "payloadRaw": "SetActorDataPacketPayload",
+        "payloadAddr": "0x150905feb",
+        "genFn": "sub_141f217b0",
+        "fnAddr": "sub_141F217B0",
+        "size": 1774,
+        "pages": 1,
+        "insnLines": 431,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetActorDataPacketPayload",
+                "addr": "0x150905feb"
+            },
+            {
+                "s": "Target Runtime ID",
+                "addr": "0x150b1ff12"
+            },
+            {
+                "s": "Actor Data",
+                "addr": "0x15091f550"
+            },
+            {
+                "s": "Tick"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_149C52440",
+                "addr": "0x149c52440"
+            },
+            {
+                "fn": "sub_14A12B680",
+                "addr": "0x14a12b680"
+            },
+            {
+                "fn": "sub_14A12AA90",
+                "addr": "0x14a12aa90"
+            },
+            {
+                "fn": "sub_141FCF000",
+                "addr": "0x141fcf000"
+            },
+            {
+                "fn": "sub_141FD1770",
+                "addr": "0x141fd1770"
+            },
+            {
+                "fn": "sub_141FD2340",
+                "addr": "0x141fd2340"
+            },
+            {
+                "fn": "sub_141FD2E70",
+                "addr": "0x141fd2e70"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141FD2B00",
+                "addr": "0x141fd2b00"
+            },
+            {
+                "fn": "sub_141FD2EA0",
+                "addr": "0x141fd2ea0"
+            },
+            {
+                "fn": "sub_141FD30A0",
+                "addr": "0x141fd30a0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_141FD3600",
+                "addr": "0x141fd3600"
+            },
+            {
+                "fn": "sub_141FD40E0",
+                "addr": "0x141fd40e0"
+            },
+            {
+                "fn": "sub_141FD3D10",
+                "addr": "0x141fd3d10"
+            },
+            {
+                "fn": "sub_141FD4110",
+                "addr": "0x141fd4110"
+            },
+            {
+                "fn": "sub_141FD4330",
+                "addr": "0x141fd4330"
+            },
+            {
+                "fn": "sub_141FD52A0",
+                "addr": "0x141fd52a0"
+            },
+            {
+                "fn": "sub_141FD4ED0",
+                "addr": "0x141fd4ed0"
+            },
+            {
+                "fn": "sub_141FD52D0",
+                "addr": "0x141fd52d0"
+            },
+            {
+                "fn": "sub_141FD5580",
+                "addr": "0x141fd5580"
+            },
+            {
+                "fn": "sub_141FD6180",
+                "addr": "0x141fd6180"
+            },
+            {
+                "fn": "sub_141FD5E10",
+                "addr": "0x141fd5e10"
+            },
+            {
+                "fn": "sub_141FD61B0",
+                "addr": "0x141fd61b0"
+            },
+            {
+                "fn": "sub_141FD63C0",
+                "addr": "0x141fd63c0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "UpdateBlockPacket",
+        "payloadRaw": "UpdateBlockPacketPayload",
+        "payloadAddr": "0x1509057e8",
+        "genFn": "sub_14609f880",
+        "fnAddr": "sub_14609F880",
+        "size": 1804,
+        "pages": 1,
+        "insnLines": 470,
+        "done": true,
+        "strings": [
+            {
+                "s": "UpdateBlockPacketPayload",
+                "addr": "0x1509057e8"
+            },
+            {
+                "s": "Block Position",
+                "addr": "0x150872230"
+            },
+            {
+                "s": "Block Runtime ID",
+                "addr": "0x150b1ff5e"
+            },
+            {
+                "s": "Flags",
+                "addr": "0x1508341cb"
+            },
+            {
+                "s": "Layer",
+                "addr": "0x150848cf5"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14618CB60",
+                "addr": "0x14618cb60"
+            },
+            {
+                "fn": "sub_14618FA60",
+                "addr": "0x14618fa60"
+            },
+            {
+                "fn": "sub_146190620",
+                "addr": "0x146190620"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_146190AC0",
+                "addr": "0x146190ac0"
+            },
+            {
+                "fn": "sub_146190CD0",
+                "addr": "0x146190cd0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_146190F00",
+                "addr": "0x146190f00"
+            },
+            {
+                "fn": "sub_146191100",
+                "addr": "0x146191100"
+            },
+            {
+                "fn": "sub_146191340",
+                "addr": "0x146191340"
+            },
+            {
+                "fn": "sub_141E3A650",
+                "addr": "0x141e3a650"
+            },
+            {
+                "fn": "sub_1461914A0",
+                "addr": "0x1461914a0"
+            },
+            {
+                "fn": "sub_1461916A0",
+                "addr": "0x1461916a0"
+            },
+            {
+                "fn": "sub_146191810",
+                "addr": "0x146191810"
+            },
+            {
+                "fn": "sub_146191A10",
+                "addr": "0x146191a10"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "PlayerActionPacket",
+        "payloadRaw": "PlayerActionPacketPayload",
+        "payloadAddr": "0x150905620",
+        "genFn": "sub_143abf820",
+        "fnAddr": "sub_143ABF820",
+        "size": 1822,
+        "pages": 1,
+        "insnLines": 472,
+        "done": true,
+        "strings": [
+            {
+                "s": "PlayerActionPacketPayload",
+                "addr": "0x150905620"
+            },
+            {
+                "s": "Player Runtime ID",
+                "addr": "0x150b1ff3c"
+            },
+            {
+                "s": "Action",
+                "addr": "0x1508766ed"
+            },
+            {
+                "s": "Block Position",
+                "addr": "0x150872230"
+            },
+            {
+                "s": "Result Pos",
+                "addr": "0x150829ba9"
+            },
+            {
+                "s": "Face",
+                "addr": "0x1508eafb3"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14A201990",
+                "addr": "0x14a201990"
+            },
+            {
+                "fn": "sub_143B80CF0",
+                "addr": "0x143b80cf0"
+            },
+            {
+                "fn": "sub_143B83CC0",
+                "addr": "0x143b83cc0"
+            },
+            {
+                "fn": "sub_143B84880",
+                "addr": "0x143b84880"
+            },
+            {
+                "fn": "sub_141FD2E70",
+                "addr": "0x141fd2e70"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141FD2B00",
+                "addr": "0x141fd2b00"
+            },
+            {
+                "fn": "sub_143B84D20",
+                "addr": "0x143b84d20"
+            },
+            {
+                "fn": "sub_143B84F30",
+                "addr": "0x143b84f30"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_143B88420",
+                "addr": "0x143b88420"
+            },
+            {
+                "fn": "sub_143B87BB0",
+                "addr": "0x143b87bb0"
+            },
+            {
+                "fn": "sub_143B88450",
+                "addr": "0x143b88450"
+            },
+            {
+                "fn": "sub_143B88650",
+                "addr": "0x143b88650"
+            },
+            {
+                "fn": "sub_143B88BB0",
+                "addr": "0x143b88bb0"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_143B88D10",
+                "addr": "0x143b88d10"
+            },
+            {
+                "fn": "sub_143B88F20",
+                "addr": "0x143b88f20"
+            },
+            {
+                "fn": "sub_143B89150",
+                "addr": "0x143b89150"
+            },
+            {
+                "fn": "sub_143B89360",
+                "addr": "0x143b89360"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_143B895A0",
+                "addr": "0x143b895a0"
+            },
+            {
+                "fn": "sub_143B897A0",
+                "addr": "0x143b897a0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "DisconnectPacket",
+        "payloadRaw": "DisconnectPacketPayload",
+        "payloadAddr": "0x15090506c",
+        "genFn": "sub_144352d80",
+        "fnAddr": "sub_144352D80",
+        "size": 1857,
+        "pages": 2,
+        "insnLines": 518,
+        "done": true,
+        "strings": [
+            {
+                "s": "DisconnectPacketMessages",
+                "addr": "0x15083a72f"
+            },
+            {
+                "s": "Message",
+                "addr": "0x1508df1f1"
+            },
+            {
+                "s": "Filtered Message",
+                "addr": "0x1508df1be"
+            },
+            {
+                "s": "DisconnectPacketPayload",
+                "addr": "0x15090506c"
+            },
+            {
+                "s": "Reason",
+                "addr": "0x15086df0d"
+            },
+            {
+                "s": "Messages",
+                "addr": "0x15083a839"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_140E19790",
+                "addr": "0x140e19790"
+            },
+            {
+                "fn": "sub_14440B8A0",
+                "addr": "0x14440b8a0"
+            },
+            {
+                "fn": "sub_14440BFE0",
+                "addr": "0x14440bfe0"
+            },
+            {
+                "fn": "sub_14440CBC0",
+                "addr": "0x14440cbc0"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_14440D060",
+                "addr": "0x14440d060"
+            },
+            {
+                "fn": "sub_14440D2C0",
+                "addr": "0x14440d2c0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14440D4F0",
+                "addr": "0x14440d4f0"
+            },
+            {
+                "fn": "sub_14440D750",
+                "addr": "0x14440d750"
+            },
+            {
+                "fn": "sub_1444090B0",
+                "addr": "0x1444090b0"
+            },
+            {
+                "fn": "sub_14440D990",
+                "addr": "0x14440d990"
+            },
+            {
+                "fn": "sub_14440E560",
+                "addr": "0x14440e560"
+            },
+            {
+                "fn": "sub_1409C58A0",
+                "addr": "0x1409c58a0"
+            },
+            {
+                "fn": "sub_1409C42A0",
+                "addr": "0x1409c42a0"
+            },
+            {
+                "fn": "sub_14440EA00",
+                "addr": "0x14440ea00"
+            },
+            {
+                "fn": "sub_14440EC00",
+                "addr": "0x14440ec00"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_1444136E0",
+                "addr": "0x1444136e0"
+            },
+            {
+                "fn": "sub_144412B40",
+                "addr": "0x144412b40"
+            },
+            {
+                "fn": "sub_144413710",
+                "addr": "0x144413710"
+            },
+            {
+                "fn": "sub_1444139C0",
+                "addr": "0x1444139c0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "NetworkChunkPublisherUpdatePacket",
+        "payloadRaw": "NetworkChunkPublisherUpdatePacketPayload",
+        "payloadAddr": "0x150905955",
+        "genFn": "sub_143a873c0",
+        "fnAddr": "sub_143A873C0",
+        "size": 1949,
+        "pages": 2,
+        "insnLines": 540,
+        "done": true,
+        "strings": [
+            {
+                "s": "NetworkChunkPublisherUpdatePacketPayload",
+                "addr": "0x150905955"
+            },
+            {
+                "s": "NetworkChunkPublisherUpdatePacketPayloa"
+            },
+            {
+                "s": "New radius for view",
+                "addr": "0x1507f5c83"
+            },
+            {
+                "s": "Server Built Chunks List",
+                "addr": "0x150800d89"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_149EC2F20",
+                "addr": "0x149ec2f20"
+            },
+            {
+                "fn": "sub_143B07C60",
+                "addr": "0x143b07c60"
+            },
+            {
+                "fn": "sub_143B0B220",
+                "addr": "0x143b0b220"
+            },
+            {
+                "fn": "sub_143B0BDE0",
+                "addr": "0x143b0bde0"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_143B0C280",
+                "addr": "0x143b0c280"
+            },
+            {
+                "fn": "sub_143B0C490",
+                "addr": "0x143b0c490"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_143B0C6C0",
+                "addr": "0x143b0c6c0"
+            },
+            {
+                "fn": "sub_143B0C8C0",
+                "addr": "0x143b0c8c0"
+            },
+            {
+                "fn": "sub_143B0CB00",
+                "addr": "0x143b0cb00"
+            },
+            {
+                "fn": "sub_143B10330",
+                "addr": "0x143b10330"
+            },
+            {
+                "fn": "sub_143B0F340",
+                "addr": "0x143b0f340"
+            },
+            {
+                "fn": "sub_143B10360",
+                "addr": "0x143b10360"
+            },
+            {
+                "fn": "sub_143B106A0",
+                "addr": "0x143b106a0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_141AA0B50",
+                "addr": "0x141aa0b50"
+            }
+        ]
+    },
+    {
+        "payload": "RequestPermissionsPacket",
+        "payloadRaw": "RequestPermissionsPacketPayload",
+        "payloadAddr": "0x150905295",
+        "genFn": "sub_146c81e20",
+        "fnAddr": "sub_146C81E20",
+        "size": 1992,
+        "pages": 2,
+        "insnLines": 523,
+        "done": true,
+        "strings": [
+            {
+                "s": "RequestPermissionsPacketPayload",
+                "addr": "0x150905295"
+            },
+            {
+                "s": "Target Player Id's Raw ID",
+                "addr": "0x150b1fb7b"
+            },
+            {
+                "s": "Player Permission Level",
+                "addr": "0x15089254b"
+            },
+            {
+                "s": "Custom Permission Flags",
+                "addr": "0x1508341ac"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A20A450",
+                "addr": "0x14a20a450"
+            },
+            {
+                "fn": "sub_146D563C0",
+                "addr": "0x146d563c0"
+            },
+            {
+                "fn": "sub_146D59270",
+                "addr": "0x146d59270"
+            },
+            {
+                "fn": "sub_140117F40",
+                "addr": "0x140117f40"
+            },
+            {
+                "fn": "sub_146D59DF0",
+                "addr": "0x146d59df0"
+            },
+            {
+                "fn": "sub_142D15D80",
+                "addr": "0x142d15d80"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141F362F0",
+                "addr": "0x141f362f0"
+            },
+            {
+                "fn": "sub_146D5A290",
+                "addr": "0x146d5a290"
+            },
+            {
+                "fn": "sub_146D5A490",
+                "addr": "0x146d5a490"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14365D290",
+                "addr": "0x14365d290"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_146D5A600",
+                "addr": "0x146d5a600"
+            },
+            {
+                "fn": "sub_146D5A800",
+                "addr": "0x146d5a800"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_142293D30",
+                "addr": "0x142293d30"
+            },
+            {
+                "fn": "sub_142293990",
+                "addr": "0x142293990"
+            },
+            {
+                "fn": "sub_146D5A970",
+                "addr": "0x146d5a970"
+            },
+            {
+                "fn": "sub_146D5AB80",
+                "addr": "0x146d5ab80"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ContainerOpenPacket",
+        "payloadRaw": "ContainerOpenPacketPayload",
+        "payloadAddr": "0x1509056d4",
+        "genFn": "sub_148998ed0",
+        "fnAddr": "sub_148998ED0",
+        "size": 2051,
+        "pages": 2,
+        "insnLines": 537,
+        "done": true,
+        "strings": [
+            {
+                "s": "ContainerOpenPacketPayload",
+                "addr": "0x1509056d4"
+            },
+            {
+                "s": "Container Id",
+                "addr": "0x15090bbcd"
+            },
+            {
+                "s": "Container Type",
+                "addr": "0x1508c6397"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            },
+            {
+                "s": "Target Actor ID",
+                "addr": "0x150b1fcc7"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E66E50",
+                "addr": "0x149e66e50"
+            },
+            {
+                "fn": "sub_149E68ED0",
+                "addr": "0x149e68ed0"
+            },
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_148A95240",
+                "addr": "0x148a95240"
+            },
+            {
+                "fn": "sub_148A98170",
+                "addr": "0x148a98170"
+            },
+            {
+                "fn": "sub_14061BEE0",
+                "addr": "0x14061bee0"
+            },
+            {
+                "fn": "sub_148A98D30",
+                "addr": "0x148a98d30"
+            },
+            {
+                "fn": "sub_141FCDBE0",
+                "addr": "0x141fcdbe0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141CD5F00",
+                "addr": "0x141cd5f00"
+            },
+            {
+                "fn": "sub_148A991D0",
+                "addr": "0x148a991d0"
+            },
+            {
+                "fn": "sub_148A993D0",
+                "addr": "0x148a993d0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14061BEF0",
+                "addr": "0x14061bef0"
+            },
+            {
+                "fn": "sub_148A99540",
+                "addr": "0x148a99540"
+            },
+            {
+                "fn": "sub_148A99740",
+                "addr": "0x148a99740"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_148A998B0",
+                "addr": "0x148a998b0"
+            },
+            {
+                "fn": "sub_148A99AC0",
+                "addr": "0x148a99ac0"
+            },
+            {
+                "fn": "sub_143BF14B0",
+                "addr": "0x143bf14b0"
+            },
+            {
+                "fn": "sub_143BCF8E0",
+                "addr": "0x143bcf8e0"
+            },
+            {
+                "fn": "sub_148A99D00",
+                "addr": "0x148a99d00"
+            },
+            {
+                "fn": "sub_148A99F10",
+                "addr": "0x148a99f10"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "JigsawStructureDataPacket",
+        "payloadRaw": "JigsawStructureDataPacketPayload",
+        "payloadAddr": "0x150906074",
+        "genFn": "sub_1451e8f60",
+        "fnAddr": "sub_1451E8F60",
+        "size": 2097,
+        "pages": 2,
+        "insnLines": 505,
+        "done": true,
+        "strings": [
+            {
+                "s": "JigsawStructureDataPacketPayload",
+                "addr": "0x150906074"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149ECD650",
+                "addr": "0x149ecd650"
+            },
+            {
+                "fn": "sub_145263550",
+                "addr": "0x145263550"
+            },
+            {
+                "fn": "sub_145271050",
+                "addr": "0x145271050"
+            },
+            {
+                "fn": "sub_145271CA0",
+                "addr": "0x145271ca0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_1443B9860",
+                "addr": "0x1443b9860"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_142355E50",
+                "addr": "0x142355e50"
+            },
+            {
+                "fn": "sub_145271CB0",
+                "addr": "0x145271cb0"
+            },
+            {
+                "fn": "sub_145271EA0",
+                "addr": "0x145271ea0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_1452634B0",
+                "addr": "0x1452634b0"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            }
+        ]
+    },
+    {
+        "payload": "InventorySlotPacket",
+        "payloadRaw": "InventorySlotPacketPayload",
+        "payloadAddr": "0x150904e52",
+        "genFn": "sub_1443935d0",
+        "fnAddr": "sub_1443935D0",
+        "size": 2218,
+        "pages": 2,
+        "insnLines": 544,
+        "done": true,
+        "strings": [
+            {
+                "s": "InventorySlotPacketPayload",
+                "addr": "0x150904e52"
+            },
+            {
+                "s": "Container Id",
+                "addr": "0x15090bbcd"
+            },
+            {
+                "s": "Slot",
+                "addr": "0x150805d2a"
+            },
+            {
+                "s": "Storage Item",
+                "addr": "0x15088d680"
+            },
+            {
+                "s": "Item",
+                "addr": "0x15088d695"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A1271E0",
+                "addr": "0x14a1271e0"
+            },
+            {
+                "fn": "sub_149EE90E0",
+                "addr": "0x149ee90e0"
+            },
+            {
+                "fn": "sub_149E66E50",
+                "addr": "0x149e66e50"
+            },
+            {
+                "fn": "sub_144488000",
+                "addr": "0x144488000"
+            },
+            {
+                "fn": "sub_14448ACF0",
+                "addr": "0x14448acf0"
+            },
+            {
+                "fn": "sub_14061BEE0",
+                "addr": "0x14061bee0"
+            },
+            {
+                "fn": "sub_14448B900",
+                "addr": "0x14448b900"
+            },
+            {
+                "fn": "sub_141FCDBE0",
+                "addr": "0x141fcdbe0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141CD5F00",
+                "addr": "0x141cd5f00"
+            },
+            {
+                "fn": "sub_14448BDA0",
+                "addr": "0x14448bda0"
+            },
+            {
+                "fn": "sub_14448BFA0",
+                "addr": "0x14448bfa0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14448C110",
+                "addr": "0x14448c110"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_14448C270",
+                "addr": "0x14448c270"
+            },
+            {
+                "fn": "sub_14448C470",
+                "addr": "0x14448c470"
+            },
+            {
+                "fn": "sub_14448D2D0",
+                "addr": "0x14448d2d0"
+            },
+            {
+                "fn": "sub_14448CF20",
+                "addr": "0x14448cf20"
+            },
+            {
+                "fn": "sub_14448D300",
+                "addr": "0x14448d300"
+            },
+            {
+                "fn": "sub_14448D510",
+                "addr": "0x14448d510"
+            },
+            {
+                "fn": "sub_14448E950",
+                "addr": "0x14448e950"
+            },
+            {
+                "fn": "sub_14448E570",
+                "addr": "0x14448e570"
+            },
+            {
+                "fn": "sub_14448E980",
+                "addr": "0x14448e980"
+            },
+            {
+                "fn": "sub_14448EC00",
+                "addr": "0x14448ec00"
+            },
+            {
+                "fn": "sub_144486930",
+                "addr": "0x144486930"
+            },
+            {
+                "fn": "sub_144482420",
+                "addr": "0x144482420"
+            },
+            {
+                "fn": "sub_14448F170",
+                "addr": "0x14448f170"
+            },
+            {
+                "fn": "sub_14448F530",
+                "addr": "0x14448f530"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "SubChunkRequestPacket",
+        "payloadRaw": "SubChunkRequestPacketPayload",
+        "payloadAddr": "0x150904d8a",
+        "genFn": "sub_146062ad0",
+        "fnAddr": "sub_146062AD0",
+        "size": 2227,
+        "pages": 2,
+        "insnLines": 599,
+        "done": true,
+        "strings": [
+            {
+                "s": "SubChunkPosOffset",
+                "addr": "0x15081578d"
+            },
+            {
+                "s": "Subchunk Offset X",
+                "addr": "0x150b1731d"
+            },
+            {
+                "s": "Subchunk Offset Y",
+                "addr": "0x150b16912"
+            },
+            {
+                "s": "Subchunk Offset Z",
+                "addr": "0x150b15dc5"
+            },
+            {
+                "s": "SubChunkRequestPacketPayload",
+                "addr": "0x150904d8a"
+            },
+            {
+                "s": "Dimension Type",
+                "addr": "0x1508c647b"
+            },
+            {
+                "s": "SubChunk Position Offset List",
+                "addr": "0x150800d58"
+            },
+            {
+                "s": "Center Pos",
+                "addr": "0x150829bb4"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149ED5E00",
+                "addr": "0x149ed5e00"
+            },
+            {
+                "fn": "sub_1460D7AE0",
+                "addr": "0x1460d7ae0"
+            },
+            {
+                "fn": "sub_1460D8030",
+                "addr": "0x1460d8030"
+            },
+            {
+                "fn": "sub_1460D8BA0",
+                "addr": "0x1460d8ba0"
+            },
+            {
+                "fn": "sub_1460D9620",
+                "addr": "0x1460d9620"
+            },
+            {
+                "fn": "sub_1460D9C10",
+                "addr": "0x1460d9c10"
+            },
+            {
+                "fn": "sub_149C4A240",
+                "addr": "0x149c4a240"
+            },
+            {
+                "fn": "sub_1460ED5A0",
+                "addr": "0x1460ed5a0"
+            },
+            {
+                "fn": "sub_1460F0070",
+                "addr": "0x1460f0070"
+            },
+            {
+                "fn": "sub_1460F0C50",
+                "addr": "0x1460f0c50"
+            },
+            {
+                "fn": "sub_1443AED30",
+                "addr": "0x1443aed30"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_1443AE9B0",
+                "addr": "0x1443ae9b0"
+            },
+            {
+                "fn": "sub_1460F10F0",
+                "addr": "0x1460f10f0"
+            },
+            {
+                "fn": "sub_1460F12F0",
+                "addr": "0x1460f12f0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1460F46C0",
+                "addr": "0x1460f46c0"
+            },
+            {
+                "fn": "sub_1460F34B0",
+                "addr": "0x1460f34b0"
+            },
+            {
+                "fn": "sub_1460F46F0",
+                "addr": "0x1460f46f0"
+            },
+            {
+                "fn": "sub_1460F4A40",
+                "addr": "0x1460f4a40"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_1460E7E40",
+                "addr": "0x1460e7e40"
+            },
+            {
+                "fn": "sub_1460E7A70",
+                "addr": "0x1460e7a70"
+            },
+            {
+                "fn": "sub_1460F4FB0",
+                "addr": "0x1460f4fb0"
+            },
+            {
+                "fn": "sub_1460F51C0",
+                "addr": "0x1460f51c0"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "SetDisplayObjectivePacket",
+        "payloadRaw": "SetDisplayObjectivePacketPayload",
+        "payloadAddr": "0x1509058ad",
+        "genFn": "sub_141f343f0",
+        "fnAddr": "sub_141F343F0",
+        "size": 2282,
+        "pages": 2,
+        "insnLines": 618,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetDisplayObjectivePacketPayload",
+                "addr": "0x1509058ad"
+            },
+            {
+                "s": "DisplaySlotName",
+                "addr": "0x1508cf973"
+            },
+            {
+                "s": "ObjectiveName",
+                "addr": "0x1508d00d0"
+            },
+            {
+                "s": "ObjectiveDisplayName",
+                "addr": "0x1508cf784"
+            },
+            {
+                "s": "CriteriaName",
+                "addr": "0x1508d059e"
+            },
+            {
+                "s": "SortOrder",
+                "addr": "0x150854a71"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A1FE030",
+                "addr": "0x14a1fe030"
+            },
+            {
+                "fn": "sub_141FF39B0",
+                "addr": "0x141ff39b0"
+            },
+            {
+                "fn": "sub_141FF6CB0",
+                "addr": "0x141ff6cb0"
+            },
+            {
+                "fn": "sub_141FF78C0",
+                "addr": "0x141ff78c0"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_141FF7D60",
+                "addr": "0x141ff7d60"
+            },
+            {
+                "fn": "sub_141FF7FC0",
+                "addr": "0x141ff7fc0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_141FF81F0",
+                "addr": "0x141ff81f0"
+            },
+            {
+                "fn": "sub_141FF8450",
+                "addr": "0x141ff8450"
+            },
+            {
+                "fn": "sub_141FF8690",
+                "addr": "0x141ff8690"
+            },
+            {
+                "fn": "sub_141FF88F0",
+                "addr": "0x141ff88f0"
+            },
+            {
+                "fn": "sub_141FF8B30",
+                "addr": "0x141ff8b30"
+            },
+            {
+                "fn": "sub_141FF8D90",
+                "addr": "0x141ff8d90"
+            },
+            {
+                "fn": "sub_141FF8FD0",
+                "addr": "0x141ff8fd0"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_141FF8FE0",
+                "addr": "0x141ff8fe0"
+            },
+            {
+                "fn": "sub_141FF91E0",
+                "addr": "0x141ff91e0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "SetDifficultyPacket",
+        "payloadRaw": "SetDifficultyPacketPayload",
+        "payloadAddr": "0x150904b4b",
+        "genFn": "sub_141f30330",
+        "fnAddr": "sub_141F30330",
+        "size": 2283,
+        "pages": 2,
+        "insnLines": 572,
+        "done": true,
+        "strings": [
+            {
+                "s": "SetDifficultyPacketPayload",
+                "addr": "0x150904b4b"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E7D490",
+                "addr": "0x149e7d490"
+            },
+            {
+                "fn": "sub_141FEF3D0",
+                "addr": "0x141fef3d0"
+            },
+            {
+                "fn": "sub_141FF22F0",
+                "addr": "0x141ff22f0"
+            },
+            {
+                "fn": "sub_1407875E0",
+                "addr": "0x1407875e0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_141FF2E60",
+                "addr": "0x141ff2e60"
+            },
+            {
+                "fn": "sub_141FF3060",
+                "addr": "0x141ff3060"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_141FEF330",
+                "addr": "0x141fef330"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            }
+        ]
+    },
+    {
+        "payload": "SubChunkPacket",
+        "payloadRaw": "SubChunkPacketPayload",
+        "payloadAddr": "0x1509057d2",
+        "genFn": "sub_14605a910",
+        "fnAddr": "sub_14605A910",
+        "size": 2311,
+        "pages": 2,
+        "insnLines": 615,
+        "done": true,
+        "strings": [
+            {
+                "s": "SubChunkPacketPayload",
+                "addr": "0x1509057d2"
+            },
+            {
+                "s": "Cache Enabled",
+                "addr": "0x150900195"
+            },
+            {
+                "s": "Dimension Type",
+                "addr": "0x1508c647b"
+            },
+            {
+                "s": "Center Pos",
+                "addr": "0x150829bb4"
+            },
+            {
+                "s": "SubChunk Data",
+                "addr": "0x15091f5d2"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149ED5E00",
+                "addr": "0x149ed5e00"
+            },
+            {
+                "fn": "sub_149C4A240",
+                "addr": "0x149c4a240"
+            },
+            {
+                "fn": "sub_14605BFF0",
+                "addr": "0x14605bff0"
+            },
+            {
+                "fn": "sub_1460D5120",
+                "addr": "0x1460d5120"
+            },
+            {
+                "fn": "sub_1460E5D80",
+                "addr": "0x1460e5d80"
+            },
+            {
+                "fn": "sub_1460E6960",
+                "addr": "0x1460e6960"
+            },
+            {
+                "fn": "sub_1409B7690",
+                "addr": "0x1409b7690"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_1409B72E0",
+                "addr": "0x1409b72e0"
+            },
+            {
+                "fn": "sub_1460E6E00",
+                "addr": "0x1460e6e00"
+            },
+            {
+                "fn": "sub_1460E7000",
+                "addr": "0x1460e7000"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1443AED30",
+                "addr": "0x1443aed30"
+            },
+            {
+                "fn": "sub_1443AE9B0",
+                "addr": "0x1443ae9b0"
+            },
+            {
+                "fn": "sub_1460E7230",
+                "addr": "0x1460e7230"
+            },
+            {
+                "fn": "sub_1460E7430",
+                "addr": "0x1460e7430"
+            },
+            {
+                "fn": "sub_1460E7E40",
+                "addr": "0x1460e7e40"
+            },
+            {
+                "fn": "sub_1460E7A70",
+                "addr": "0x1460e7a70"
+            },
+            {
+                "fn": "sub_1460E7E70",
+                "addr": "0x1460e7e70"
+            },
+            {
+                "fn": "sub_1460E8080",
+                "addr": "0x1460e8080"
+            },
+            {
+                "fn": "sub_1460EC550",
+                "addr": "0x1460ec550"
+            },
+            {
+                "fn": "sub_1460EAC30",
+                "addr": "0x1460eac30"
+            },
+            {
+                "fn": "sub_1460EC580",
+                "addr": "0x1460ec580"
+            },
+            {
+                "fn": "sub_1460EC7F0",
+                "addr": "0x1460ec7f0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "EmotePacket",
+        "payloadRaw": "EmotePacketPayload",
+        "payloadAddr": "0x150905904",
+        "genFn": "sub_144361720",
+        "fnAddr": "sub_144361720",
+        "size": 2338,
+        "pages": 2,
+        "insnLines": 642,
+        "done": true,
+        "strings": [
+            {
+                "s": "EmotePacketPayload",
+                "addr": "0x150905904"
+            },
+            {
+                "s": "Actor Runtime Id",
+                "addr": "0x15090bd38"
+            },
+            {
+                "s": "Emote Id",
+                "addr": "0x15090bd12"
+            },
+            {
+                "s": "Xuid",
+                "addr": "0x1508f237b"
+            },
+            {
+                "s": "PlatformId",
+                "addr": "0x15090a717"
+            },
+            {
+                "s": "Flags",
+                "addr": "0x1508341cb"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_14442E310",
+                "addr": "0x14442e310"
+            },
+            {
+                "fn": "sub_144431630",
+                "addr": "0x144431630"
+            },
+            {
+                "fn": "sub_144432230",
+                "addr": "0x144432230"
+            },
+            {
+                "fn": "sub_141FD2E70",
+                "addr": "0x141fd2e70"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141FD2B00",
+                "addr": "0x141fd2b00"
+            },
+            {
+                "fn": "sub_1444326D0",
+                "addr": "0x1444326d0"
+            },
+            {
+                "fn": "sub_1444328D0",
+                "addr": "0x1444328d0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_144432B00",
+                "addr": "0x144432b00"
+            },
+            {
+                "fn": "sub_144432D60",
+                "addr": "0x144432d60"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_144432FA0",
+                "addr": "0x144432fa0"
+            },
+            {
+                "fn": "sub_1444331A0",
+                "addr": "0x1444331a0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_1444333E0",
+                "addr": "0x1444333e0"
+            },
+            {
+                "fn": "sub_144433640",
+                "addr": "0x144433640"
+            },
+            {
+                "fn": "sub_144433880",
+                "addr": "0x144433880"
+            },
+            {
+                "fn": "sub_144433AE0",
+                "addr": "0x144433ae0"
+            },
+            {
+                "fn": "sub_141FCDBE0",
+                "addr": "0x141fcdbe0"
+            },
+            {
+                "fn": "sub_141CD5F00",
+                "addr": "0x141cd5f00"
+            },
+            {
+                "fn": "sub_144433D20",
+                "addr": "0x144433d20"
+            },
+            {
+                "fn": "sub_144433F20",
+                "addr": "0x144433f20"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ChangeMobPropertyPacket",
+        "payloadRaw": "ChangeMobPropertyPacketPayload",
+        "payloadAddr": "0x150904b2c",
+        "genFn": "sub_146ef6780",
+        "fnAddr": "sub_146EF6780",
+        "size": 2348,
+        "pages": 2,
+        "insnLines": 629,
+        "done": true,
+        "strings": [
+            {
+                "s": "ChangeMobPropertyPacketPayload",
+                "addr": "0x150904b2c"
+            },
+            {
+                "s": "Actor Id",
+                "addr": "0x15090bba7"
+            },
+            {
+                "s": "Property Name",
+                "addr": "0x1508d060a"
+            },
+            {
+                "s": "BoolComponent Value",
+                "addr": "0x1508b4eac"
+            },
+            {
+                "s": "StringComponent Value",
+                "addr": "0x1508b4ec0"
+            },
+            {
+                "s": "IntComponent Value",
+                "addr": "0x1508b4e84"
+            },
+            {
+                "s": "FloatComponent Value",
+                "addr": "0x1508b4e97"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C4400",
+                "addr": "0x14a0c4400"
+            },
+            {
+                "fn": "sub_146F939E0",
+                "addr": "0x146f939e0"
+            },
+            {
+                "fn": "sub_146F96A50",
+                "addr": "0x146f96a50"
+            },
+            {
+                "fn": "sub_146F97640",
+                "addr": "0x146f97640"
+            },
+            {
+                "fn": "sub_143BF14B0",
+                "addr": "0x143bf14b0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_143BCF8E0",
+                "addr": "0x143bcf8e0"
+            },
+            {
+                "fn": "sub_146F97AE0",
+                "addr": "0x146f97ae0"
+            },
+            {
+                "fn": "sub_146F97CF0",
+                "addr": "0x146f97cf0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_146F97F30",
+                "addr": "0x146f97f30"
+            },
+            {
+                "fn": "sub_146F98190",
+                "addr": "0x146f98190"
+            },
+            {
+                "fn": "sub_1409B7690",
+                "addr": "0x1409b7690"
+            },
+            {
+                "fn": "sub_1409B72E0",
+                "addr": "0x1409b72e0"
+            },
+            {
+                "fn": "sub_146F983C0",
+                "addr": "0x146f983c0"
+            },
+            {
+                "fn": "sub_146F985C0",
+                "addr": "0x146f985c0"
+            },
+            {
+                "fn": "sub_146F98800",
+                "addr": "0x146f98800"
+            },
+            {
+                "fn": "sub_146F98A60",
+                "addr": "0x146f98a60"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_146F98CA0",
+                "addr": "0x146f98ca0"
+            },
+            {
+                "fn": "sub_146F98EA0",
+                "addr": "0x146f98ea0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_141AB54E0",
+                "addr": "0x141ab54e0"
+            },
+            {
+                "fn": "sub_141AB5140",
+                "addr": "0x141ab5140"
+            },
+            {
+                "fn": "sub_146F990E0",
+                "addr": "0x146f990e0"
+            },
+            {
+                "fn": "sub_146F992F0",
+                "addr": "0x146f992f0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "InventoryContentPacket",
+        "payloadRaw": "InventoryContentPacketPayload",
+        "payloadAddr": "0x150904f20",
+        "genFn": "sub_14438db20",
+        "fnAddr": "sub_14438DB20",
+        "size": 2350,
+        "pages": 2,
+        "insnLines": 607,
+        "done": true,
+        "strings": [
+            {
+                "s": "InventoryContentPacketPayload",
+                "addr": "0x150904f20"
+            },
+            {
+                "s": "Container Id",
+                "addr": "0x15090bbcd"
+            },
+            {
+                "s": "Slots"
+            },
+            {
+                "s": "Storage Item",
+                "addr": "0x15088d680"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A1271E0",
+                "addr": "0x14a1271e0"
+            },
+            {
+                "fn": "sub_149EE90E0",
+                "addr": "0x149ee90e0"
+            },
+            {
+                "fn": "sub_149E66E50",
+                "addr": "0x149e66e50"
+            },
+            {
+                "fn": "sub_14447B2E0",
+                "addr": "0x14447b2e0"
+            },
+            {
+                "fn": "sub_14447F040",
+                "addr": "0x14447f040"
+            },
+            {
+                "fn": "sub_14061BEE0",
+                "addr": "0x14061bee0"
+            },
+            {
+                "fn": "sub_14447FC30",
+                "addr": "0x14447fc30"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_1444800D0",
+                "addr": "0x1444800d0"
+            },
+            {
+                "fn": "sub_1444802D0",
+                "addr": "0x1444802d0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_144480440",
+                "addr": "0x144480440"
+            },
+            {
+                "fn": "sub_1444852E0",
+                "addr": "0x1444852e0"
+            },
+            {
+                "fn": "sub_1444831C0",
+                "addr": "0x1444831c0"
+            },
+            {
+                "fn": "sub_144485310",
+                "addr": "0x144485310"
+            },
+            {
+                "fn": "sub_144485530",
+                "addr": "0x144485530"
+            },
+            {
+                "fn": "sub_144486180",
+                "addr": "0x144486180"
+            },
+            {
+                "fn": "sub_144485E00",
+                "addr": "0x144485e00"
+            },
+            {
+                "fn": "sub_1444861B0",
+                "addr": "0x1444861b0"
+            },
+            {
+                "fn": "sub_1444863C0",
+                "addr": "0x1444863c0"
+            },
+            {
+                "fn": "sub_144486930",
+                "addr": "0x144486930"
+            },
+            {
+                "fn": "sub_144482420",
+                "addr": "0x144482420"
+            },
+            {
+                "fn": "sub_144486960",
+                "addr": "0x144486960"
+            },
+            {
+                "fn": "sub_144486D20",
+                "addr": "0x144486d20"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "PlayerEnchantOptionsPacket",
+        "payloadRaw": "PlayerEnchantOptionsPacketPayload",
+        "payloadAddr": "0x15090524e",
+        "genFn": "sub_143ae16f0",
+        "fnAddr": "sub_143AE16F0",
+        "size": 2540,
+        "pages": 2,
+        "insnLines": 674,
+        "done": true,
+        "strings": [
+            {
+                "s": "PlayerEnchantOptionsPacketPayload",
+                "addr": "0x15090524e"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149FAC4F0",
+                "addr": "0x149fac4f0"
+            },
+            {
+                "fn": "sub_143BD27C0",
+                "addr": "0x143bd27c0"
+            },
+            {
+                "fn": "sub_143BD4F70",
+                "addr": "0x143bd4f70"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_143BDAA20",
+                "addr": "0x143bdaa20"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_143BD8FE0",
+                "addr": "0x143bd8fe0"
+            },
+            {
+                "fn": "sub_143BDAA50",
+                "addr": "0x143bdaa50"
+            },
+            {
+                "fn": "sub_143BDACB0",
+                "addr": "0x143bdacb0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_143BD1A80",
+                "addr": "0x143bd1a80"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            }
+        ]
+    },
+    {
+        "payload": "PlayerFogPacket",
+        "payloadRaw": "PlayerFogPacketPayload",
+        "payloadAddr": "0x15090584b",
+        "genFn": "sub_143ae4370",
+        "fnAddr": "sub_143AE4370",
+        "size": 2540,
+        "pages": 2,
+        "insnLines": 673,
+        "done": true,
+        "strings": [
+            {
+                "s": "PlayerFogPacketPayload",
+                "addr": "0x15090584b"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_143BDBA00",
+                "addr": "0x143bdba00"
+            },
+            {
+                "fn": "sub_143BDED10",
+                "addr": "0x143bded10"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_141AB86E0",
+                "addr": "0x141ab86e0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141AB7700",
+                "addr": "0x141ab7700"
+            },
+            {
+                "fn": "sub_143BDF8D0",
+                "addr": "0x143bdf8d0"
+            },
+            {
+                "fn": "sub_143BDFB30",
+                "addr": "0x143bdfb30"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_143BDB960",
+                "addr": "0x143bdb960"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            }
+        ]
+    },
+    {
+        "payload": "PurchaseReceiptPacket",
+        "payloadRaw": "PurchaseReceiptPacketPayload",
+        "payloadAddr": "0x150904e35",
+        "genFn": "sub_146c6a2f0",
+        "fnAddr": "sub_146C6A2F0",
+        "size": 2607,
+        "pages": 2,
+        "insnLines": 689,
+        "done": true,
+        "strings": [
+            {
+                "s": "PurchaseReceiptPacketPayload",
+                "addr": "0x150904e35"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146D2F180",
+                "addr": "0x146d2f180"
+            },
+            {
+                "fn": "sub_146D322C0",
+                "addr": "0x146d322c0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_141AB86E0",
+                "addr": "0x141ab86e0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141AB7700",
+                "addr": "0x141ab7700"
+            },
+            {
+                "fn": "sub_146D32E80",
+                "addr": "0x146d32e80"
+            },
+            {
+                "fn": "sub_146D330E0",
+                "addr": "0x146d330e0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_146D2F0E0",
+                "addr": "0x146d2f0e0"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            }
+        ]
+    },
+    {
+        "payload": "ContainerRegistryCleanupPacket",
+        "payloadRaw": "ContainerRegistryCleanupPacketPayload",
+        "payloadAddr": "0x1509054de",
+        "genFn": "sub_14899ca40",
+        "fnAddr": "sub_14899CA40",
+        "size": 2607,
+        "pages": 2,
+        "insnLines": 691,
+        "done": true,
+        "strings": [
+            {
+                "s": "ContainerRegistryCleanupPacketPayload",
+                "addr": "0x1509054de"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EE90E0",
+                "addr": "0x149ee90e0"
+            },
+            {
+                "fn": "sub_148A9AB70",
+                "addr": "0x148a9ab70"
+            },
+            {
+                "fn": "sub_148A9E310",
+                "addr": "0x148a9e310"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_148AA1EA0",
+                "addr": "0x148aa1ea0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_148AA0F20",
+                "addr": "0x148aa0f20"
+            },
+            {
+                "fn": "sub_148AA1ED0",
+                "addr": "0x148aa1ed0"
+            },
+            {
+                "fn": "sub_148AA2220",
+                "addr": "0x148aa2220"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_148A9AAD0",
+                "addr": "0x148a9aad0"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            }
+        ]
+    },
+    {
+        "payload": "MobEquipmentPacket",
+        "payloadRaw": "MobEquipmentPacketPayload",
+        "payloadAddr": "0x150904fd0",
+        "genFn": "sub_14523d5c0",
+        "fnAddr": "sub_14523D5C0",
+        "size": 2724,
+        "pages": 2,
+        "insnLines": 712,
+        "done": true,
+        "strings": [
+            {
+                "s": "MobEquipmentPacketPayload",
+                "addr": "0x150904fd0"
+            },
+            {
+                "s": "Target Runtime ID",
+                "addr": "0x150b1ff12"
+            },
+            {
+                "s": "Item",
+                "addr": "0x15088d695"
+            },
+            {
+                "s": "Slot",
+                "addr": "0x150805d2a"
+            },
+            {
+                "s": "Container ID",
+                "addr": "0x150b1fd49"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_14A1271E0",
+                "addr": "0x14a1271e0"
+            },
+            {
+                "fn": "sub_149E66E50",
+                "addr": "0x149e66e50"
+            },
+            {
+                "fn": "sub_145341150",
+                "addr": "0x145341150"
+            },
+            {
+                "fn": "sub_145343CA0",
+                "addr": "0x145343ca0"
+            },
+            {
+                "fn": "sub_145344890",
+                "addr": "0x145344890"
+            },
+            {
+                "fn": "sub_141FD2E70",
+                "addr": "0x141fd2e70"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141FD2B00",
+                "addr": "0x141fd2b00"
+            },
+            {
+                "fn": "sub_145344D30",
+                "addr": "0x145344d30"
+            },
+            {
+                "fn": "sub_145344F30",
+                "addr": "0x145344f30"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_144486930",
+                "addr": "0x144486930"
+            },
+            {
+                "fn": "sub_144482420",
+                "addr": "0x144482420"
+            },
+            {
+                "fn": "sub_145345160",
+                "addr": "0x145345160"
+            },
+            {
+                "fn": "sub_145345520",
+                "addr": "0x145345520"
+            },
+            {
+                "fn": "sub_145345760",
+                "addr": "0x145345760"
+            },
+            {
+                "fn": "sub_141FCDBE0",
+                "addr": "0x141fcdbe0"
+            },
+            {
+                "fn": "sub_141CD5F00",
+                "addr": "0x141cd5f00"
+            },
+            {
+                "fn": "sub_145345770",
+                "addr": "0x145345770"
+            },
+            {
+                "fn": "sub_145345970",
+                "addr": "0x145345970"
+            },
+            {
+                "fn": "sub_145345AE0",
+                "addr": "0x145345ae0"
+            },
+            {
+                "fn": "sub_145345C40",
+                "addr": "0x145345c40"
+            },
+            {
+                "fn": "sub_145345C50",
+                "addr": "0x145345c50"
+            },
+            {
+                "fn": "sub_145345E50",
+                "addr": "0x145345e50"
+            },
+            {
+                "fn": "sub_142DCF9C0",
+                "addr": "0x142dcf9c0"
+            },
+            {
+                "fn": "sub_145345FC0",
+                "addr": "0x145345fc0"
+            },
+            {
+                "fn": "sub_1453461C0",
+                "addr": "0x1453461c0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ServerboundRequestOnlineMusicPlaybackPacket",
+        "payloadRaw": "ServerboundRequestOnlineMusicPlaybackPacketPayload",
+        "payloadAddr": "0x150905801",
+        "genFn": "sub_141f1b840",
+        "fnAddr": "sub_141F1B840",
+        "size": 2748,
+        "pages": 2,
+        "insnLines": 874,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerboundRequestOnlineMusicPlaybackPacketPayload",
+                "addr": "0x150905801"
+            },
+            {
+                "s": "ServerboundRequestOnlineMusicPlaybackPa"
+            },
+            {
+                "s": "Request ID",
+                "addr": "0x150b1fb9c"
+            },
+            {
+                "s": "Sound Event Name",
+                "addr": "0x1508d0667"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_141FC5F50",
+                "addr": "0x141fc5f50"
+            },
+            {
+                "fn": "sub_141FC8950",
+                "addr": "0x141fc8950"
+            },
+            {
+                "fn": "sub_141FC9510",
+                "addr": "0x141fc9510"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_141FC99B0",
+                "addr": "0x141fc99b0"
+            },
+            {
+                "fn": "sub_141FC9BB0",
+                "addr": "0x141fc9bb0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_141FC9DE0",
+                "addr": "0x141fc9de0"
+            },
+            {
+                "fn": "sub_141FCA040",
+                "addr": "0x141fca040"
+            },
+            {
+                "fn": "sub_1409DACA0",
+                "addr": "0x1409daca0"
+            },
+            {
+                "fn": "sub_1409DAE20",
+                "addr": "0x1409dae20"
+            },
+            {
+                "fn": "sub_140C39A30",
+                "addr": "0x140c39a30"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40DB0",
+                "addr": "0x140c40db0"
+            },
+            {
+                "fn": "sub_1500BAE10",
+                "addr": "0x1500bae10"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_14093FF80",
+                "addr": "0x14093ff80"
+            },
+            {
+                "fn": "sub_140C27970",
+                "addr": "0x140c27970"
+            }
+        ]
+    },
+    {
+        "payload": "PartyDestinationCookieResponsePacket",
+        "payloadRaw": "PartyDestinationCookieResponsePacketPayload",
+        "payloadAddr": "0x150905ae1",
+        "genFn": "sub_143aabde0",
+        "fnAddr": "sub_143AABDE0",
+        "size": 2751,
+        "pages": 2,
+        "insnLines": 879,
+        "done": true,
+        "strings": [
+            {
+                "s": "PartyDestinationCookieResponsePacketPayload",
+                "addr": "0x150905ae1"
+            },
+            {
+                "s": "PartyDestinationCookieResponsePacketPay"
+            },
+            {
+                "s": "cookie"
+            },
+            {
+                "s": "accepted",
+                "addr": "0x1508f660a"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_143B58C70",
+                "addr": "0x143b58c70"
+            },
+            {
+                "fn": "sub_143B5B650",
+                "addr": "0x143b5b650"
+            },
+            {
+                "fn": "sub_143B5C220",
+                "addr": "0x143b5c220"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_143B5C6C0",
+                "addr": "0x143b5c6c0"
+            },
+            {
+                "fn": "sub_143B5C920",
+                "addr": "0x143b5c920"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1409DACA0",
+                "addr": "0x1409daca0"
+            },
+            {
+                "fn": "sub_1409DAE20",
+                "addr": "0x1409dae20"
+            },
+            {
+                "fn": "sub_140C39A30",
+                "addr": "0x140c39a30"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40DB0",
+                "addr": "0x140c40db0"
+            },
+            {
+                "fn": "sub_1500BAE10",
+                "addr": "0x1500bae10"
+            },
+            {
+                "fn": "sub_1409B7690",
+                "addr": "0x1409b7690"
+            },
+            {
+                "fn": "sub_1409B72E0",
+                "addr": "0x1409b72e0"
+            },
+            {
+                "fn": "sub_143B5CB50",
+                "addr": "0x143b5cb50"
+            },
+            {
+                "fn": "sub_143B5CD50",
+                "addr": "0x143b5cd50"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_14093FF80",
+                "addr": "0x14093ff80"
+            },
+            {
+                "fn": "sub_140C27970",
+                "addr": "0x140c27970"
+            }
+        ]
+    },
+    {
+        "payload": "VirtualContainerClosePacket",
+        "payloadRaw": "VirtualContainerClosePacketPayload",
+        "payloadAddr": "0x1509059db",
+        "genFn": "sub_1460c30c0",
+        "fnAddr": "sub_1460C30C0",
+        "size": 2756,
+        "pages": 2,
+        "insnLines": 716,
+        "done": true,
+        "strings": [
+            {
+                "s": "VirtualContainerClosePacketPayload",
+                "addr": "0x1509059db"
+            },
+            {
+                "s": "Session Id",
+                "addr": "0x15090bc56"
+            },
+            {
+                "s": "Kind",
+                "addr": "0x1508eeb29"
+            },
+            {
+                "s": "Cause",
+                "addr": "0x1508bc12a"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A211E80",
+                "addr": "0x14a211e80"
+            },
+            {
+                "fn": "sub_14A210190",
+                "addr": "0x14a210190"
+            },
+            {
+                "fn": "sub_1461D4010",
+                "addr": "0x1461d4010"
+            },
+            {
+                "fn": "sub_1461D6700",
+                "addr": "0x1461d6700"
+            },
+            {
+                "fn": "sub_1461D7270",
+                "addr": "0x1461d7270"
+            },
+            {
+                "fn": "sub_140B673C0",
+                "addr": "0x140b673c0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140B66FF0",
+                "addr": "0x140b66ff0"
+            },
+            {
+                "fn": "sub_1461D7710",
+                "addr": "0x1461d7710"
+            },
+            {
+                "fn": "sub_1461D7910",
+                "addr": "0x1461d7910"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1461D7B40",
+                "addr": "0x1461d7b40"
+            },
+            {
+                "fn": "sub_1461DAF60",
+                "addr": "0x1461daf60"
+            },
+            {
+                "fn": "sub_1461DA6F0",
+                "addr": "0x1461da6f0"
+            },
+            {
+                "fn": "sub_1461DAF90",
+                "addr": "0x1461daf90"
+            },
+            {
+                "fn": "sub_1461DB190",
+                "addr": "0x1461db190"
+            },
+            {
+                "fn": "sub_140A680E0",
+                "addr": "0x140a680e0"
+            },
+            {
+                "fn": "sub_1408DB590",
+                "addr": "0x1408db590"
+            },
+            {
+                "fn": "sub_140C470D0",
+                "addr": "0x140c470d0"
+            },
+            {
+                "fn": "sub_1460C45E0",
+                "addr": "0x1460c45e0"
+            },
+            {
+                "fn": "sub_1461DE9B0",
+                "addr": "0x1461de9b0"
+            },
+            {
+                "fn": "sub_1461DE140",
+                "addr": "0x1461de140"
+            },
+            {
+                "fn": "sub_1461DE9E0",
+                "addr": "0x1461de9e0"
+            },
+            {
+                "fn": "sub_1461DEBE0",
+                "addr": "0x1461debe0"
+            },
+            {
+                "fn": "sub_1500BAE10",
+                "addr": "0x1500bae10"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_141EF92A0",
+                "addr": "0x141ef92a0"
+            }
+        ]
+    },
+    {
+        "payload": "PlayerToggleCrafterSlotRequestPacket",
+        "payloadRaw": "PlayerToggleCrafterSlotRequestPacketPayload",
+        "payloadAddr": "0x150904d3b",
+        "genFn": "sub_146c495f0",
+        "fnAddr": "sub_146C495F0",
+        "size": 2903,
+        "pages": 2,
+        "insnLines": 767,
+        "done": true,
+        "strings": [
+            {
+                "s": "PlayerToggleCrafterSlotRequestPacketPayload",
+                "addr": "0x150904d3b"
+            },
+            {
+                "s": "PlayerToggleCrafterSlotRequestPacketPay"
+            },
+            {
+                "s": "Pos X",
+                "addr": "0x150b17338"
+            },
+            {
+                "s": "Pos Y",
+                "addr": "0x150b16924"
+            },
+            {
+                "s": "Pos Z",
+                "addr": "0x150b15de0"
+            },
+            {
+                "s": "Slot Index",
+                "addr": "0x1507f2f4e"
+            },
+            {
+                "s": "Is Disabled",
+                "addr": "0x1508fe809"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146CC3470",
+                "addr": "0x146cc3470"
+            },
+            {
+                "fn": "sub_146CC6360",
+                "addr": "0x146cc6360"
+            },
+            {
+                "fn": "sub_1407875E0",
+                "addr": "0x1407875e0"
+            },
+            {
+                "fn": "sub_146CC6F20",
+                "addr": "0x146cc6f20"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_146CC73C0",
+                "addr": "0x146cc73c0"
+            },
+            {
+                "fn": "sub_146CC75C0",
+                "addr": "0x146cc75c0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_146CC7730",
+                "addr": "0x146cc7730"
+            },
+            {
+                "fn": "sub_146CC7740",
+                "addr": "0x146cc7740"
+            },
+            {
+                "fn": "sub_146CC7940",
+                "addr": "0x146cc7940"
+            },
+            {
+                "fn": "sub_140787630",
+                "addr": "0x140787630"
+            },
+            {
+                "fn": "sub_146CC7AB0",
+                "addr": "0x146cc7ab0"
+            },
+            {
+                "fn": "sub_146CC7CB0",
+                "addr": "0x146cc7cb0"
+            },
+            {
+                "fn": "sub_146CC7E20",
+                "addr": "0x146cc7e20"
+            },
+            {
+                "fn": "sub_141FCDBE0",
+                "addr": "0x141fcdbe0"
+            },
+            {
+                "fn": "sub_141CD5F00",
+                "addr": "0x141cd5f00"
+            },
+            {
+                "fn": "sub_146CC7E30",
+                "addr": "0x146cc7e30"
+            },
+            {
+                "fn": "sub_146CC8030",
+                "addr": "0x146cc8030"
+            },
+            {
+                "fn": "sub_1409B7690",
+                "addr": "0x1409b7690"
+            },
+            {
+                "fn": "sub_1409B72E0",
+                "addr": "0x1409b72e0"
+            },
+            {
+                "fn": "sub_146CC81A0",
+                "addr": "0x146cc81a0"
+            },
+            {
+                "fn": "sub_146CC83A0",
+                "addr": "0x146cc83a0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "AnimateEntityPacket",
+        "payloadRaw": "AnimateEntityPacketPayload",
+        "payloadAddr": "0x150904b89",
+        "genFn": "sub_144591250",
+        "fnAddr": "sub_144591250",
+        "size": 2962,
+        "pages": 2,
+        "insnLines": 807,
+        "done": true,
+        "strings": [
+            {
+                "s": "AnimateEntityPacketPayload",
+                "addr": "0x150904b89"
+            },
+            {
+                "s": "mAnimation",
+                "addr": "0x1508798fb"
+            },
+            {
+                "s": "mNextState",
+                "addr": "0x1508b7f00"
+            },
+            {
+                "s": "mStopExpression",
+                "addr": "0x15087b932"
+            },
+            {
+                "s": "mStopExpressionVersion",
+                "addr": "0x15087c7ec"
+            },
+            {
+                "s": "mController",
+                "addr": "0x15084fb83"
+            },
+            {
+                "s": "mBlendOutTime",
+                "addr": "0x1508ca538"
+            },
+            {
+                "s": "mRuntimeIds",
+                "addr": "0x15083d0c1"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A1F9000",
+                "addr": "0x14a1f9000"
+            },
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_1446DC540",
+                "addr": "0x1446dc540"
+            },
+            {
+                "fn": "sub_1446DFB30",
+                "addr": "0x1446dfb30"
+            },
+            {
+                "fn": "sub_1446E0770",
+                "addr": "0x1446e0770"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_1446E0C10",
+                "addr": "0x1446e0c10"
+            },
+            {
+                "fn": "sub_1446E0E70",
+                "addr": "0x1446e0e70"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1446E10B0",
+                "addr": "0x1446e10b0"
+            },
+            {
+                "fn": "sub_1446E1310",
+                "addr": "0x1446e1310"
+            },
+            {
+                "fn": "sub_1446E1550",
+                "addr": "0x1446e1550"
+            },
+            {
+                "fn": "sub_1446E17B0",
+                "addr": "0x1446e17b0"
+            },
+            {
+                "fn": "sub_1446E19F0",
+                "addr": "0x1446e19f0"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_1446E1A00",
+                "addr": "0x1446e1a00"
+            },
+            {
+                "fn": "sub_1446E1C00",
+                "addr": "0x1446e1c00"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_1446E1D70",
+                "addr": "0x1446e1d70"
+            },
+            {
+                "fn": "sub_1446E1FE0",
+                "addr": "0x1446e1fe0"
+            },
+            {
+                "fn": "sub_141AB54E0",
+                "addr": "0x141ab54e0"
+            },
+            {
+                "fn": "sub_141AB5140",
+                "addr": "0x141ab5140"
+            },
+            {
+                "fn": "sub_1446E2220",
+                "addr": "0x1446e2220"
+            },
+            {
+                "fn": "sub_1446E2430",
+                "addr": "0x1446e2430"
+            },
+            {
+                "fn": "sub_1446E5490",
+                "addr": "0x1446e5490"
+            },
+            {
+                "fn": "sub_1446E43F0",
+                "addr": "0x1446e43f0"
+            },
+            {
+                "fn": "sub_1446E54C0",
+                "addr": "0x1446e54c0"
+            },
+            {
+                "fn": "sub_1446E5800",
+                "addr": "0x1446e5800"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ServerboundCursorItemDragPacket",
+        "payloadRaw": "ServerboundCursorItemDragPacketPayload",
+        "payloadAddr": "0x150905886",
+        "genFn": "sub_141ef7c00",
+        "fnAddr": "sub_141EF7C00",
+        "size": 2975,
+        "pages": 2,
+        "insnLines": 827,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerboundCursorItemDragPacketPayload",
+                "addr": "0x150905886"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E7BA90",
+                "addr": "0x149e7ba90"
+            },
+            {
+                "fn": "sub_141F6A350",
+                "addr": "0x141f6a350"
+            },
+            {
+                "fn": "sub_141F6CA00",
+                "addr": "0x141f6ca00"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_141F70820",
+                "addr": "0x141f70820"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141F6FFB0",
+                "addr": "0x141f6ffb0"
+            },
+            {
+                "fn": "sub_141F70850",
+                "addr": "0x141f70850"
+            },
+            {
+                "fn": "sub_141F70A50",
+                "addr": "0x141f70a50"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_140A680E0",
+                "addr": "0x140a680e0"
+            },
+            {
+                "fn": "sub_1408DB590",
+                "addr": "0x1408db590"
+            },
+            {
+                "fn": "sub_141F70FA0",
+                "addr": "0x141f70fa0"
+            },
+            {
+                "fn": "sub_1500BAE10",
+                "addr": "0x1500bae10"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_141F6A2B0",
+                "addr": "0x141f6a2b0"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            },
+            {
+                "fn": "sub_141EF92A0",
+                "addr": "0x141ef92a0"
+            }
+        ]
+    },
+    {
+        "payload": "UpdateBlockSyncedPacket",
+        "payloadRaw": "UpdateBlockSyncedPacketPayload",
+        "payloadAddr": "0x150905f57",
+        "genFn": "sub_1460a3480",
+        "fnAddr": "sub_1460A3480",
+        "size": 3060,
+        "pages": 2,
+        "insnLines": 804,
+        "done": true,
+        "strings": [
+            {
+                "s": "UpdateBlockSyncedPacketPayload",
+                "addr": "0x150905f57"
+            },
+            {
+                "s": "Block Position",
+                "addr": "0x150872230"
+            },
+            {
+                "s": "Block Runtime ID",
+                "addr": "0x150b1ff5e"
+            },
+            {
+                "s": "Flags",
+                "addr": "0x1508341cb"
+            },
+            {
+                "s": "Layer",
+                "addr": "0x150848cf5"
+            },
+            {
+                "s": "Actor Sync Message",
+                "addr": "0x1508df1cf"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14A1A97F0",
+                "addr": "0x14a1a97f0"
+            },
+            {
+                "fn": "sub_1461923B0",
+                "addr": "0x1461923b0"
+            },
+            {
+                "fn": "sub_1461953B0",
+                "addr": "0x1461953b0"
+            },
+            {
+                "fn": "sub_146195F80",
+                "addr": "0x146195f80"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_146196420",
+                "addr": "0x146196420"
+            },
+            {
+                "fn": "sub_146196630",
+                "addr": "0x146196630"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_146196860",
+                "addr": "0x146196860"
+            },
+            {
+                "fn": "sub_146196A60",
+                "addr": "0x146196a60"
+            },
+            {
+                "fn": "sub_146196CA0",
+                "addr": "0x146196ca0"
+            },
+            {
+                "fn": "sub_141E3A650",
+                "addr": "0x141e3a650"
+            },
+            {
+                "fn": "sub_146196E00",
+                "addr": "0x146196e00"
+            },
+            {
+                "fn": "sub_146197000",
+                "addr": "0x146197000"
+            },
+            {
+                "fn": "sub_146197170",
+                "addr": "0x146197170"
+            },
+            {
+                "fn": "sub_146197370",
+                "addr": "0x146197370"
+            },
+            {
+                "fn": "sub_140625610",
+                "addr": "0x140625610"
+            },
+            {
+                "fn": "sub_140B673C0",
+                "addr": "0x140b673c0"
+            },
+            {
+                "fn": "sub_140B66FF0",
+                "addr": "0x140b66ff0"
+            },
+            {
+                "fn": "sub_1461975B0",
+                "addr": "0x1461975b0"
+            },
+            {
+                "fn": "sub_1461977B0",
+                "addr": "0x1461977b0"
+            },
+            {
+                "fn": "sub_1401AA5B0",
+                "addr": "0x1401aa5b0"
+            },
+            {
+                "fn": "sub_146197920",
+                "addr": "0x146197920"
+            },
+            {
+                "fn": "sub_146197B20",
+                "addr": "0x146197b20"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ShowCreditsPacket",
+        "payloadRaw": "ShowCreditsPacketPayload",
+        "payloadAddr": "0x1509051be",
+        "genFn": "sub_146ae00d0",
+        "fnAddr": "sub_146AE00D0",
+        "size": 3114,
+        "pages": 2,
+        "insnLines": 780,
+        "done": true,
+        "strings": [
+            {
+                "s": "ShowCreditsPacketPayload",
+                "addr": "0x1509051be"
+            },
+            {
+                "s": "ShowCreditsPacketPayload::CreditsState",
+                "addr": "0x1508b7f70"
+            },
+            {
+                "s": "Start",
+                "addr": "0x1508049cf"
+            },
+            {
+                "s": "Finished",
+                "addr": "0x1509014f9"
+            },
+            {
+                "s": "Player Runtime ID",
+                "addr": "0x150b1ff3c"
+            },
+            {
+                "s": "Credits State",
+                "addr": "0x1508b8a8a"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_146BD5040",
+                "addr": "0x146bd5040"
+            },
+            {
+                "fn": "sub_146BD7F50",
+                "addr": "0x146bd7f50"
+            },
+            {
+                "fn": "sub_146B130F0",
+                "addr": "0x146b130f0"
+            },
+            {
+                "fn": "sub_146B135F0",
+                "addr": "0x146b135f0"
+            },
+            {
+                "fn": "sub_146B16AD0",
+                "addr": "0x146b16ad0"
+            },
+            {
+                "fn": "sub_146B16FC0",
+                "addr": "0x146b16fc0"
+            },
+            {
+                "fn": "sub_146B17080",
+                "addr": "0x146b17080"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140E4B0F0",
+                "addr": "0x140e4b0f0"
+            },
+            {
+                "fn": "sub_146B170B0",
+                "addr": "0x146b170b0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_140E4AB60",
+                "addr": "0x140e4ab60"
+            },
+            {
+                "fn": "sub_140E4B300",
+                "addr": "0x140e4b300"
+            },
+            {
+                "fn": "sub_146B17150",
+                "addr": "0x146b17150"
+            },
+            {
+                "fn": "sub_140E4AE00",
+                "addr": "0x140e4ae00"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_146B17270",
+                "addr": "0x146b17270"
+            },
+            {
+                "fn": "sub_146BD8AC0",
+                "addr": "0x146bd8ac0"
+            },
+            {
+                "fn": "sub_141FD2E70",
+                "addr": "0x141fd2e70"
+            },
+            {
+                "fn": "sub_141FD2B00",
+                "addr": "0x141fd2b00"
+            },
+            {
+                "fn": "sub_146BD8F60",
+                "addr": "0x146bd8f60"
+            },
+            {
+                "fn": "sub_146BD9160",
+                "addr": "0x146bd9160"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_140787630",
+                "addr": "0x140787630"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_146BD9390",
+                "addr": "0x146bd9390"
+            },
+            {
+                "fn": "sub_146BD9590",
+                "addr": "0x146bd9590"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ServerboundPackSettingChangePacket",
+        "payloadRaw": "ServerboundPackSettingChangePacketPayload",
+        "payloadAddr": "0x150905d28",
+        "genFn": "sub_141f13f20",
+        "fnAddr": "sub_141F13F20",
+        "size": 3215,
+        "pages": 2,
+        "insnLines": 966,
+        "done": true,
+        "strings": [
+            {
+                "s": "ServerboundPackSettingChangePacketPayload",
+                "addr": "0x150905d28"
+            },
+            {
+                "s": "ServerboundPackSettingChangePacketPaylo"
+            },
+            {
+                "s": "PackId",
+                "addr": "0x15090a951"
+            },
+            {
+                "s": "PackSettingName",
+                "addr": "0x1508d007c"
+            },
+            {
+                "s": "PackSettingValue",
+                "addr": "0x1508b4c3d"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C54120",
+                "addr": "0x149c54120"
+            },
+            {
+                "fn": "sub_141FB3B60",
+                "addr": "0x141fb3b60"
+            },
+            {
+                "fn": "sub_141FB6580",
+                "addr": "0x141fb6580"
+            },
+            {
+                "fn": "sub_141FB7150",
+                "addr": "0x141fb7150"
+            },
+            {
+                "fn": "sub_141FB7C90",
+                "addr": "0x141fb7c90"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141FB7920",
+                "addr": "0x141fb7920"
+            },
+            {
+                "fn": "sub_141FB7CC0",
+                "addr": "0x141fb7cc0"
+            },
+            {
+                "fn": "sub_141FB7EC0",
+                "addr": "0x141fb7ec0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_141FB8420",
+                "addr": "0x141fb8420"
+            },
+            {
+                "fn": "sub_141FB8680",
+                "addr": "0x141fb8680"
+            },
+            {
+                "fn": "sub_1409DACA0",
+                "addr": "0x1409daca0"
+            },
+            {
+                "fn": "sub_1409DAE20",
+                "addr": "0x1409dae20"
+            },
+            {
+                "fn": "sub_140C39A30",
+                "addr": "0x140c39a30"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40DB0",
+                "addr": "0x140c40db0"
+            },
+            {
+                "fn": "sub_1500BAE10",
+                "addr": "0x1500bae10"
+            },
+            {
+                "fn": "sub_141FB88C0",
+                "addr": "0x141fb88c0"
+            },
+            {
+                "fn": "sub_141B8E760",
+                "addr": "0x141b8e760"
+            },
+            {
+                "fn": "sub_141FB88F0",
+                "addr": "0x141fb88f0"
+            },
+            {
+                "fn": "sub_141FB8BD0",
+                "addr": "0x141fb8bd0"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_14093FF80",
+                "addr": "0x14093ff80"
+            },
+            {
+                "fn": "sub_140C27970",
+                "addr": "0x140c27970"
+            }
+        ]
+    },
+    {
+        "payload": "ClientCacheMissResponsePacket",
+        "payloadRaw": "ClientCacheMissResponsePacketPayload",
+        "payloadAddr": "0x150905a26",
+        "genFn": "sub_146f08b20",
+        "fnAddr": "sub_146F08B20",
+        "size": 3299,
+        "pages": 2,
+        "insnLines": 897,
+        "done": true,
+        "strings": [
+            {
+                "s": "MissingBlobData",
+                "addr": "0x15091f346"
+            },
+            {
+                "s": "Blob Id",
+                "addr": "0x15090bda8"
+            },
+            {
+                "s": "ClientCacheMissResponsePacketPayload",
+                "addr": "0x150905a26"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146FB55F0",
+                "addr": "0x146fb55f0"
+            },
+            {
+                "fn": "sub_146FB5E50",
+                "addr": "0x146fb5e50"
+            },
+            {
+                "fn": "sub_146FB6A10",
+                "addr": "0x146fb6a10"
+            },
+            {
+                "fn": "sub_140B673C0",
+                "addr": "0x140b673c0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140B66FF0",
+                "addr": "0x140b66ff0"
+            },
+            {
+                "fn": "sub_146FB6EB0",
+                "addr": "0x146fb6eb0"
+            },
+            {
+                "fn": "sub_146FB70B0",
+                "addr": "0x146fb70b0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_146FB72E0",
+                "addr": "0x146fb72e0"
+            },
+            {
+                "fn": "sub_146FB7540",
+                "addr": "0x146fb7540"
+            },
+            {
+                "fn": "sub_146FB1A30",
+                "addr": "0x146fb1a30"
+            },
+            {
+                "fn": "sub_146FB7780",
+                "addr": "0x146fb7780"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_146FBC080",
+                "addr": "0x146fbc080"
+            },
+            {
+                "fn": "sub_146FBA7C0",
+                "addr": "0x146fba7c0"
+            },
+            {
+                "fn": "sub_146FBC0B0",
+                "addr": "0x146fbc0b0"
+            },
+            {
+                "fn": "sub_146FBC320",
+                "addr": "0x146fbc320"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_146FB12E0",
+                "addr": "0x146fb12e0"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            }
+        ]
+    },
+    {
+        "payload": "LevelSoundEventPacket",
+        "payloadRaw": "LevelSoundEventPacketPayload",
+        "payloadAddr": "0x150904f03",
+        "genFn": "sub_14521e0f0",
+        "fnAddr": "sub_14521E0F0",
+        "size": 3378,
+        "pages": 2,
+        "insnLines": 905,
+        "done": true,
+        "strings": [
+            {
+                "s": "LevelSoundEventPacketPayload",
+                "addr": "0x150904f03"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            },
+            {
+                "s": "Data",
+                "addr": "0x15091f666"
+            },
+            {
+                "s": "Actor Identifier",
+                "addr": "0x150851c60"
+            },
+            {
+                "s": "Is Baby",
+                "addr": "0x1507eec67"
+            },
+            {
+                "s": "Actor Unique Id",
+                "addr": "0x15090bcf1"
+            },
+            {
+                "s": "Fire At Position",
+                "addr": "0x1508721ce"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14292BC70",
+                "addr": "0x14292bc70"
+            },
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_145301FF0",
+                "addr": "0x145301ff0"
+            },
+            {
+                "fn": "sub_1453055C0",
+                "addr": "0x1453055c0"
+            },
+            {
+                "fn": "sub_1453061B0",
+                "addr": "0x1453061b0"
+            },
+            {
+                "fn": "sub_145306650",
+                "addr": "0x145306650"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_14295D710",
+                "addr": "0x14295d710"
+            },
+            {
+                "fn": "sub_145306680",
+                "addr": "0x145306680"
+            },
+            {
+                "fn": "sub_145306A10",
+                "addr": "0x145306a10"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_141F48700",
+                "addr": "0x141f48700"
+            },
+            {
+                "fn": "sub_141F48380",
+                "addr": "0x141f48380"
+            },
+            {
+                "fn": "sub_145306F80",
+                "addr": "0x145306f80"
+            },
+            {
+                "fn": "sub_145307190",
+                "addr": "0x145307190"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_1453073D0",
+                "addr": "0x1453073d0"
+            },
+            {
+                "fn": "sub_1453075D0",
+                "addr": "0x1453075d0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_145307810",
+                "addr": "0x145307810"
+            },
+            {
+                "fn": "sub_145307A70",
+                "addr": "0x145307a70"
+            },
+            {
+                "fn": "sub_1409B7690",
+                "addr": "0x1409b7690"
+            },
+            {
+                "fn": "sub_1409B72E0",
+                "addr": "0x1409b72e0"
+            },
+            {
+                "fn": "sub_145307CA0",
+                "addr": "0x145307ca0"
+            },
+            {
+                "fn": "sub_145307EA0",
+                "addr": "0x145307ea0"
+            },
+            {
+                "fn": "sub_1453080E0",
+                "addr": "0x1453080e0"
+            },
+            {
+                "fn": "sub_1453082E0",
+                "addr": "0x1453082e0"
+            },
+            {
+                "fn": "sub_142D15D80",
+                "addr": "0x142d15d80"
+            },
+            {
+                "fn": "sub_141F362F0",
+                "addr": "0x141f362f0"
+            },
+            {
+                "fn": "sub_145308520",
+                "addr": "0x145308520"
+            },
+            {
+                "fn": "sub_145308720",
+                "addr": "0x145308720"
+            },
+            {
+                "fn": "sub_144463910",
+                "addr": "0x144463910"
+            },
+            {
+                "fn": "sub_144463570",
+                "addr": "0x144463570"
+            },
+            {
+                "fn": "sub_145308890",
+                "addr": "0x145308890"
+            },
+            {
+                "fn": "sub_145308AA0",
+                "addr": "0x145308aa0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "SetSpawnPositionPacket",
+        "payloadRaw": "SetSpawnPositionPacketPayload",
+        "payloadAddr": "0x1509055b9",
+        "genFn": "sub_146ad03b0",
+        "fnAddr": "sub_146AD03B0",
+        "size": 3449,
+        "pages": 2,
+        "insnLines": 898,
+        "done": true,
+        "strings": [
+            {
+                "s": "SpawnPositionType",
+                "addr": "0x1508c5359"
+            },
+            {
+                "s": "PlayerRespawn",
+                "addr": "0x15086a23b"
+            },
+            {
+                "s": "SetSpawnPositionPacketPayload",
+                "addr": "0x1509055b9"
+            },
+            {
+                "s": "Spawn Position Type",
+                "addr": "0x1508c6405"
+            },
+            {
+                "s": "Block Position",
+                "addr": "0x150872230"
+            },
+            {
+                "s": "Dimension type",
+                "addr": "0x1508c3fb4"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_146BB75E0",
+                "addr": "0x146bb75e0"
+            },
+            {
+                "fn": "sub_146BB7AE0",
+                "addr": "0x146bb7ae0"
+            },
+            {
+                "fn": "sub_146BBAFC0",
+                "addr": "0x146bbafc0"
+            },
+            {
+                "fn": "sub_146BBB4B0",
+                "addr": "0x146bbb4b0"
+            },
+            {
+                "fn": "sub_146BBB570",
+                "addr": "0x146bbb570"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140E4B0F0",
+                "addr": "0x140e4b0f0"
+            },
+            {
+                "fn": "sub_146BBB5A0",
+                "addr": "0x146bbb5a0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_140E4AB60",
+                "addr": "0x140e4ab60"
+            },
+            {
+                "fn": "sub_140E4B300",
+                "addr": "0x140e4b300"
+            },
+            {
+                "fn": "sub_146BBB640",
+                "addr": "0x146bbb640"
+            },
+            {
+                "fn": "sub_140E4AE00",
+                "addr": "0x140e4ae00"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_146BBB760",
+                "addr": "0x146bbb760"
+            },
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_149ED5E00",
+                "addr": "0x149ed5e00"
+            },
+            {
+                "fn": "sub_146BB4690",
+                "addr": "0x146bb4690"
+            },
+            {
+                "fn": "sub_146BBB800",
+                "addr": "0x146bbb800"
+            },
+            {
+                "fn": "sub_146BBC3D0",
+                "addr": "0x146bbc3d0"
+            },
+            {
+                "fn": "sub_146BBC870",
+                "addr": "0x146bbc870"
+            },
+            {
+                "fn": "sub_146BBCA70",
+                "addr": "0x146bbca70"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_146BBCFD0",
+                "addr": "0x146bbcfd0"
+            },
+            {
+                "fn": "sub_146BBD1E0",
+                "addr": "0x146bbd1e0"
+            },
+            {
+                "fn": "sub_1443AED30",
+                "addr": "0x1443aed30"
+            },
+            {
+                "fn": "sub_1443AE9B0",
+                "addr": "0x1443ae9b0"
+            },
+            {
+                "fn": "sub_146BBD410",
+                "addr": "0x146bbd410"
+            },
+            {
+                "fn": "sub_146BBD610",
+                "addr": "0x146bbd610"
+            },
+            {
+                "fn": "sub_146BBD850",
+                "addr": "0x146bbd850"
+            },
+            {
+                "fn": "sub_146BBDA60",
+                "addr": "0x146bbda60"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "PlayerArmorDamagePacket",
+        "payloadRaw": "PlayerArmorDamagePacketPayload",
+        "payloadAddr": "0x150905d6d",
+        "genFn": "sub_143ac31c0",
+        "fnAddr": "sub_143AC31C0",
+        "size": 3635,
+        "pages": 3,
+        "insnLines": 1028,
+        "done": true,
+        "strings": [
+            {
+                "s": "ArmorSlotAndDamagePair",
+                "addr": "0x150847e0c"
+            },
+            {
+                "s": "Armor Slot",
+                "addr": "0x150805cfd"
+            },
+            {
+                "s": "Damage",
+                "addr": "0x1508e004b"
+            },
+            {
+                "s": "PlayerArmorDamagePacketPayload",
+                "addr": "0x150905d6d"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149E45990",
+                "addr": "0x149e45990"
+            },
+            {
+                "fn": "sub_143B8CA30",
+                "addr": "0x143b8ca30"
+            },
+            {
+                "fn": "sub_143B8CF40",
+                "addr": "0x143b8cf40"
+            },
+            {
+                "fn": "sub_143B8DAB0",
+                "addr": "0x143b8dab0"
+            },
+            {
+                "fn": "sub_143B91200",
+                "addr": "0x143b91200"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_143B90990",
+                "addr": "0x143b90990"
+            },
+            {
+                "fn": "sub_143B91230",
+                "addr": "0x143b91230"
+            },
+            {
+                "fn": "sub_143B91430",
+                "addr": "0x143b91430"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_1439720E0",
+                "addr": "0x1439720e0"
+            },
+            {
+                "fn": "sub_142BCF300",
+                "addr": "0x142bcf300"
+            },
+            {
+                "fn": "sub_143B91980",
+                "addr": "0x143b91980"
+            },
+            {
+                "fn": "sub_143B91B90",
+                "addr": "0x143b91b90"
+            },
+            {
+                "fn": "sub_143B8A040",
+                "addr": "0x143b8a040"
+            },
+            {
+                "fn": "sub_143B91DD0",
+                "addr": "0x143b91dd0"
+            },
+            {
+                "fn": "sub_142C737D0",
+                "addr": "0x142c737d0"
+            },
+            {
+                "fn": "sub_1409AEF30",
+                "addr": "0x1409aef30"
+            },
+            {
+                "fn": "sub_143B95C80",
+                "addr": "0x143b95c80"
+            },
+            {
+                "fn": "sub_143B94B20",
+                "addr": "0x143b94b20"
+            },
+            {
+                "fn": "sub_143B95CB0",
+                "addr": "0x143b95cb0"
+            },
+            {
+                "fn": "sub_143B95FF0",
+                "addr": "0x143b95ff0"
+            },
+            {
+                "fn": "sub_1409AF700",
+                "addr": "0x1409af700"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            },
+            {
+                "fn": "sub_1500BE3C0",
+                "addr": "0x1500be3c0"
+            },
+            {
+                "fn": "sub_143B89FA0",
+                "addr": "0x143b89fa0"
+            },
+            {
+                "fn": "sub_1409B5AB0",
+                "addr": "0x1409b5ab0"
+            },
+            {
+                "fn": "sub_1408AF1B0",
+                "addr": "0x1408af1b0"
+            },
+            {
+                "fn": "sub_1409AF1D0",
+                "addr": "0x1409af1d0"
+            },
+            {
+                "fn": "sub_140079400",
+                "addr": "0x140079400"
+            }
+        ]
+    },
+    {
+        "payload": "LabTablePacket",
+        "payloadRaw": "LabTablePacketPayload",
+        "payloadAddr": "0x150905c87",
+        "genFn": "sub_1451ed290",
+        "fnAddr": "sub_1451ED290",
+        "size": 3723,
+        "pages": 2,
+        "insnLines": 893,
+        "done": true,
+        "strings": [
+            {
+                "s": "LabTablePacketPayload",
+                "addr": "0x150905c87"
+            },
+            {
+                "s": "LabTablePacketPayload::Type",
+                "addr": "0x1508c61fd"
+            },
+            {
+                "s": "StartCombine",
+                "addr": "0x1508c831e"
+            },
+            {
+                "s": "StartReaction",
+                "addr": "0x150875a7c"
+            },
+            {
+                "s": "Reset",
+                "addr": "0x150815dde"
+            },
+            {
+                "s": "Type",
+                "addr": "0x1508c6608"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            },
+            {
+                "s": "Reaction",
+                "addr": "0x150875a91"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14C9B9600",
+                "addr": "0x14c9b9600"
+            },
+            {
+                "fn": "sub_145272760",
+                "addr": "0x145272760"
+            },
+            {
+                "fn": "sub_145275710",
+                "addr": "0x145275710"
+            },
+            {
+                "fn": "sub_1452579D0",
+                "addr": "0x1452579d0"
+            },
+            {
+                "fn": "sub_145257ED0",
+                "addr": "0x145257ed0"
+            },
+            {
+                "fn": "sub_14525B3B0",
+                "addr": "0x14525b3b0"
+            },
+            {
+                "fn": "sub_14525B8A0",
+                "addr": "0x14525b8a0"
+            },
+            {
+                "fn": "sub_14525B960",
+                "addr": "0x14525b960"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140E4B0F0",
+                "addr": "0x140e4b0f0"
+            },
+            {
+                "fn": "sub_14525B990",
+                "addr": "0x14525b990"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_140E4AB60",
+                "addr": "0x140e4ab60"
+            },
+            {
+                "fn": "sub_140E4B300",
+                "addr": "0x140e4b300"
+            },
+            {
+                "fn": "sub_14525BA30",
+                "addr": "0x14525ba30"
+            },
+            {
+                "fn": "sub_140E4AE00",
+                "addr": "0x140e4ae00"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14525BB50",
+                "addr": "0x14525bb50"
+            },
+            {
+                "fn": "sub_14525BBF0",
+                "addr": "0x14525bbf0"
+            },
+            {
+                "fn": "sub_1452762E0",
+                "addr": "0x1452762e0"
+            },
+            {
+                "fn": "sub_145276780",
+                "addr": "0x145276780"
+            },
+            {
+                "fn": "sub_145276980",
+                "addr": "0x145276980"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_145276ED0",
+                "addr": "0x145276ed0"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_145277030",
+                "addr": "0x145277030"
+            },
+            {
+                "fn": "sub_145277240",
+                "addr": "0x145277240"
+            },
+            {
+                "fn": "sub_14527A740",
+                "addr": "0x14527a740"
+            },
+            {
+                "fn": "sub_145279ED0",
+                "addr": "0x145279ed0"
+            },
+            {
+                "fn": "sub_14527A770",
+                "addr": "0x14527a770"
+            },
+            {
+                "fn": "sub_14527A970",
+                "addr": "0x14527a970"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "AvailableCommandsPacket",
+        "payloadRaw": "AvailableCommandsPacketPayload",
+        "payloadAddr": "0x1509053f6",
+        "genFn": "sub_1445a3f10",
+        "fnAddr": "sub_1445A3F10",
+        "size": 3735,
+        "pages": 3,
+        "insnLines": 1019,
+        "done": true,
+        "strings": [
+            {
+                "s": "AvailableCommandsPacketPayload",
+                "addr": "0x1509053f6"
+            },
+            {
+                "s": "Enum Values",
+                "addr": "0x15083522a"
+            },
+            {
+                "s": "Chained Subcommand Values",
+                "addr": "0x150835250"
+            },
+            {
+                "s": "Post Fixes",
+                "addr": "0x1508345b1"
+            },
+            {
+                "s": "Enum Data",
+                "addr": "0x15091f5be"
+            },
+            {
+                "s": "Chained Subcommand Data",
+                "addr": "0x15091f649"
+            },
+            {
+                "s": "Commands",
+                "addr": "0x15083c738"
+            },
+            {
+                "s": "Soft Enums",
+                "addr": "0x15082d3d4"
+            },
+            {
+                "s": "Constraints",
+                "addr": "0x15081f73c"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14A0C7FB0",
+                "addr": "0x14a0c7fb0"
+            },
+            {
+                "fn": "sub_14A0CC2A0",
+                "addr": "0x14a0cc2a0"
+            },
+            {
+                "fn": "sub_14A0C91D0",
+                "addr": "0x14a0c91d0"
+            },
+            {
+                "fn": "sub_14A0CC390",
+                "addr": "0x14a0cc390"
+            },
+            {
+                "fn": "sub_14A0CB890",
+                "addr": "0x14a0cb890"
+            },
+            {
+                "fn": "sub_14470B6F0",
+                "addr": "0x14470b6f0"
+            },
+            {
+                "fn": "sub_14470DE90",
+                "addr": "0x14470de90"
+            },
+            {
+                "fn": "sub_14470EA80",
+                "addr": "0x14470ea80"
+            },
+            {
+                "fn": "sub_141AB86E0",
+                "addr": "0x141ab86e0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_141AB7700",
+                "addr": "0x141ab7700"
+            },
+            {
+                "fn": "sub_14470EF20",
+                "addr": "0x14470ef20"
+            },
+            {
+                "fn": "sub_14470F180",
+                "addr": "0x14470f180"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_14470F3B0",
+                "addr": "0x14470f3b0"
+            },
+            {
+                "fn": "sub_14470F600",
+                "addr": "0x14470f600"
+            },
+            {
+                "fn": "sub_14470F840",
+                "addr": "0x14470f840"
+            },
+            {
+                "fn": "sub_14470FA90",
+                "addr": "0x14470fa90"
+            },
+            {
+                "fn": "sub_144713CF0",
+                "addr": "0x144713cf0"
+            },
+            {
+                "fn": "sub_144712720",
+                "addr": "0x144712720"
+            },
+            {
+                "fn": "sub_144713D20",
+                "addr": "0x144713d20"
+            },
+            {
+                "fn": "sub_144714070",
+                "addr": "0x144714070"
+            },
+            {
+                "fn": "sub_144717FF0",
+                "addr": "0x144717ff0"
+            },
+            {
+                "fn": "sub_144716C90",
+                "addr": "0x144716c90"
+            },
+            {
+                "fn": "sub_144718020",
+                "addr": "0x144718020"
+            },
+            {
+                "fn": "sub_144718370",
+                "addr": "0x144718370"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_14471D170",
+                "addr": "0x14471d170"
+            },
+            {
+                "fn": "sub_14471B870",
+                "addr": "0x14471b870"
+            },
+            {
+                "fn": "sub_14471D1A0",
+                "addr": "0x14471d1a0"
+            },
+            {
+                "fn": "sub_14471D4E0",
+                "addr": "0x14471d4e0"
+            },
+            {
+                "fn": "sub_144721F40",
+                "addr": "0x144721f40"
+            },
+            {
+                "fn": "sub_144720840",
+                "addr": "0x144720840"
+            },
+            {
+                "fn": "sub_144721F70",
+                "addr": "0x144721f70"
+            },
+            {
+                "fn": "sub_1447221E0",
+                "addr": "0x1447221e0"
+            },
+            {
+                "fn": "sub_144726850",
+                "addr": "0x144726850"
+            },
+            {
+                "fn": "sub_144725160",
+                "addr": "0x144725160"
+            },
+            {
+                "fn": "sub_144726880",
+                "addr": "0x144726880"
+            },
+            {
+                "fn": "sub_144726AE0",
+                "addr": "0x144726ae0"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "PlaySoundPacket",
+        "payloadRaw": "PlaySoundPacketPayload",
+        "payloadAddr": "0x150905e38",
+        "genFn": "sub_143ab5da0",
+        "fnAddr": "sub_143AB5DA0",
+        "size": 3790,
+        "pages": 3,
+        "insnLines": 1006,
+        "done": true,
+        "strings": [
+            {
+                "s": "PlaySoundPacketPayload",
+                "addr": "0x150905e38"
+            },
+            {
+                "s": "Name",
+                "addr": "0x1508d0982"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            },
+            {
+                "s": "Volume",
+                "addr": "0x1508c8fae"
+            },
+            {
+                "s": "Pitch",
+                "addr": "0x1508a1f50"
+            },
+            {
+                "s": "Loop Count",
+                "addr": "0x150807eb9"
+            },
+            {
+                "s": "Server Sound Handle",
+                "addr": "0x1508d6441"
+            },
+            {
+                "s": "Playback Position Seconds",
+                "addr": "0x15083c317"
+            },
+            {
+                "s": "Start Delay Seconds",
+                "addr": "0x15083c303"
+            },
+            {
+                "s": "Attach Options",
+                "addr": "0x15082b247"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149EBC9F0",
+                "addr": "0x149ebc9f0"
+            },
+            {
+                "fn": "sub_14A1362A0",
+                "addr": "0x14a1362a0"
+            },
+            {
+                "fn": "sub_149C45610",
+                "addr": "0x149c45610"
+            },
+            {
+                "fn": "sub_143B696C0",
+                "addr": "0x143b696c0"
+            },
+            {
+                "fn": "sub_143B703E0",
+                "addr": "0x143b703e0"
+            },
+            {
+                "fn": "sub_143B70FC0",
+                "addr": "0x143b70fc0"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_143B71470",
+                "addr": "0x143b71470"
+            },
+            {
+                "fn": "sub_143B716D0",
+                "addr": "0x143b716d0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1427F42C0",
+                "addr": "0x1427f42c0"
+            },
+            {
+                "fn": "sub_14279FF60",
+                "addr": "0x14279ff60"
+            },
+            {
+                "fn": "sub_143B71900",
+                "addr": "0x143b71900"
+            },
+            {
+                "fn": "sub_143B71B10",
+                "addr": "0x143b71b10"
+            },
+            {
+                "fn": "sub_141AB54E0",
+                "addr": "0x141ab54e0"
+            },
+            {
+                "fn": "sub_141AB5140",
+                "addr": "0x141ab5140"
+            },
+            {
+                "fn": "sub_143B71D50",
+                "addr": "0x143b71d50"
+            },
+            {
+                "fn": "sub_143B71F60",
+                "addr": "0x143b71f60"
+            },
+            {
+                "fn": "sub_143B721A0",
+                "addr": "0x143b721a0"
+            },
+            {
+                "fn": "sub_143B723B0",
+                "addr": "0x143b723b0"
+            },
+            {
+                "fn": "sub_141F398A0",
+                "addr": "0x141f398a0"
+            },
+            {
+                "fn": "sub_1409C4800",
+                "addr": "0x1409c4800"
+            },
+            {
+                "fn": "sub_143B725F0",
+                "addr": "0x143b725f0"
+            },
+            {
+                "fn": "sub_143B727F0",
+                "addr": "0x143b727f0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_1409B7690",
+                "addr": "0x1409b7690"
+            },
+            {
+                "fn": "sub_1409B72E0",
+                "addr": "0x1409b72e0"
+            },
+            {
+                "fn": "sub_143B72A30",
+                "addr": "0x143b72a30"
+            },
+            {
+                "fn": "sub_143B72C30",
+                "addr": "0x143b72c30"
+            },
+            {
+                "fn": "sub_143B740F0",
+                "addr": "0x143b740f0"
+            },
+            {
+                "fn": "sub_143B73D40",
+                "addr": "0x143b73d40"
+            },
+            {
+                "fn": "sub_143B74120",
+                "addr": "0x143b74120"
+            },
+            {
+                "fn": "sub_143B74330",
+                "addr": "0x143b74330"
+            },
+            {
+                "fn": "sub_1430BF3C0",
+                "addr": "0x1430bf3c0"
+            },
+            {
+                "fn": "sub_1430BF030",
+                "addr": "0x1430bf030"
+            },
+            {
+                "fn": "sub_143B748A0",
+                "addr": "0x143b748a0"
+            },
+            {
+                "fn": "sub_143B74AB0",
+                "addr": "0x143b74ab0"
+            },
+            {
+                "fn": "sub_143B74CF0",
+                "addr": "0x143b74cf0"
+            },
+            {
+                "fn": "sub_143B74F00",
+                "addr": "0x143b74f00"
+            },
+            {
+                "fn": "sub_143B763C0",
+                "addr": "0x143b763c0"
+            },
+            {
+                "fn": "sub_143B76010",
+                "addr": "0x143b76010"
+            },
+            {
+                "fn": "sub_143B763F0",
+                "addr": "0x143b763f0"
+            },
+            {
+                "fn": "sub_143B76600",
+                "addr": "0x143b76600"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ModalFormResponsePacket",
+        "payloadRaw": "ModalFormResponsePacketPayload",
+        "payloadAddr": "0x150905a6f",
+        "genFn": "sub_145244650",
+        "fnAddr": "sub_145244650",
+        "size": 3864,
+        "pages": 3,
+        "insnLines": 1027,
+        "done": true,
+        "strings": [
+            {
+                "s": "ModalFormCancelReason",
+                "addr": "0x15086de2a"
+            },
+            {
+                "s": "UserClosed",
+                "addr": "0x1508f9417"
+            },
+            {
+                "s": "UserBusy",
+                "addr": "0x1507e66a5"
+            },
+            {
+                "s": "ModalFormResponsePacketPayload",
+                "addr": "0x150905a6f"
+            },
+            {
+                "s": "Form ID",
+                "addr": "0x150b1fde4"
+            },
+            {
+                "s": "JSON Response",
+                "addr": "0x1508bd3f5"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_14534F980",
+                "addr": "0x14534f980"
+            },
+            {
+                "fn": "sub_14534FE80",
+                "addr": "0x14534fe80"
+            },
+            {
+                "fn": "sub_145353360",
+                "addr": "0x145353360"
+            },
+            {
+                "fn": "sub_145353850",
+                "addr": "0x145353850"
+            },
+            {
+                "fn": "sub_145353910",
+                "addr": "0x145353910"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140E4B0F0",
+                "addr": "0x140e4b0f0"
+            },
+            {
+                "fn": "sub_145353940",
+                "addr": "0x145353940"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_140E4AB60",
+                "addr": "0x140e4ab60"
+            },
+            {
+                "fn": "sub_140E4B300",
+                "addr": "0x140e4b300"
+            },
+            {
+                "fn": "sub_1453539E0",
+                "addr": "0x1453539e0"
+            },
+            {
+                "fn": "sub_140E4AE00",
+                "addr": "0x140e4ae00"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_145353B00",
+                "addr": "0x145353b00"
+            },
+            {
+                "fn": "sub_14534C7C0",
+                "addr": "0x14534c7c0"
+            },
+            {
+                "fn": "sub_145353BA0",
+                "addr": "0x145353ba0"
+            },
+            {
+                "fn": "sub_145354760",
+                "addr": "0x145354760"
+            },
+            {
+                "fn": "sub_1416E9650",
+                "addr": "0x1416e9650"
+            },
+            {
+                "fn": "sub_140B68DF0",
+                "addr": "0x140b68df0"
+            },
+            {
+                "fn": "sub_145354C00",
+                "addr": "0x145354c00"
+            },
+            {
+                "fn": "sub_145354E00",
+                "addr": "0x145354e00"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_145355030",
+                "addr": "0x145355030"
+            },
+            {
+                "fn": "sub_145355190",
+                "addr": "0x145355190"
+            },
+            {
+                "fn": "sub_1409BAE50",
+                "addr": "0x1409bae50"
+            },
+            {
+                "fn": "sub_1409BA570",
+                "addr": "0x1409ba570"
+            },
+            {
+                "fn": "sub_145355260",
+                "addr": "0x145355260"
+            },
+            {
+                "fn": "sub_145355450",
+                "addr": "0x145355450"
+            },
+            {
+                "fn": "sub_145356360",
+                "addr": "0x145356360"
+            },
+            {
+                "fn": "sub_145355FB0",
+                "addr": "0x145355fb0"
+            },
+            {
+                "fn": "sub_145356390",
+                "addr": "0x145356390"
+            },
+            {
+                "fn": "sub_1453565A0",
+                "addr": "0x1453565a0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_140C40EF0",
+                "addr": "0x140c40ef0"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "RespawnPacket",
+        "payloadRaw": "RespawnPacketPayload",
+        "payloadAddr": "0x150905588",
+        "genFn": "sub_146ca58b0",
+        "fnAddr": "sub_146CA58B0",
+        "size": 3932,
+        "pages": 2,
+        "insnLines": 972,
+        "done": true,
+        "strings": [
+            {
+                "s": "RespawnPacketPayload",
+                "addr": "0x150905588"
+            },
+            {
+                "s": "PlayerRespawnState",
+                "addr": "0x1508b8176"
+            },
+            {
+                "s": "SearchingForSpawn",
+                "addr": "0x15086a3b6"
+            },
+            {
+                "s": "ReadyToSpawn",
+                "addr": "0x15086a3e6"
+            },
+            {
+                "s": "Position",
+                "addr": "0x150872258"
+            },
+            {
+                "s": "Player Runtime Id",
+                "addr": "0x15090bd49"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_149C4A120",
+                "addr": "0x149c4a120"
+            },
+            {
+                "fn": "sub_14A0C44E0",
+                "addr": "0x14a0c44e0"
+            },
+            {
+                "fn": "sub_146DA6430",
+                "addr": "0x146da6430"
+            },
+            {
+                "fn": "sub_146DA9330",
+                "addr": "0x146da9330"
+            },
+            {
+                "fn": "sub_146CBAA10",
+                "addr": "0x146cbaa10"
+            },
+            {
+                "fn": "sub_146CBAF10",
+                "addr": "0x146cbaf10"
+            },
+            {
+                "fn": "sub_146CBE3F0",
+                "addr": "0x146cbe3f0"
+            },
+            {
+                "fn": "sub_146CBE8E0",
+                "addr": "0x146cbe8e0"
+            },
+            {
+                "fn": "sub_146CBE9A0",
+                "addr": "0x146cbe9a0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140E4B0F0",
+                "addr": "0x140e4b0f0"
+            },
+            {
+                "fn": "sub_146CBE9D0",
+                "addr": "0x146cbe9d0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_140E4AB60",
+                "addr": "0x140e4ab60"
+            },
+            {
+                "fn": "sub_140E4B300",
+                "addr": "0x140e4b300"
+            },
+            {
+                "fn": "sub_146CBEA70",
+                "addr": "0x146cbea70"
+            },
+            {
+                "fn": "sub_140E4AE00",
+                "addr": "0x140e4ae00"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_146CBEB90",
+                "addr": "0x146cbeb90"
+            },
+            {
+                "fn": "sub_146CBEC30",
+                "addr": "0x146cbec30"
+            },
+            {
+                "fn": "sub_146DA9EF0",
+                "addr": "0x146da9ef0"
+            },
+            {
+                "fn": "sub_141F48700",
+                "addr": "0x141f48700"
+            },
+            {
+                "fn": "sub_141F48380",
+                "addr": "0x141f48380"
+            },
+            {
+                "fn": "sub_146DAA390",
+                "addr": "0x146daa390"
+            },
+            {
+                "fn": "sub_146DAA5A0",
+                "addr": "0x146daa5a0"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_146DAA7D0",
+                "addr": "0x146daa7d0"
+            },
+            {
+                "fn": "sub_146DAA9D0",
+                "addr": "0x146daa9d0"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_141FD2E70",
+                "addr": "0x141fd2e70"
+            },
+            {
+                "fn": "sub_141FD2B00",
+                "addr": "0x141fd2b00"
+            },
+            {
+                "fn": "sub_146DAAF30",
+                "addr": "0x146daaf30"
+            },
+            {
+                "fn": "sub_146DAB140",
+                "addr": "0x146dab140"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "UpdateSoftEnumPacket",
+        "payloadRaw": "UpdateSoftEnumPacketPayload",
+        "payloadAddr": "0x150905715",
+        "genFn": "sub_1460b44c0",
+        "fnAddr": "sub_1460B44C0",
+        "size": 3950,
+        "pages": 3,
+        "insnLines": 1002,
+        "done": true,
+        "strings": [
+            {
+                "s": "SoftEnumUpdateType",
+                "addr": "0x1508c5b93"
+            },
+            {
+                "s": "Remove",
+                "addr": "0x1508b1a8a"
+            },
+            {
+                "s": "Replace",
+                "addr": "0x1508ea855"
+            },
+            {
+                "s": "UpdateSoftEnumPacketPayload",
+                "addr": "0x150905715"
+            },
+            {
+                "s": "Enum Name",
+                "addr": "0x1508d07a4"
+            },
+            {
+                "s": "Values"
+            },
+            {
+                "s": "Update Type",
+                "addr": "0x1508c6505"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_1461B53E0",
+                "addr": "0x1461b53e0"
+            },
+            {
+                "fn": "sub_1461B58E0",
+                "addr": "0x1461b58e0"
+            },
+            {
+                "fn": "sub_1461B8DC0",
+                "addr": "0x1461b8dc0"
+            },
+            {
+                "fn": "sub_1461B92B0",
+                "addr": "0x1461b92b0"
+            },
+            {
+                "fn": "sub_1461B9370",
+                "addr": "0x1461b9370"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140E4B0F0",
+                "addr": "0x140e4b0f0"
+            },
+            {
+                "fn": "sub_1461B93A0",
+                "addr": "0x1461b93a0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_140E4AB60",
+                "addr": "0x140e4ab60"
+            },
+            {
+                "fn": "sub_140E4B300",
+                "addr": "0x140e4b300"
+            },
+            {
+                "fn": "sub_1461B9440",
+                "addr": "0x1461b9440"
+            },
+            {
+                "fn": "sub_140E4AE00",
+                "addr": "0x140e4ae00"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_1461B9560",
+                "addr": "0x1461b9560"
+            },
+            {
+                "fn": "sub_1461B9600",
+                "addr": "0x1461b9600"
+            },
+            {
+                "fn": "sub_1461B2050",
+                "addr": "0x1461b2050"
+            },
+            {
+                "fn": "sub_1461B96A0",
+                "addr": "0x1461b96a0"
+            },
+            {
+                "fn": "sub_1461BA270",
+                "addr": "0x1461ba270"
+            },
+            {
+                "fn": "sub_1409B4F50",
+                "addr": "0x1409b4f50"
+            },
+            {
+                "fn": "sub_1409B1700",
+                "addr": "0x1409b1700"
+            },
+            {
+                "fn": "sub_1461BA710",
+                "addr": "0x1461ba710"
+            },
+            {
+                "fn": "sub_1461BA970",
+                "addr": "0x1461ba970"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_141AB86E0",
+                "addr": "0x141ab86e0"
+            },
+            {
+                "fn": "sub_141AB7700",
+                "addr": "0x141ab7700"
+            },
+            {
+                "fn": "sub_1461BABB0",
+                "addr": "0x1461babb0"
+            },
+            {
+                "fn": "sub_1461BAE00",
+                "addr": "0x1461bae00"
+            },
+            {
+                "fn": "sub_1461BB040",
+                "addr": "0x1461bb040"
+            },
+            {
+                "fn": "sub_1461BB240",
+                "addr": "0x1461bb240"
+            },
+            {
+                "fn": "sub_14092AC20",
+                "addr": "0x14092ac20"
+            },
+            {
+                "fn": "sub_14092B250",
+                "addr": "0x14092b250"
+            },
+            {
+                "fn": "sub_1409C3C50",
+                "addr": "0x1409c3c50"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    },
+    {
+        "payload": "ClientboundPlayAudioContentPacket",
+        "payloadRaw": "ClientboundPlayAudioContentPacketPayload",
+        "payloadAddr": "0x150904f3e",
+        "genFn": "sub_1489697a0",
+        "fnAddr": "sub_1489697A0",
+        "size": 3979,
+        "pages": 2,
+        "insnLines": 991,
+        "done": true,
+        "strings": [
+            {
+                "s": "AudioContentPlaybackType",
+                "addr": "0x1508c593d"
+            },
+            {
+                "s": "Music",
+                "addr": "0x15090dd8a"
+            },
+            {
+                "s": "Sound",
+                "addr": "0x1508ee407"
+            },
+            {
+                "s": "ConcurrentMusic",
+                "addr": "0x15090dd6b"
+            },
+            {
+                "s": "ClientboundPlayAudioContentPacketPayload",
+                "addr": "0x150904f3e"
+            },
+            {
+                "s": "ClientboundPlayAudioContentPacketPayloa"
+            },
+            {
+                "s": "Shared Metadata",
+                "addr": "0x15091ca5a"
+            },
+            {
+                "s": "Playback Content",
+                "addr": "0x15080afbb"
+            },
+            {
+                "s": "Playback Type",
+                "addr": "0x1508c64ca"
+            },
+            {
+                "s": "Play Sound",
+                "addr": "0x1508ee3f1"
+            }
+        ],
+        "calls": [
+            {
+                "fn": "sub_148A1C520",
+                "addr": "0x148a1c520"
+            },
+            {
+                "fn": "sub_148A1CA20",
+                "addr": "0x148a1ca20"
+            },
+            {
+                "fn": "sub_148A1FF00",
+                "addr": "0x148a1ff00"
+            },
+            {
+                "fn": "sub_148A203F0",
+                "addr": "0x148a203f0"
+            },
+            {
+                "fn": "sub_148A204B0",
+                "addr": "0x148a204b0"
+            },
+            {
+                "fn": "sub_1409B4F80",
+                "addr": "0x1409b4f80"
+            },
+            {
+                "fn": "sub_140E4B0F0",
+                "addr": "0x140e4b0f0"
+            },
+            {
+                "fn": "sub_148A204E0",
+                "addr": "0x148a204e0"
+            },
+            {
+                "fn": "sub_1409B4D90",
+                "addr": "0x1409b4d90"
+            },
+            {
+                "fn": "sub_140E4AB60",
+                "addr": "0x140e4ab60"
+            },
+            {
+                "fn": "sub_140E4B300",
+                "addr": "0x140e4b300"
+            },
+            {
+                "fn": "sub_148A20580",
+                "addr": "0x148a20580"
+            },
+            {
+                "fn": "sub_140E4AE00",
+                "addr": "0x140e4ae00"
+            },
+            {
+                "fn": "sub_1409B5B60",
+                "addr": "0x1409b5b60"
+            },
+            {
+                "fn": "sub_148A206A0",
+                "addr": "0x148a206a0"
+            },
+            {
+                "fn": "sub_148A20740",
+                "addr": "0x148a20740"
+            },
+            {
+                "fn": "sub_148966080",
+                "addr": "0x148966080"
+            },
+            {
+                "fn": "sub_143AB5DA0",
+                "addr": "0x143ab5da0"
+            },
+            {
+                "fn": "sub_148A19AD0",
+                "addr": "0x148a19ad0"
+            },
+            {
+                "fn": "sub_148A207E0",
+                "addr": "0x148a207e0"
+            },
+            {
+                "fn": "sub_148A21400",
+                "addr": "0x148a21400"
+            },
+            {
+                "fn": "sub_141FBED80",
+                "addr": "0x141fbed80"
+            },
+            {
+                "fn": "sub_141FBE9B0",
+                "addr": "0x141fbe9b0"
+            },
+            {
+                "fn": "sub_148A218A0",
+                "addr": "0x148a218a0"
+            },
+            {
+                "fn": "sub_148A21B00",
+                "addr": "0x148a21b00"
+            },
+            {
+                "fn": "sub_1409AFFF0",
+                "addr": "0x1409afff0"
+            },
+            {
+                "fn": "sub_148A21D30",
+                "addr": "0x148a21d30"
+            },
+            {
+                "fn": "sub_148A21F90",
+                "addr": "0x148a21f90"
+            },
+            {
+                "fn": "sub_148A221D0",
+                "addr": "0x148a221d0"
+            },
+            {
+                "fn": "sub_148A223D0",
+                "addr": "0x148a223d0"
+            },
+            {
+                "fn": "sub_143B6F750",
+                "addr": "0x143b6f750"
+            },
+            {
+                "fn": "sub_143B696C0",
+                "addr": "0x143b696c0"
+            },
+            {
+                "fn": "sub_148A22930",
+                "addr": "0x148a22930"
+            },
+            {
+                "fn": "sub_148A22D10",
+                "addr": "0x148a22d10"
+            },
+            {
+                "fn": "sub_141320A60",
+                "addr": "0x141320a60"
+            }
+        ]
+    }
+]
