@@ -1,6 +1,33 @@
 # Bedrock 26.70 wire notes
 
-> Audit status, 2026-12-17: preserved historical wire notes. Batch framing, header bit assignments, compression, encryption, checksums and sequencing below remain UNKNOWN in the current binary audit until concrete implementations and callers are attached. See [Serialization/Index.md](../Serialization/Index.md) for currently verified primitives and [NetherNet overview](Overview.md) for signaling scope. Original text follows unchanged.
+Audit updated 2026-12-18. This page separates current application-buffer evidence from historical wire recipes. The older sections are retained below; the [backup](../Evidence/Backups/2026-12-18-nethernet-resume/NetherNet/bedrock-wire.md) preserves their original audit banner. Database base `0x140000000` is now reported by the [live survey](../Evidence/nethernet-resumed-survey.md); executable hashes remain unavailable.
+
+## Established application-buffer path
+
+CONFIRMED `sub_142B6C910` reads an unsigned VarInt header and extracts selector `header & 0x3FF`, field A `(header >> 10) & 3`, and field B `(header >> 12) & 3`. Its factory case 1 constructs Login; case 193 constructs RequestNetworkSettings. [Header/factory/reader trace](../Serialization/PacketHeader.md), [settings trace](../Serialization/RequestNetworkSettings.md). The source names `sender` and `recipient` are not established solely by that bit extraction, and the historical upper-bit-zero requirement has not been established as a receive validation rule.
+
+CONFIRMED outgoing [sender trace](../Login/Sender.md): installed sender table `0x1503BBC40`, slot `+0x10`, branches through `sub_142B4E750`, composes conditional header bits and invokes packet writer `+0x28`. Helper `sub_142B713F0` can hand the resulting string to a matched connection entry's `+0x118` interface, slot `+8`. That concrete interface implementation remains UNKNOWN.
+
+| Layer | Confirmed local representation | Unresolved join |
+| --- | --- | --- |
+| Application payload | Login ordinary reader: BE32 version and outer VarUInt-length request; inner request has two LE32 lengths | Complete concrete outer writer modes and actual transport handoff |
+| RequestNetworkSettings | Ordinary reader BE32 version; writer output slot `+0x40` | Actual stream-object association and settings response/compression state |
+| Application header | Unsigned VarInt, low 10-bit selector, two two-bit fields | Full public routing semantics and reserved-bit policy |
+| Data channel | Countdown byte before each fragment; ordered assembly or unordered prefix stripping | Binding from application sender's final interface |
+| LAN signaling | Packed kind-2 record, optional kind-3 reliable wrapper; HMAC/encryption wrapper | This is a separate signaling/discovery path; not an established game-batch encoding |
+| Game batch | Historical `0xFE`, packet lengths and compression/encryption recipe | Concrete writer/reader and selected runtime transforms remain UNKNOWN |
+
+The 255-fragment limit is a transport split limit, not a packet-registry size, sub-client count or batch compression limit. A channel receive queue may be partially consumed. Neither that queue boundary nor LAN kind 3 identifies an application packet. [Transport](Transport.md), [LAN records](Discovery.md), [memory bases](Internals.md).
+
+## Crypto and compression evidence boundaries
+
+The LAN wrapper now has a joined HMAC-SHA256/AES-256-ECB path, with application-derived key bytes. This cannot establish the historical ECDH-P384/AES-CTR game path below. Similarly, the presence of `AES-256-CTR`, `AES-256-CFB8`, `Snappy` or handshake reflection strings does not establish their active consumers, message ordering, keys or nonce/counter reset policy.
+
+UNKNOWN in the current game-batch trace: `0xFE` placement, compression-selector gating and algorithm IDs, full length-delimited batch grammar, settings threshold endian/field mapping, checksum formula, key derivation, cipher mode selection, counter lifetimes and live sub-client routing. The final connection interface is the concrete next target; its construction/table must be traced before importing any of these historical recipes.
+
+## Historical wire recipe
+
+The following sections preserve the earlier claims. Only the narrower observations in the sections above have current executable support.
 
 ## Batch
 

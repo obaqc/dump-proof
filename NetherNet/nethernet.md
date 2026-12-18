@@ -1,6 +1,32 @@
 # NetherNet — implementation notes and endpoints
 
-> Audit status, 2026-12-17: this historical document is preserved. Endpoints, headers, channel settings, framing, discovery cryptography and the end-to-end sequence below have not been re-established through their executable paths in the current IDA audit. Treat them as UNKNOWN unless a narrower finding is explicitly confirmed in [Overview.md](Overview.md), [Transport.md](Transport.md) or [Connection.md](Connection.md). The two signaling constructor literals are confirmed; their presence alone does not confirm the full JSON schema. Image base `0x140000000` below remains provisional in this audit. Original text follows unchanged.
+Audit updated 2026-12-18. The table below is the current interpretation; the older notes below it are retained as historical research. Before this continuation, the entire page was marked unaudited. The expansion now supplies executable evidence for selected transport, identity and LAN claims and corrects the old LAN header. [Database survey](../Evidence/nethernet-resumed-survey.md), [verification](../Evidence/nethernet-expansion-checks.md).
+
+## Current claim audit
+
+| Historical claim | Current status and concrete boundary |
+| --- | --- |
+| Fixed multiplayer/session and signaling hosts | UNKNOWN as active endpoint configuration; string presence or a recipe is insufficient |
+| `/ws/v1.0/messaging/connect` suffix | CONFIRMED concatenation in `sub_142A848C0`, e.g. `0x142A84EDE` / `0x142A85026`; [pseudocode](../Evidence/nethernet-expanded-function-142a848c0.md). Host/scheme/auth headers and final socket call remain unresolved |
+| Dedicated join URL exactly `/v1/join?version=...` | UNKNOWN; saved navigation also finds `{}/v1/join/{}` and `Expected /v1/join/{networkId}`. These are distinct shapes, not interchangeable proof; [navigation](../Evidence/nethernet-expanded-discovery-navigation.md) |
+| UDP discovery always uses 7551 | UNKNOWN default; actual setup reads a configured port and can fall back to port zero; [Discovery](Discovery.md) |
+| All listed JSON-RPC schemas/directions | Only selected constructor literals, conversion nesting and response-key storage established; serializer schemas and complete transaction directions remain UNKNOWN |
+| `TYPE CONNECTION_ID DATA` parser | UNKNOWN exact grammar; no confirmed separator/count parser attached |
+| Two channel labels and creation flags | Incoming `ReliableDataChannel` is exact; every other label takes fallback adapter. Outgoing labels/options/stream IDs remain UNKNOWN; [Connection](Connection.md) |
+| Countdown fragmentation | CONFIRMED ordered send/reassembly, 255-fragment ceiling; selector-0 oversize drop; [Transport](Transport.md) |
+| Unreliable prefix must equal zero | Local sender emits zero; receiver discards the first byte without a zero comparison. A universal receive-side rule is unsupported |
+| SDP `assertion` and nested `idp` envelope | CONFIRMED JSON kinds, encoded size bound and four-string result; [Identity](Identity.md) |
+| ES384/raw signature/token/domain recipe | UNKNOWN concrete signer/verifier and trust policy; type checks do not authenticate a token |
+| LAN HMAC-SHA256 + AES-256-ECB | CONFIRMED encode/decode call chain and binary algorithm descriptors. Default PKCS#7 is INFERRED pending full initialization-state audit; [Discovery](Discovery.md) |
+| LAN key derives from application value | CONFIRMED SHA256 over the constructor input's eight native little-endian bytes. Constant `0xDEADBEEF` and configuration source remain UNKNOWN |
+| Common header ends in `request_id` | **CORRECTED:** qword at `+0x0C` is checked as protocol version 0/1; kind 2 and reliable records write 1 |
+| Only discovery request/response kinds exist | **EXPANDED:** dispatcher has kinds 0–4, including signal, reliable wrapper and ACK; reliable records add three qwords after the common header |
+| Advertisement varint field order | UNKNOWN full producer/consumer chain. Dispatcher copies opaque bytes; a copied blob is not a schema proof |
+| Game encryption/handshake sequence | Separate [application wire audit](bedrock-wire.md); no end-to-end acceptance test |
+
+## Historical notes retained for comparison
+
+The sections below are the preserved claims, not an additional confidence tier. Where they conflict with the matrix, use the addressed implementation evidence above. In particular, do not implement their old LAN `request_id` header as the current record format. Original pre-continuation content is also in the [backup](../Evidence/Backups/2026-12-18-nethernet-resume/NetherNet/nethernet.md).
 
 Read-only notes for the Bedrock 26.70 family. These are protocol observations, not
 credentials. No Mojang code is copied.

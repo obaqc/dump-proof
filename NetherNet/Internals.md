@@ -121,7 +121,7 @@ CONFIRMED `sub_14298A060`, [pseudocode](../Evidence/nethernet-expanded-function-
 | `+0x118` | First channel adapter, used for ordered/reliable sends |
 | `+0x210` | Second channel adapter, used for unordered sends; adapters are separated by `0xF8` bytes |
 
-The same memory addresses appear from session base as `B+0x208` and `B+0x300`. For example, ordered malformed-receive cleanup loads channel `C+0x200 = first_adapter+0xE8`; unordered malformed-receive cleanup loads `C+0x2F8 = second_adapter+0xE8`. These adjusted bases reconcile the apparent different offsets in the callbacks.
+The adapter addresses appear from session base as **`B+0x228` and `B+0x320`**: `0x110+0x118=0x228`, `0x110+0x210=0x320`. Ordered malformed-receive cleanup loads channel `C+0x200 = first_adapter+0xE8 = B+0x310`; unordered cleanup loads `C+0x2F8 = second_adapter+0xE8 = B+0x408`. These adjusted bases reconcile the apparent different offsets in the callbacks. The previous `B+0x208` / `B+0x300` wording was arithmetic error and is superseded here.
 
 ## One channel adapter `A`
 
@@ -187,3 +187,29 @@ struct IdentityView {
 ```
 
 For byte-level fragmentation examples use [Transport.md](Transport.md). For identity envelope strings use [Identity.md](Identity.md). For independent LAN records use [Discovery.md](Discovery.md). Original names, complete class sizes, cross-build offsets, all field meanings, and the final binding between these network objects and the Login connection interface remain explicit investigation targets.
+
+## Separate LAN state and socket wrapper
+
+CONFIRMED loads/stores in [LAN dispatcher](../Evidence/nethernet-expanded-function-1429a6370.md), its [complete assembly](../Evidence/nethernet-resumed-assembly-1429a6370-0.md), [socket setup](../Evidence/nethernet-resumed-function-14296cc60.md) and [crypto construction](../Evidence/nethernet-resumed-function-142967ce0.md). Let `L = *callback_context`, the primary pointer used by the LAN dispatcher; this is not the secondary network interface `S` or session `B` above.
+
+| Base | Offset | Observed use |
+| --- | --- | --- |
+| `L` | `+0x30` | Execution/thread context used by socket setup/send |
+| `L` | `+0x1F8` | Event queue passed to `sub_1409151A0` |
+| `L` | `+0x278` | Socket-wrapper pointer; replaced by setup and used for ACK sends |
+| `L` | `+0x280` | Bound-address storage |
+| `L` | `+0x2E0/+0x2E8` | Configuration value and 16-bit requested port passed to socket constructor |
+| `L` | `+0x318` | Pending reliable-message tree |
+| `L` | `+0x328` | Receive-context tree |
+| `L` | `+0x330` | Receive-context count, checked against 256 |
+| `L` | `+0x338` | Pending reliable-byte accounting; reduced on matching ACK |
+| `L` | `+0x340` | Local instance/correlation value compared against ACK `+0x1C`; semantic name INFERRED |
+| Receive tree node | `+0x58` | Highest sequence seen |
+| Same node | `+0x60..+0x7F` | Four 64-bit words, 256 sequence positions |
+| Same node | `+0x80` | Last accepted-window timestamp |
+| Socket wrapper | `+0x150` | Crypto-context pointer installed by `sub_142967CE0` |
+| Crypto context | `+0/+8` | Cleanup function / cipher-context pointer |
+| Same context | `+0x10/+0x18/+0x20` | Derived key buffer triple |
+| Same context | `+0x28/+0x30/+0x38` | Reused output buffer triple |
+
+The socket constructor installs table `0x1503B2D80`; its `+0x28/+0x30` entries select encoding send wrappers, and `+0x38/+0x48` select decoding receive wrappers. A separately installed interface table at `0x1503B2E38` must retain its own adjusted base. [Raw table region](../Evidence/nethernet-resumed-lan-provider-tables.md), [constructor](../Evidence/nethernet-resumed-function-14296d020.md), [encode](../Evidence/nethernet-resumed-function-142968060.md), [decode](../Evidence/nethernet-resumed-function-1429683b0.md). Packed LAN field offsets are byte-buffer offsets and are documented separately from all process-memory tables in [Discovery.md](Discovery.md).

@@ -167,6 +167,14 @@ CONFIRMED offsets in [the named case-193 packet](../Serialization/RequestNetwork
 
 Do not merge stream table `0x15031CD20` with adapter table `0x150318C00`: the latter's slot `+0x40` forwards to underlying slot `+0x78` with `VarInt64` diagnostic. [Table bytes and separate adapter assembly](../Serialization/RequestNetworkSettings.md). All offsets are process-memory positions, not payload offsets.
 
+## NetherNet expansion: separate object bases
+
+The [dedicated memory reference](../NetherNet/Internals.md) now records the primary network object, secondary send/read interface, peer map and vector, session, multiplexer, two adapters, callback tables and ring buffers. Important base arithmetic: `S=N+0x30`; `C=B+0x110`; adapters `C+0x118/C+0x210` are session `B+0x228/B+0x320`. The incoming observer base is adapter `+0x30`. These offsets are not mutually interchangeable.
+
+[Identity.md](../NetherNet/Identity.md) records a distinct four-string output at `+0/+0x20/+0x40/+0x60`, presence byte `+0x80`. [Discovery.md](../NetherNet/Discovery.md) records both packed LAN wire fields and separate process-memory pending/receive contexts. The latter's 256-bit receive bitmap and its crypto-context buffers must not be merged with data-channel reassembly storage or application packet objects.
+
+Evidence and coverage: [network constructor](../Evidence/nethernet-expanded-function-142974550.md), [interface bytes](../Evidence/nethernet-expanded-interface-tables.md), [identity parser](../Evidence/nethernet-expanded-function-142965e70.md), [LAN dispatcher complete assembly](../Evidence/nethernet-resumed-assembly-1429a6370-0.md), [verification report](../Evidence/nethernet-expansion-checks.md). Full original class sizes and public declarations remain unresolved.
+
 ## Remaining structure work
 
 UNKNOWN: complete packet base class, allocation sizes/ownership for Login and skin inputs, generic JSON ABI, token result classes, NetherNet public ID representation, endpoint/address structures, peer connection state enums, callback layouts and cryptographic contexts. Use callers and actual read/write instructions before extending these partial layouts.

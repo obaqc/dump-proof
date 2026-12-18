@@ -1,4 +1,4 @@
-# Signaling conversion and transport boundaries
+# Signaling conversion, data framing and channel queues
 
 Database: `Windows Client 26.70.i64`, AMD64, session `ab1c78d6`. Provisional RVAs use `0x140000000`. This page uses descriptive roles and retains IDA symbols. [Confidence policy](../Evidence/Index.md).
 
@@ -25,8 +25,8 @@ flowchart TD
     B --> C[sub_142C7DEA0: conversion]
     C --> D[sub_142319CF0: outer object]
     D --> E[sub_142371820: optional string result]
-    E --> F[sub_1423720E0: next send path]
-    F --> G[Async response registration after provider send]
+    E --> F[State +0xE8 interface: send slot +0x10]
+    F --> G[sub_1423720E0: async response registration]
     G -. unresolved .-> H[Remote signaling delivery]
 ```
 
@@ -34,7 +34,7 @@ Solid edges correspond to observed local calls/data flow; dashed edges are inves
 
 ## Historical claims awaiting verification
 
-The preserved [nethernet.md](nethernet.md) describes service endpoints, JSON-RPC response keys, `TYPE CONNECTION_ID DATA` signal text, WebRTC channels, fragment prefixes, SDP identity assertions and discovery cryptography. The preserved [bedrock-wire.md](bedrock-wire.md) describes packet headers, batch compression, checksums and encryption. These remain UNKNOWN in this audit unless a specific observation above independently supports a limited part of a claim.
+The [historical-claim matrix](nethernet.md) separates service endpoints, JSON-RPC keys, signal grammar and channel creation options from the transport findings below. [Identity.md](Identity.md) now establishes SDP envelope parsing, and [Discovery.md](Discovery.md) traces a separate LAN crypto/ACK path. [bedrock-wire.md](bedrock-wire.md) identifies which application-header claims have independent evidence. The expanded findings supersede earlier blanket UNKNOWN labels only within their stated paths.
 
 To validate the historical claims, trace endpoint strings into request setup; signaling receive parsers into method dispatch; WebRTC/SCTP channel creation into receive/send callbacks; and game-network adapters into compression/encryption primitives. A method-name string establishes neither reliability nor remote trust policy. A compression/encryption algorithm used by discovery need not be used by game batches.
 
@@ -115,3 +115,11 @@ The adapter swaps queue bookkeeping into locals during the drain and restores un
 ## What is now established, and what remains open
 
 Established: countdown framing, ordered countdown validation, unordered prefix stripping, split/drop limits, queue storage/partial reads, channel observer registration, and a buffered-amount send gate. The label comparison for `ReliableDataChannel` is byte-confirmed in [Connection.md](Connection.md). Source channel-creation options such as `ordered`, `maxRetransmits`, SCTP stream IDs, negotiated flags and the exact second-channel name still require their creation calls. Neither the application encryption notes nor DTLS provider strings substitute for that trace.
+
+## Buffer ownership across send and receive
+
+CONFIRMED local ownership flow: the prefix helper allocates a fresh buffer; `sub_14298A9B0` retains/copies it into scheduled work; `sub_1429ADAA0` moves it into the adapter ring. The drain moves queued storage into a binary-marked channel-message temporary before calling the underlying channel. Incoming observer `sub_14298B390` supplies a pointer/count to its callback; ordered receive appends into owned assembly storage, while unordered receive copies into owned queue storage. The network read method may then partially consume and compact a front buffer. These are buffer boundaries, not proof that every queue element corresponds to one Minecraft application packet. [Send scheduler](../Evidence/nethernet-expanded-function-14298a9b0.md), [insertion](../Evidence/nethernet-expanded-function-1429adaa0.md), [read](../Evidence/nethernet-expanded-function-142977630.md).
+
+The LAN reliable path has a different format: a 44-byte outer header, kind 3/4, identifiers, pending-message matching and a duplicate bitmap. Its retransmission timer does not govern SCTP channel sends. [Discovery.md](Discovery.md) gives exact fields and validation; the crypto wrapper there must not be prepended to data-channel fragments without a joining call path.
+
+Capture coverage, page lengths and the explicitly partial LAN capture left by the previous session are recorded in [nethernet-expansion-checks.md](../Evidence/nethernet-expansion-checks.md).

@@ -88,6 +88,42 @@ CONFIRMED operations in the linked small functions. For each constructor `a1` is
 
 For incoming code and pointer references, consult [Login/skin/signaling xrefs](../Evidence/login-pass-xrefs.md), [original Login xrefs](../Evidence/login-xrefs.md), [skin xrefs](../Evidence/skin-xrefs.md), [packet-name xrefs](../Evidence/packet-name-fragments.md) and [VirtualContainerOpen xrefs](../Evidence/virtual-container-name-xrefs.md). Data references are not proof of a runtime call. Generic conversion and descriptor callbacks remain partially understood and must not be labeled packet handlers.
 
+## NetherNet internal transport and LAN continuation
+
+The current [survey](../Evidence/nethernet-resumed-survey.md) reports base `0x140000000`. Earlier handles `ab1c78d6` and resumed `5a58d8ce` refer to the same GUI database; executable hashes remain unavailable. Roles below describe the addressed operations, not recovered original names or complete public prototypes. [Internal bases and tables](../NetherNet/Internals.md).
+
+| Function VA / RVA | Observed role and key inputs | Evidence / return boundary |
+| --- | --- | --- |
+| `0x1423720E0` / `0x23720E0` | Provider, async output, message, preceding send result; register key/deadline/continuations | [Pseudocode](../Evidence/nethernet-expanded-function-1423720e0.md); 986 complete instructions |
+| `0x142371EA0` / `0x2371EA0` | Build error 104 with serialization-failure text | [Pseudocode](../Evidence/nethernet-expanded-function-142371ea0.md); 131 instructions |
+| `0x142974550` / `0x2974550` | Construct network object and secondary interfaces | [Pseudocode](../Evidence/nethernet-expanded-function-142974550.md); 1,944 instructions |
+| `0x1429770F0` / `0x29770F0` | Secondary network, identity, connection, string, selector; split/enqueue | [Pseudocode](../Evidence/nethernet-expanded-function-1429770f0.md); local acceptance, not delivery ACK |
+| `0x142977420` / `0x2977420` | Secondary network and peer/session selection; peek receive size | [Pseudocode](../Evidence/nethernet-expanded-function-142977420.md); nonblocking lock path |
+| `0x142977630` / `0x2977630` | Same selection, output buffer/count; consume/compact receive front | [Pseudocode](../Evidence/nethernet-expanded-function-142977630.md); partial reads possible |
+| `0x142977A30` / `0x2977A30` | Construct session/connection implementation and callbacks | [Pseudocode](../Evidence/nethernet-expanded-function-142977a30.md); full assembly not audited here |
+| `0x142982800` / `0x2982800` | Session and numeric ICE state; notification/capacity update | [Pseudocode](../Evidence/nethernet-expanded-function-142982800.md); 316 instructions |
+| `0x1429845A0` / `0x29845A0` | Session and incoming channel; compare reliable label/install adapter | [Pseudocode](../Evidence/nethernet-expanded-function-1429845a0.md); 110 instructions |
+| `0x14298A060` / `0x298A060` | Construct multiplexer | [Pseudocode](../Evidence/nethernet-expanded-function-14298a060.md); 143 instructions |
+| `0x14298A2E0` / `0x298A2E0` | Construct adapter and observer | [Pseudocode](../Evidence/nethernet-expanded-function-14298a2e0.md); 142 instructions |
+| `0x14298A870` / `0x298A870` | Multiplexer, countdown, payload/count, selector | [Pseudocode](../Evidence/nethernet-expanded-function-14298a870.md); allocates one-byte prefix |
+| `0x14298AF20` / `0x298AF20` | Drain adapter send ring when channel/capacity allow | [Pseudocode](../Evidence/nethernet-expanded-function-14298af20.md); 313 instructions |
+| `0x1429AD2F0` / `0x29AD2F0` | Ordered receive callback; reassemble countdown fragments | [Pseudocode](../Evidence/nethernet-expanded-function-1429ad2f0.md); 220 instructions |
+| `0x1429AD6A0` / `0x29AD6A0` | Unordered receive callback; strip prefix/copy to queue | [Pseudocode](../Evidence/nethernet-expanded-function-1429ad6a0.md); 189 instructions |
+| `0x142964CD0` / `0x2964CD0` | Local SDP + identity-provider callbacks | [Pseudocode](../Evidence/nethernet-expanded-function-142964cd0.md); optional four-string result |
+| `0x142965480` / `0x2965480` | SDP fingerprint representation → JSON string | [Pseudocode](../Evidence/nethernet-expanded-function-142965480.md); concrete JSON keys |
+| `0x142965E70` / `0x2965E70` | Remote SDP identity parse/type checks | [Pseudocode](../Evidence/nethernet-expanded-function-142965e70.md); 1,276 instructions, not trust verification |
+| `0x14296CC60` / `0x296CC60` | LAN socket setup/replace and receive callback registration | [Pseudocode](../Evidence/nethernet-resumed-function-14296cc60.md); 247 instructions |
+| `0x1429A6370` / `0x29A6370` | Callback context, receive span/address; LAN kinds 0–4 | [Pseudocode](../Evidence/nethernet-expanded-function-1429a6370.md); 1,503 resumed instructions |
+| `0x142963FC0` / `0x2963FC0` | Output string, two numeric identities, payload string; kind 2 | [Pseudocode](../Evidence/nethernet-resumed-function-142963fc0.md); 140 instructions |
+| `0x1429641A0` / `0x29641A0` | Output header, two numeric identities, instance, sequence | [Pseudocode](../Evidence/nethernet-resumed-function-1429641a0.md); 25 instructions, length 44 / kind 4 |
+| `0x142970920` / `0x2970920` | LAN signaling interface/send inputs; optional reliable wrapper/pending state | [Pseudocode](../Evidence/nethernet-resumed-function-142970920.md); 1,739 instructions |
+| `0x1429A80B0` / `0x29A80B0` | Captured LAN state; retry/expire pending messages | [Pseudocode](../Evidence/nethernet-resumed-function-1429a80b0.md); 886 instructions |
+| `0x142967CE0` / `0x2967CE0` | Socket wrapper, result storage, eight-byte application configuration input | [Pseudocode](../Evidence/nethernet-resumed-function-142967ce0.md); 200 instructions; derive/store crypto context |
+| `0x142968060` / `0x2968060` | Crypto context, result storage, plaintext span | [Pseudocode](../Evidence/nethernet-resumed-function-142968060.md); 142 instructions; HMAC prefix/encrypt |
+| `0x1429683B0` / `0x29683B0` | Crypto context, result storage, encoded span | [Pseudocode](../Evidence/nethernet-resumed-function-1429683b0.md); 140 instructions; decrypt/verify HMAC |
+
+The [capture report](../Evidence/nethernet-expansion-checks.md) enumerates every complete assembly page and incomplete navigation body. Recovered `sub_14296F1C0` parameter widths and some crypto wrappers contain decompiler integer/pointer truncations; use assembly registers, not those spellings, for a callable ABI. No new globally stable code signature is claimed by this expansion.
+
 ## Bytes, masks and limits
 
 [BytePatterns.md](BytePatterns.md) records 21 exact 32-byte entries and an explicit mask. The 244 packet pages separately retain exact registrar entry bytes. [IDA-generated Login patterns](../Evidence/login-patterns.md) contain wildcard patterns, whose uniqueness and extraction status must be read from the individual tool results. None is a signature for network bytes, and none is asserted stable across builds. No IDB symbols or types were changed.

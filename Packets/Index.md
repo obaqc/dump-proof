@@ -4,6 +4,8 @@
 
 The five legacy `unresolved_id_*.md` filenames now have confirmed packet-name associations; filenames remain stable for links. Login has a [detailed reader, request-envelope and validation investigation](../Login/Login.md). Remaining pages predominantly inventory registration/reflection evidence, not completed protocol layouts.
 
+Five additional **LAN transport records**, outside this 244-entry application registry, have individual pages: [kind 0 request](nethernet-lan-request.md), [kind 1 response](nethernet-lan-response.md), [kind 2 signal](nethernet-lan-signal.md), [kind 3 reliable wrapper](nethernet-lan-reliable.md), [kind 4 ACK](nethernet-lan-ack.md). Their selectors belong to the packed LAN header and must not be substituted for application registry/factory IDs. [Shared LAN path and confidence boundaries](../NetherNet/Discovery.md).
+
 | ID | Packet | Registrar VA | Scope |
 | --- | --- | --- | --- |
 | 1 | [LoginPacket](login.md) | `0x145224d60` | Registry; ordinary reader and inner request envelope traced |

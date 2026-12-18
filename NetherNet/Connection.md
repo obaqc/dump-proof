@@ -1,4 +1,4 @@
-# Peer lookup and asynchronous signaling result
+# Peer lookup, asynchronous signaling and session callbacks
 
 Database: `Windows Client 26.70.i64`, AMD64, IDA session `ab1c78d6`. Main function: `sub_1422FBFF0`, VA `0x1422FBFF0`, provisional RVA `0x22FBFF0`. [Pseudocode](../Evidence/function-1422fbff0.md), [complete assembly](../Evidence/full-assembly-1422fbff0.md), [constructor incoming xrefs](../Evidence/login-pass-xrefs.md), [earlier wrapper/caller captures](../Evidence/nethernet-wrapper-callers.md).
 
@@ -43,7 +43,7 @@ The map's tag/payload comparisons are confirmed code behavior, not a fully recov
 
 The expansion below establishes session-construction sites, selected ICE transitions, a delayed callback threshold, channel installation and state-change cleanup. Complete peer removal, address resolution, handshake grammar, offer/answer orchestration, retry policy, enum names and remote acknowledgment remain unresolved. `Async<ESessionError>` in a diagnostic does not prove that a locally successful conversion means remote delivery or completed connection establishment.
 
-Next trace `sub_1423720E0`, `sub_142371EA0` and the continuation installed around `sub_14231A000`; follow their actual callbacks into transport and session state before assigning public names. Keep these service signaling results separate from Minecraft `DisconnectPacket` and application Login status packets.
+The sections below trace `sub_1423720E0`, `sub_142371EA0` and `sub_14231A000`. Their remaining indirect receivers still require object-construction evidence before assigning public names. Keep these service signaling results separate from Minecraft `DisconnectPacket` and application Login status packets.
 
 ## Actual send versus response registration
 
@@ -129,3 +129,15 @@ This connects the send routine's `F` to the reported channel/connection capacity
 `sub_1429AD230` resets active ordered reassembly and forwards an integer through the multiplexer callback at `+0xB0`. `sub_142982FC0` checks execution-context/thread availability and uses `InitOnceBeginInitialize` / `InitOnceComplete` at session `+0x108` to notify a captured session callback once, otherwise schedules work back to its context. [Reset/forward callback](../Evidence/nethernet-expanded-function-1429ad230.md), [one-time notification](../Evidence/nethernet-expanded-function-142982fc0.md). Numeric `5`, `32`, `34` in these paths are recorded as values with local conditions, without assigning names from neighboring string tables.
 
 These traces establish important transitions and cleanup conditions. The complete offer/answer state graph, which side creates each channel, all timeout sources, peer-map erasure and callback cancellation on every destruction path remain outside the confirmed graph. [Internals.md](Internals.md) keeps all relevant bases and offsets together; [Discovery.md](Discovery.md) describes an independent LAN receive/ACK path rather than conflating it with SCTP ordered traffic.
+
+## Distinct time and completion domains
+
+| Path | Observed completion or timer | What it establishes |
+| --- | --- | --- |
+| Service signaling | Pending response keyed by message string; deadline `now + provider[+0x1C8]` | Local correlation and scheduled timeout work; configured duration/source unresolved |
+| Session ICE callback | `2,001,000,000` ns elapsed check, atomic byte transition, scheduled callback | One conditional notification path; not a universal negotiation timeout |
+| Data-channel adapter | Underlying state must equal 1; capacity gate; observer retries drain | Local send readiness; no new retransmission timer recovered here |
+| Reliable LAN signaling | Pending expiry initialized `now + 3 s`, initial retry `now + 100 ms`, interval doubles up to 500 ms | Separate application-level LAN retry machinery; [addresses and captures](Discovery.md) |
+| Reliable LAN receive | Stale receive contexts removed after 60 s; 256 sequence positions per context | Duplicate-history retention, separate from connection inactivity policy |
+
+Numeric results must remain attached to the path that produces them. In particular, service error 104 has serialization-failure text, channel error 32 is produced by closure handling, and LAN sender error 119 is associated with a pending-byte budget check. They are not established members of one common public enum.

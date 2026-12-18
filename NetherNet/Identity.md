@@ -94,3 +94,15 @@ Each string is 32 bytes in the observed representation, with length/capacity at 
 This pass confirms the envelope, field types, output structure and link to SDP fingerprints. It has not connected the concrete identity-provider implementation to the historical `assertion.fingerprints`, `token`, ES384 raw `R||S`, P-384 key handling, token issuer/audience checks, remote identity comparison or removal of the identity line before WebRTC's `setRemoteDescription`. Those remain separate targets. A nonzero parse-result presence byte must not be treated as an authenticated player identity.
 
 See [nethernet.md](nethernet.md) for the audited historical-claim matrix, [Internals.md](Internals.md) for identifier formatting, and [Connection.md](Connection.md) for session callbacks. No live credential exchange, signature validation test or remote handshake was performed.
+
+## Inputs that must remain separate
+
+| Representation | Established source/use | Trust implication |
+| --- | --- | --- |
+| Tagged network identifier | Process-memory discriminator and formatting in `sub_14296A6A0` | Formatting/copying does not authenticate its owner |
+| SDP envelope `idp` strings | Parsed remote `domain` and `protocol` fields | Type-correct strings are not an allowlist decision |
+| SDP fingerprint JSON | Derived from the SDP using `sub_142965480` | Describes fingerprints; provider must bind/verify them |
+| LAN 64-bit identifiers | Packed fields at `+4/+0x14` in discovery/signaling records | Shared application-derived LAN protection does not establish an account identity |
+| Login authentication request | Independent [Login reader/request chain](../Login/Login.md) | Final cryptographic policy and relationship to SDP verification remain unresolved |
+
+The [resumed survey](../Evidence/nethernet-resumed-survey.md) and [artifact checks](../Evidence/nethernet-expansion-checks.md) identify this database and verify saved capture completeness. The four-string parser result and its `+0x80` presence flag are the concrete implementation boundary available here; replacing that flag with a boolean named `authenticated` would overstate the evidence.
